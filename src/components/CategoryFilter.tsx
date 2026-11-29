@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { useSearchParams, useRouter } from 'next/navigation'
 import Link from 'next/link'
-import type { Article } from '@/lib/content'
+import type { ListArticle } from '@/lib/content'
 import { formatDate } from '@/lib/utils'
 
 const SCHWERE_LABELS: Record<string, string> = {
@@ -13,7 +13,7 @@ const SCHWERE_LABELS: Record<string, string> = {
 }
 
 interface Props {
-  articles: Article[]
+  articles: ListArticle[]
   categories: string[]
   kritikTypen?: string[]
   medien?: string[]
@@ -308,6 +308,7 @@ export function CategoryFilter({ articles, categories, kritikTypen = [], medien 
           >
             <Link
               href={`/${article.slug}`}
+              prefetch={false}
               style={{
                 display: 'grid',
                 gridTemplateColumns: article.frontmatter.coverImage ? '72px 1fr' : '1fr',

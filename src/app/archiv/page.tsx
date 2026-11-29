@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
-import { getAllArticles, getAllCategories, getAllKritikTypen, getAllMedien } from '@/lib/content'
+import { getAllArticles, getAllCategories, getAllKritikTypen, getAllMedien, toListArticle } from '@/lib/content'
 import { CategoryFilter } from '@/components/CategoryFilter'
 import { Header } from '@/components/Header'
 import { Footer } from '@/components/Footer'
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 }
 
 export default function ArchivPage() {
-  const articles = getAllArticles()
+  const articles = getAllArticles().map(toListArticle)
   const categories = getAllCategories()
   const kritikTypen = getAllKritikTypen()
   const medien = getAllMedien()

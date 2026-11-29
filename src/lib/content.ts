@@ -113,6 +113,23 @@ export function getAllArticles(): Article[] {
     .sort((a, b) => new Date(b.frontmatter.date).getTime() - new Date(a.frontmatter.date).getTime())
 }
 
+// Lists (Archiv, Medienkritik) ship to the client: only the fields the filter shows, never the body.
+export type ListArticle = {
+  slug: string
+  frontmatter: Pick<ArticleFrontmatter, 'title' | 'date' | 'coverImage' | 'categories' | 'kritik_typ' | 'kritisiertes_medium' | 'kritik_schwere' | 'muster_id'>
+}
+
+export function toListArticle({ slug, frontmatter: f }: Article): ListArticle {
+  return {
+    slug,
+    frontmatter: {
+      title: f.title, date: f.date, coverImage: f.coverImage, categories: f.categories,
+      kritik_typ: f.kritik_typ, kritisiertes_medium: f.kritisiertes_medium,
+      kritik_schwere: f.kritik_schwere, muster_id: f.muster_id,
+    },
+  }
+}
+
 export function getArticlesByType(type: Article['type']): Article[] {
   return getAllArticles().filter(a => a.type === type)
 }

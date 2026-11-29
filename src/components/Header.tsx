@@ -111,12 +111,12 @@ export function Header() {
           }}>
             {NAV_LINKS.map(({ href, label }) => (
               <li key={href}>
-                <Link href={href} style={navLinkStyle} className="nav-link">{label}</Link>
+                <Link href={href} prefetch={false} style={navLinkStyle} className="nav-link">{label}</Link>
               </li>
             ))}
 
             <li>
-              <Link href="/suche" aria-label="Suchen" style={iconStyle} className="nav-link">
+              <Link href="/suche" prefetch={false} aria-label="Suchen" style={iconStyle} className="nav-link">
                 <svg width="17" height="17" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                   <circle cx="6.5" cy="6.5" r="5" stroke="currentColor" strokeWidth="1.5"/>
                   <path d="M10.5 10.5L14 14" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
@@ -175,7 +175,7 @@ export function Header() {
 
         {/* Mobile: search + burger */}
         <div className="mobile-nav" style={{ display: 'none', alignItems: 'center', gap: '16px' }}>
-          <Link href="/suche" aria-label="Suchen" style={iconStyle}>
+          <Link href="/suche" prefetch={false} aria-label="Suchen" style={iconStyle}>
             <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <circle cx="6.5" cy="6.5" r="5" stroke="currentColor" strokeWidth="1.5"/>
               <path d="M10.5 10.5L14 14" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
@@ -217,6 +217,7 @@ export function Header() {
                 <li key={href} style={{ borderBottom: '1px solid var(--color-border)' }}>
                   <Link
                     href={href}
+                    prefetch={false}
                     onClick={() => setMobileOpen(false)}
                     style={{
                       display: 'block',

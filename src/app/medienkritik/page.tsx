@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
-import { getArticlesByType, getAllCategories, getAllKritikTypen, getAllMedien } from '@/lib/content'
+import { getArticlesByType, getAllCategories, getAllKritikTypen, getAllMedien, toListArticle } from '@/lib/content'
 import { CategoryFilter } from '@/components/CategoryFilter'
 import { getAllMuster } from '@/lib/muster'
 import { Header } from '@/components/Header'
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 }
 
 export default function MediakritikPage() {
-  const articles = getArticlesByType('medienkritik')
+  const articles = getArticlesByType('medienkritik').map(toListArticle)
   const categories = getAllCategories()
   const kritikTypen = getAllKritikTypen()
   const medien = getAllMedien()
