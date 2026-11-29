@@ -1,5 +1,159 @@
 [
   {
+    "slug": "berlin-will-160-000-wohnungen-enteignen-gebaut-wird-keine",
+    "title": "Berlin will 160'000 Wohnungen enteignen, gebaut wird keine",
+    "date": "2026-11-29",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/berlin-will-160-000-wohnungen-enteignen-gebaut-wird-keine.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Wohnungspolitik Berlin",
+      "Enteignung und Eigentumsschutz",
+      "Mietregulierung und ihre Folgen",
+      "Baukosten und Neubau"
+    ],
+    "tags": [
+      "Enteignung",
+      "Vergesellschaftung",
+      "Mietpreisbremse",
+      "Mietendeckel",
+      "Wohnungsnotstand",
+      "Eigentumsschutz",
+      "Baukosten",
+      "Direkte Demokratie"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Radikale Pläne für Berlin: Wohnkonzerne sollen enteignet werden",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Konstantin Kholodilin",
+      "Knut Beyer",
+      "Andrea Klette",
+      "Lisa Vollmer"
+    ],
+    "institutionen": [
+      "SRF",
+      "DIW",
+      "Vonovia",
+      "Deutsche Wohnen",
+      "GSW",
+      "Cerberus",
+      "Goldman Sachs",
+      "Bundesverfassungsgericht",
+      "ifo",
+      "Senat Berlin",
+      "CDU",
+      "SPD",
+      "Grüne",
+      "Die Linke",
+      "PDS"
+    ],
+    "gesetze_vorlagen": [
+      "Mietpreisbremse",
+      "Berliner Mietendeckel",
+      "Wirtschaftsstrafgesetz",
+      "Grundgesetz"
+    ],
+    "these": "Der SRF-Beitrag rahmt die Berliner Enteignung als Antwort auf den Wohnungsnotstand, verschweigt aber, dass sie keine einzige Wohnung schafft, die Vorgeschichte gescheiterter Preiseingriffe ausblendet und die frühere Rolle des Landes als Verkäufer der Bestände unerwähnt lässt.",
+    "zusammenfassung": "9min.ch kritisiert den SRF-Echo-der-Zeit-Beitrag vom 23.11.2026 über die Berliner Enteignungspläne. Der Beitrag rahme einen Eigentümerwechsel als Lösung für einen Mengenmangel, verschweige die gescheiterte Mietpreisbremse und den Karlsruher Mietendeckel, den GSW-Verkauf des Landes Berlin sowie die Baukosten-Alternative. Zudem werde die Politik als neutraler Schiedsrichter dargestellt, obwohl sie selbst Verkäufer, Regulator und künftiger Eigentümer ist.",
+    "quelle_datum": "2026-11-23",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M006"
+  },
+  {
+    "slug": "propaganda-in-bamako-journalismus-bei-srf",
+    "title": "Propaganda in Bamako, Journalismus bei SRF?",
+    "date": "2026-11-29",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/propaganda-in-bamako-journalismus-bei-srf.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "EU/Aussenpolitik",
+      "Medienrecht"
+    ],
+    "themen": [
+      "Propagandavorwurf gegen Tafouk TV",
+      "Strukturkriterien für Staatsmedien",
+      "Asymmetrische Etikettierung ausländischer Sender",
+      "Senderverbote im Sahel und in der EU",
+      "SRG-Finanzierung im Vergleich"
+    ],
+    "tags": [
+      "Tafouk TV",
+      "Propagandavorwurf",
+      "Staatssender",
+      "Asymmetrie",
+      "Strukturkriterien",
+      "SRG",
+      "RT",
+      "CFA-Franc"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Neuer TV-Sender im Sahel: Was dahinter steckt",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Asymmetrie",
+      "Auslassung",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Rafael von Matt",
+      "Sergej Lawrow"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRG",
+      "Tafouk TV",
+      "RT",
+      "RFI",
+      "France 24",
+      "France Médias Monde",
+      "EU",
+      "Bundesrat",
+      "UBI",
+      "Ombudsstelle",
+      "Bundesgericht",
+      "Wagner-Gruppe",
+      "Africa Corps",
+      "Crisis Group",
+      "Reporter ohne Grenzen",
+      "HAC",
+      "UVEK",
+      "SVP",
+      "FDP"
+    ],
+    "gesetze_vorlagen": [
+      "RTVG",
+      "Halbierungsinitiative",
+      "Bundesverfassung",
+      "Gesetz über Kommunikationsplattformen und Suchmaschinen"
+    ],
+    "these": "SRF verurteilt Tafouk TV als Propaganda anhand von Inhalt und Tonlage, ohne die strukturellen Kriterien – Finanzierung, Eigentum, Weisungsrecht, Konkurrenzverbot – anzulegen und ohne diesen Massstab an sich selbst zu prüfen.",
+    "zusammenfassung": "Der Artikel kritisiert den SRF-Beitrag zu Tafouk TV, weil er Propaganda an Tonlage und Inhalt festmacht statt an Eigentum, Geld und Weisungsrecht. SRF nennt RT «Staatssender», RFI und France 24 jedoch nur «französische Sender», obwohl beide France Médias Monde gehören. Der Beitrag lässt Vergleiche mit EU-Sendeverboten, der CFA-Franc-Bindung und der eigenen SRG-Struktur vermissen, sodass der Massstab nur nach Süden exportiert wird.",
+    "quelle_datum": "2026-11-25",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004"
+  },
+  {
     "slug": "die-verschwoerungstheorie-die-srf-ohne-quelle-definiert",
     "title": "Die Verschwörungstheorie, die SRF ohne Quelle definiert",
     "date": "2026-11-28",
