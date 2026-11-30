@@ -1,5 +1,203 @@
 [
   {
+    "slug": "srf-erzaehlt-eine-erfolgsgeschichte-als-anklage",
+    "title": "SRF erzählt eine Erfolgsgeschichte als Anklage",
+    "date": "2026-11-30",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/srf-erzaehlt-eine-erfolgsgeschichte-als-anklage.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "Medienkritik SRF",
+      "Repräsentation und Untervertretung",
+      "Chancengleichheit vs. Ergebnisgleichheit",
+      "Anwaltsberuf und Patentwesen"
+    ],
+    "tags": [
+      "SRF",
+      "Porträt",
+      "Superlativ ohne Beleg",
+      "Untervertretung",
+      "Chancengleichheit",
+      "Diskriminierung",
+      "BFS-Datenlücke",
+      "Beweislast"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Erste Schwarze Anwältin: Wie Brigitte Lembwadio neue Vorbilder für junge Frauen schafft",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Brigitte Lembwadio Kanyama",
+      "Tilo Frey",
+      "Ricardo Lumengo",
+      "Thomas Sowell"
+    ],
+    "institutionen": [
+      "SRF",
+      "RTS",
+      "Bundesamt für Statistik",
+      "Nationalrat",
+      "Kanton Neuenburg",
+      "FDP",
+      "SP"
+    ],
+    "gesetze_vorlagen": [],
+    "these": "SRF rahmt einen erfolgreichen Werdegang als Beleg für strukturelle Barrieren, ohne die behauptete Untervertretung zu messen, den Superlativ zu belegen oder die konkrete Hürde zu benennen, die die Porträtierte selbst beschrieben hat.",
+    "zusammenfassung": "Der Artikel kritisiert einen SRF-Beitrag, der Brigitte Lembwadio Kanyama als erste Schwarze Anwältin porträtiert, aber den Superlativ ohne Datum oder Quelle setzt, die behauptete geringe Vertretung Schwarzer Frauen in der Politik nicht misst und eine konkrete Praktikumsabsage verschweigt, die die Porträtierte selbst geschildert hat. Der Beitrag nutze einen Einzelfall als Beleg für strukturelle Verhinderung, obwohl der Werdegang durch alle formalen Tore führte, und verschiebe damit die Beweislast vom Befund auf das Gefühl.",
+    "quelle_datum": "2026-11-25",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "RTS La Matinale",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 2,
+    "muster_id": "M008"
+  },
+  {
+    "slug": "verurteilt-ohne-richter-srf-sorgt-sich-um-die-gerichte",
+    "title": "Verurteilt ohne Richter: SRF sorgt sich um die Gerichte",
+    "date": "2026-11-30",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/verurteilt-ohne-richter-srf-sorgt-sich-um-die-gerichte.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Strafbefehlsverfahren ohne Richter",
+      "Ehrverletzungsdelikte und Meinungsfreiheit",
+      "Überlastung der Strafjustiz vs. Bürgerrechte",
+      "Strafprozessordnung und Anzeigeschwelle"
+    ],
+    "tags": [
+      "Strafbefehl",
+      "Staatsanwaltschaft",
+      "Meinungsfreiheit",
+      "Ehrverletzung",
+      "Rechtsstaatlichkeit",
+      "Bagatelldelikte",
+      "Justizüberlastung",
+      "Subsidiarität"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Bagatell-Fälle verstopfen die Strafjustiz",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Nora Markwalder",
+      "Imfeld",
+      "Zimmerlin"
+    ],
+    "institutionen": [
+      "SRF",
+      "Staatsanwaltschaft St. Gallen",
+      "Kanton St. Gallen",
+      "HSG",
+      "Kantonsrat St. Gallen",
+      "Bussenzentrum",
+      "Kesb",
+      "Kanton Luzern",
+      "Basel-Stadt",
+      "Bern"
+    ],
+    "gesetze_vorlagen": [
+      "Strafgesetzbuch",
+      "eidgenössische Strafprozessordnung",
+      "nationale Strafprozessordnung 2011"
+    ],
+    "these": "SRF rahmt ein Bürgerrechtsproblem – Verurteilungen ohne Richter durch Strafbefehle – als Kapazitätsproblem der Behörden und verschweigt wesentliche Fakten zum Strafbefehlssystem, zu gesetzlichen Korrekturen und zu Verteidigungsrechten.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert den SRF-Beitrag «Bagatell-Fälle verstopfen die Strafjustiz», weil er das eigentliche Problem verfehlt: Die meisten Bagatellen erreichen gar kein Gericht, sondern werden durch Strafbefehle der Staatsanwaltschaft ohne Richter erledigt. SRF verschweigt die Tragweite dieses Verfahrens, die gesetzliche Korrektur von 2024 (Sicherheitsleistung) und die zivilrechtlichen Verteidigungsmöglichkeiten, und stellt Kritik sowie Lob des Mittelbaus ungewichtet nebeneinander. Ein Bürgerrechtsproblem wird so als Durchsatzproblem der Behörde gerahmt.",
+    "quelle_datum": "2026-11-25",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "SRF 2 Dok",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M010"
+  },
+  {
+    "slug": "zwei-ahv-volksentscheide-sind-gesetz-der-dritte-ein-problem",
+    "title": "Zwei AHV-Volksentscheide sind Gesetz, der dritte ein Problem",
+    "date": "2026-11-30",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/zwei-ahv-volksentscheide-sind-gesetz-der-dritte-ein-problem.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "Abstimmungen",
+      "SRF/SRG",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "AHV-Finanzierung nach drei Volksentscheiden",
+      "Framing der 13. Rente als unantastbare Bestellung",
+      "Umlageverfahren und demografischer Druck",
+      "Asymmetrie zwischen Leistungs- und Zahlerseite",
+      "Direkte Demokratie und widersprüchliche Präferenzen"
+    ],
+    "tags": [
+      "AHV",
+      "13. Rente",
+      "Mehrwertsteuer",
+      "Abstimmungsframing",
+      "Bestellmetapher",
+      "Umlageverfahren",
+      "Demografie",
+      "Asymmetrie"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Das Nein löst das Finanzierungsproblem der AHV nicht",
+    "kritisierter_autor": "Rafael von Matt",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Rafael von Matt"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRF 4 News",
+      "Bundesamt für Sozialversicherungen",
+      "Bundesamt für Statistik",
+      "VOX",
+      "SP",
+      "Grüne",
+      "Jungfreisinnige",
+      "Parlament",
+      "Bund"
+    ],
+    "gesetze_vorlagen": [
+      "13. AHV-Rente",
+      "Mehrwertsteuererhöhung für AHV",
+      "Initiative der Jungfreisinnigen (Rentenalter 66)",
+      "AHV-Fonds"
+    ],
+    "these": "SRF rahmt das Nein zur Mehrwertsteuer als Verweigerung einer offenen Rechnung, während die 13. Rente als unverrückbare Bestellung gilt – eine asymmetrische Bilanz, die nur die Zahlerseite verhandelt, nie die Leistungsseite.",
+    "zusammenfassung": "Der Artikel kritisiert den SRF-Beitrag von Rafael von Matt, weil er das Nein zur Mehrwertsteuer als Pflichtversäumnis des bürgerlichen Lagers rahmt, während die 13. Rente als unantastbar gilt. Wesentliche Fakten fehlen: das genaue Abstimmungsresultat vom 29. November 2026, die Möglichkeit einer Bedarfsprüfung oder Plafonierung der 13. Rente, die demografische Entwicklung des Umlageverfahrens und die VOX-Analyse zur Altersverteilung der Ja-Stimmen. Die Bestellmetapher und die Topf-Metapher verdecken den Transfer von Jung zu Alt und verwischen, wer bestellt hat und wer bezahlt.",
+    "quelle_datum": "2026-11-29",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004"
+  },
+  {
     "slug": "berlin-will-160-000-wohnungen-enteignen-gebaut-wird-keine",
     "title": "Berlin will 160'000 Wohnungen enteignen, gebaut wird keine",
     "date": "2026-11-29",
