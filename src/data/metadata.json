@@ -1,5 +1,346 @@
 [
   {
+    "slug": "der-stopp-der-keinen-einzigen-stoerer-entfernt",
+    "title": "Der Stopp, der keinen einzigen Störer entfernt",
+    "date": "2026-12-01",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/der-stopp-der-keinen-einzigen-stoerer-entfernt.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "Migration",
+      "SRF/SRG",
+      "Sicherheitspolitik"
+    ],
+    "themen": [
+      "Asylpolitik",
+      "Bundesasylzentren",
+      "Sicherheit in Asylzentren",
+      "Behördenkommunikation",
+      "Föderalismus"
+    ],
+    "tags": [
+      "Flumenthal",
+      "renitente Asylsuchende",
+      "Pilotprojekt",
+      "SEM",
+      "Auslassung",
+      "Behördenpropaganda",
+      "Subsidiarität",
+      "Asylgesetz"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Pilotprojekt für renitente Asylsuchende wird vorläufig gestoppt",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Behördenpropaganda",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Scheuermeyer"
+    ],
+    "institutionen": [
+      "SRF",
+      "SEM",
+      "Solothurner Regierungsrat",
+      "Gemeinde Deitingen",
+      "Gemeinde Flumenthal",
+      "Bundesrat",
+      "Bundesgericht"
+    ],
+    "gesetze_vorlagen": [
+      "Art. 24a Abs. 1 Asylgesetz"
+    ],
+    "these": "SRF rahmt den Stopp eines Pilotprojekts zur Trennung renitenter Asylbewerber als blossen Kalender-Vorgang und lässt wesentliche Fakten weg, die dem Stimmbürger eine Urteilsbildung ermöglichen würden.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert einen SRF-Beitrag zum gestoppten Pilotprojekt in Flumenthal, das keine neuen Störer gebracht, sondern nur bereits anwesende renitente Asylsuchende intern abgetrennt hätte. SRF lasse wesentliche Fakten weg: den Schutz vulnerabler Personen als Ziel, die Mitträgerschaft der Kantonsregierung, die gesetzliche Pflicht zu besonderen Zentren nach Art. 24a AsylG, die Kostenrelation zu Les Verrières und die Motive der Gemeinde Deitingen. Das SEM erscheine als neutrale Quelle, obwohl es zähle, schätze und entscheide, und seine Eigenschätzung werde als Infobox übernommen.",
+    "quelle_datum": "2026-12-01",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Regionaljournal Aargau Solothurn",
+    "quelle_redaktion": "Regionaljournal Aargau Solothurn",
+    "kritik_schwere": 3,
+    "muster_id": "M005"
+  },
+  {
+    "slug": "die-anti-terror-razzia-die-srf-als-lebenslauf-erzaehlt",
+    "title": "Die Anti-Terror-Razzia, die SRF als Lebenslauf erzählt",
+    "date": "2026-12-01",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-anti-terror-razzia-die-srf-als-lebenslauf-erzaehlt.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Sicherheitspolitik",
+      "Demokratie"
+    ],
+    "themen": [
+      "Anti-Terror-Razzia",
+      "Jugendstrafrecht",
+      "Islamismus-Berichterstattung",
+      "Behördenkommunikation",
+      "Unschuldsvermutung"
+    ],
+    "tags": [
+      "SRF",
+      "Schweiz Aktuell",
+      "Vedad",
+      "Bundesanwaltschaft",
+      "Jugendstrafrecht",
+      "Fehlinformation",
+      "Framing",
+      "institutionelle Verantwortung"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Mutmassliche IS-Unterstützer in der Schweiz: Immer wieder ‹Vedad›",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Fehlinformation",
+      "Auslassung",
+      "Framing"
+    ],
+    "personen": [
+      "Vedad"
+    ],
+    "institutionen": [
+      "SRF",
+      "Bundesanwaltschaft",
+      "Bundesamt für Polizei",
+      "Jugendanwaltschaft",
+      "Jugendgericht Winterthur",
+      "Bundesstrafgericht",
+      "Schaffhauser Polizei",
+      "Staatssekretariat für Migration",
+      "Parlament"
+    ],
+    "gesetze_vorlagen": [
+      "Art. 25 JStG",
+      "Art. 260ter StGB",
+      "Art. 66a StGB",
+      "AQ/IS-Gesetz",
+      "Ausschaffungsinitiative",
+      "präventive Terrormassnahmen"
+    ],
+    "these": "SRF rahmt eine Anti-Terror-Razzia als persönlichen Lebenslauf eines Unbelehrbaren und verschweigt dabei die institutionellen Entscheide, Gesetzesgrundlagen, das korrekte Strafmass und das Urteil von 2024.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Beitrag über einen mutmasslichen IS-Unterstützer und kritisiert, dass SRF die Geschichte als persönlichen Lebenslauf erzählt statt als institutionelle Chronologie. SRF nennt ein falsches Strafmass (bedingt statt unbedingt), verschweigt die Operation der Bundesanwaltschaft am selben Tag und das Urteil des Bundesstrafgerichts von 2024, und ordnet das Jugendstrafrecht nicht in den gesetzlichen Rahmen ein. Damit wird der Rückfall als Charakterzug einer Person dargestellt statt als Ergebnis von Gesetzen und Behördenentscheiden.",
+    "quelle_datum": "2026-11-30",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Schweiz Aktuell",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M011"
+  },
+  {
+    "slug": "die-konzernverantwortung-die-seit-2022-schon-gilt",
+    "title": "Die Konzernverantwortung, die seit 2022 schon gilt",
+    "date": "2026-12-01",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-konzernverantwortung-die-seit-2022-schon-gilt.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Abstimmungen"
+    ],
+    "themen": [
+      "Konzernverantwortung",
+      "EU-Angleichung",
+      "Sorgfaltspflichten",
+      "Haftungsrecht",
+      "Gegenvorschlag 2022"
+    ],
+    "tags": [
+      "Konzernverantwortungsinitiative",
+      "Gegenvorschlag",
+      "EU-Angleichung",
+      "Sorgfaltspflicht",
+      "Haftung",
+      "Ständemehr",
+      "Berichtspflicht",
+      "Lieferkettenrichtlinie"
+    ],
+    "kritisiertes_medium": "SRF Echo der Zeit",
+    "kritisierter_beitrag": "Wie weit will der Bundesrat bei der Konzernverantwortung gehen?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Parker",
+      "Foltz",
+      "Elsea"
+    ],
+    "institutionen": [
+      "SRF",
+      "Echo der Zeit",
+      "Bundesrat",
+      "EU",
+      "Economiesuisse",
+      "Eidgenössische Revisionsaufsichtsbehörde",
+      "Parlament",
+      "Initianten"
+    ],
+    "gesetze_vorlagen": [
+      "Konzernverantwortungsinitiative",
+      "Indirekter Gegenvorschlag 2022",
+      "Initiative 2.0",
+      "EU-Lieferkettenrichtlinie",
+      "Omnibus-I-Paket",
+      "Obligationenrecht Art. 41",
+      "Obligationenrecht Art. 55",
+      "Dodd-Frank-Gesetz"
+    ],
+    "these": "Der SRF-Beitrag misst den neuen Gegenvorschlag an einem Nullpunkt ohne Geschichte und verschweigt sowohl das geltende Recht von 2022 als auch die EU-Rücknahme, wodurch jede Abweichung nach unten als Rückzug erscheint.",
+    "zusammenfassung": "Der Artikel kritisiert den Echo-Zeit-Beitrag zum Gegenvorschlag der Konzernverantwortungsinitiative 2.0, weil er den seit 2022 geltenden indirekten Gegenvorschlag unerwähnt lässt und die EU-Schwellenwerte ohne Kontext der eigenen Aufweichung durch das Omnibus-I-Paket darstellt. Dadurch erscheint der Bundesratsentwurf als blosse Wirtschaftskonzession statt als Nachvollzug des Brüsseler Rückzugs. Die Kosten, die mittelbar Betroffenen und die Wirkung im Ausland bleiben ebenso ausgeblendet wie das knappe Volks-Ja von 2020.",
+    "quelle_datum": "2026-11-25",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M010"
+  },
+  {
+    "slug": "gerettet-werden-die-kuriere-gefragt-wird-keiner",
+    "title": "Gerettet werden die Kuriere, gefragt wird keiner",
+    "date": "2026-12-01",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/gerettet-werden-die-kuriere-gefragt-wird-keiner.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Kurierstatus und Arbeitsrecht",
+      "Kantonale Vollzugskontrolle",
+      "EU-Plattformrichtlinie",
+      "Rolle des gebührenfinanzierten Senders"
+    ],
+    "tags": [
+      "Kurierdienst",
+      "Statusfrage",
+      "Scheinselbstständigkeit",
+      "Kantonskontrolle",
+      "EU-Richtlinie",
+      "Föderalismus",
+      "Gewerkschaftsinteresse",
+      "Gebührensender"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Lieferdienste werden in den meisten Kantonen nicht kontrolliert",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "David Gallusser",
+      "Professor Pärli"
+    ],
+    "institutionen": [
+      "SRF",
+      "Just Eat",
+      "Uber Eats",
+      "Seco",
+      "Bundesgericht",
+      "Gewerkschaftsbund",
+      "EU",
+      "Kantone Genf",
+      "Kantone Waadt",
+      "Kantone Wallis",
+      "Kantone Basel-Stadt",
+      "Chaskis SA",
+      "EU-Parlament"
+    ],
+    "gesetze_vorlagen": [
+      "EU-Richtlinie 2024/2831",
+      "Artikel 42 Arbeitsgesetz"
+    ],
+    "these": "SRF rahmt eine offene Rechtsfrage als Pflichtverletzung der Kantone, entscheidet sie im Wertungsteil in eigener Stimme und misst die Behörden an dieser eigenen Entscheidung, ohne die Betroffenen zu hören oder die Kosten der Anstellung zu prüfen.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Rendez-vous-Beitrag über die Kontrolle von Lieferdiensten durch Kantone. SRF erzeuge mit einer eigenen Umfrage die Nachricht und falle zugleich das Urteil über die Kantone, indem eine offene Statusfrage im Sachteil zur Pflichtverletzung im Wertungsteil erklärt werde. Kostenseite, Kurierstimmen und inhaltliche Erklärung der EU-Richtlinie fehlten, während die Gewerkschaftsposition als Befund, die Firmenposition als Werbung behandelt werde.",
+    "quelle_datum": "2026-11-20",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M010"
+  },
+  {
+    "slug": "zu-jung-fuer-die-folgen-alt-genug-fuers-kopftuch",
+    "title": "Zu jung für die Folgen, alt genug fürs Kopftuch",
+    "date": "2026-12-01",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/zu-jung-fuer-die-folgen-alt-genug-fuers-kopftuch.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "Kopftuch bei Kindern",
+      "Medienberichterstattung SRF",
+      "Religionsfreiheit vs. Kinderrechte",
+      "Kopftuchverbote an Schulen",
+      "Geschlechtergleichheit"
+    ],
+    "tags": [
+      "Kopftuch",
+      "Kinder",
+      "SRF",
+      "Medienkritik",
+      "Framing",
+      "Selektion",
+      "Auslassung",
+      "Religionsfreiheit"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Mami, ich will ein Kopftuch tragen",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Liana",
+      "Asmaa Dehbi",
+      "Serena Tolino",
+      "Elham Manea",
+      "Marianne Binder"
+    ],
+    "institutionen": [
+      "SRF",
+      "Radio SRF 3",
+      "Bundesgericht",
+      "Aargauer Kantonsparlament",
+      "Zürcher Kantonsparlament",
+      "ägyptisches Fatwa-Amt",
+      "Schule St. Margrethen",
+      "Aargauer Regierung"
+    ],
+    "gesetze_vorlagen": [
+      "Motion Aargau Kopftuchverbot Volksschule",
+      "Motion Zürich Kopftuchverbot",
+      "Bundesgerichtsentscheid 2015 St. Margrethen"
+    ],
+    "these": "Der SRF-Beitrag rahmt den Kopftuchwunsch einer Achtjährigen als freie Wahl, während er die sozialen und religiösen Bedingungen unterschlägt, unter denen er entstand, und die parlamentarische Debatte über Verbote einseitig darstellt.",
+    "zusammenfassung": "Die 9min.ch-Kritik analysiert einen SRF-Beitrag über ein kopftuchtragendes Mädchen, der den Wunsch des Kindes als freie Wahl einrahmt, obwohl die eigene Expertin erklärt, dass Achtjährige die Folgen nicht einschätzen können. Der Beitrag untersucht nicht, wer das Mädchen beeinflusste, lässt keine Befürworter von Verboten zu Wort kommen, zitiert Expertin Elham Manea selektiv und verschweigt ihre frühere Befürwortung eines Kopftuchverbots für Mädchen bis zehn Jahre. Das Muster 'Wunsch als Beweis' ersetzt die Prüfung der Freiheitsbedingungen durch die Personalisierung einer Familie.",
+    "quelle_datum": "2026-11-29",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Input",
+    "quelle_redaktion": "Radio SRF 3",
+    "kritik_schwere": 3,
+    "muster_id": "M011"
+  },
+  {
     "slug": "srf-erzaehlt-eine-erfolgsgeschichte-als-anklage",
     "title": "SRF erzählt eine Erfolgsgeschichte als Anklage",
     "date": "2026-11-30",
