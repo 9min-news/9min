@@ -203,6 +203,80 @@
     "muster_id": "M010"
   },
   {
+    "slug": "eu-recht-freiwillig-uebernommen-unter-androhung-von",
+    "title": "EU-Recht: freiwillig übernommen, unter Androhung von Ausgleichsmassnahmen",
+    "date": "2026-12-01",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/eu-recht-freiwillig-uebernommen-unter-androhung-von.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "EU/Aussenpolitik",
+      "Demokratie",
+      "SRF/SRG"
+    ],
+    "themen": [
+      "EU-Vertragspaket",
+      "Ständemehr und Referendum",
+      "EuGH-Bindung",
+      "Kohäsionszahlungen",
+      "Schengen-Dynamik"
+    ],
+    "tags": [
+      "EU-Recht",
+      "direkte Demokratie",
+      "Ständemehr",
+      "EuGH",
+      "Kohäsionsmilliarden",
+      "Schengen",
+      "Ausgleichsmassnahmen",
+      "Kompass-Initiative"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Q&A zur Europäischen Union: Wie gross wäre der Einfluss des EuGH auf die Schweiz?",
+    "kritisierter_autor": "Andreas Reich",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Behördenpropaganda"
+    ],
+    "personen": [
+      "Andreas Reich",
+      "Strasser",
+      "Carl Baudenbacher"
+    ],
+    "institutionen": [
+      "SRF",
+      "EU",
+      "EuGH",
+      "Bundesrat",
+      "Bundesamt für Justiz",
+      "Ständerat",
+      "Nationalrat",
+      "Staatspolitische Kommission",
+      "EFTA-Gerichtshof",
+      "EU-Kommission",
+      "Bund"
+    ],
+    "gesetze_vorlagen": [
+      "EU-Waffenrichtlinie",
+      "Schengen/Dublin-Abkommen",
+      "EWR-Vertrag",
+      "Kompass-Initiative",
+      "Horizon Europe",
+      "Abkommen über technische Handelshemmnisse",
+      "Stabilisierungsteil"
+    ],
+    "these": "SRF rahmt formale Mitspracherechte als Entwarnung, während der Preis eines Nein, bereits ergangene Parlamentsentscheide zum Ständemehr und die Kompass-Initiative weggelassen werden.",
+    "zusammenfassung": "Der Artikel analysiert ein SRF-Q&A zu den neuen EU-Verträgen und kritisiert, dass formale Rechte wie Veto oder Referendum als Antwort auf die Frage nach der Freiheit des Entscheids präsentiert werden, während der Preis eines Nein im Nachsatz verschwindet. Wesentliche Fakten fehlen: der Ständeratsentscheid zum obligatorischen Referendum vom 30. September 2026, die Kompass-Initiative und die Schengen-Erfahrung mit bepreistem Nein. Bundesbehörden werden als neutrale Quelle behandelt, obwohl sie das Paket selbst ausgehandelt haben.",
+    "quelle_datum": "2026-11-27",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M005"
+  },
+  {
     "slug": "gerettet-werden-die-kuriere-gefragt-wird-keiner",
     "title": "Gerettet werden die Kuriere, gefragt wird keiner",
     "date": "2026-12-01",
