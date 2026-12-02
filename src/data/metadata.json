@@ -1,5 +1,347 @@
 [
   {
+    "slug": "98-zu-0-und-srf-meldet-romanisch-unter-druck",
+    "title": "98 zu 0, und SRF meldet «Romanisch unter Druck»",
+    "date": "2026-12-02",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/98-zu-0-und-srf-meldet-romanisch-unter-druck.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Romanisch als Unterrichtssprache",
+      "Gemeindeautonomie vs. Sprachenschutz",
+      "Staatlich finanzierte Sprachorganisationen als Quelle",
+      "Medienframing von Minderheitensprachen"
+    ],
+    "tags": [
+      "Romanisch",
+      "Silvaplana",
+      "Lia Rumantscha",
+      "Framing",
+      "Gemeindeautonomie",
+      "Sprachpolitik",
+      "Direkte Demokratie",
+      "Lehrermangel"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Romanisch unter Druck – Silvaplana setzt auf Deutsch ab dem Kindergarten",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Selektion"
+    ],
+    "personen": [
+      "Daniel Bosshard"
+    ],
+    "institutionen": [
+      "SRF Regionaljournal Graubünden",
+      "Lia Rumantscha",
+      "Gemeinde Silvaplana",
+      "Kanton Graubünden",
+      "PH Graubünden",
+      "Universität Freiburg",
+      "Bund",
+      "Historisches Lexikon der Schweiz"
+    ],
+    "gesetze_vorlagen": [
+      "Kantonales Sprachengesetz Graubünden",
+      "Leistungsvereinbarung Lia Rumantscha 2021–2024"
+    ],
+    "these": "SRF rahmt einen einstimmigen demokratischen Entscheid einer Gemeinde als Gefährdung des Romanischen, verschweigt den Lehrermangel als Entscheidungsgrund und gibt einer staatlich finanzierten Sprachorganisation den Vorrang vor den betroffenen Stimmbürgern.",
+    "zusammenfassung": "Der Artikel kritisiert den SRF-Beitrag über den einstimmigen Beschluss der Gemeinde Silvaplana (98:0), im Kindergarten auf Deutsch zu wechseln. SRF rahme den Entscheid mit der Dachzeile «Romanisch unter Druck» als Gefährdungslage, obwohl die Gemeinde mindestens 70 Prozent Puter-Unterricht beibehält und den Mangel an Puter-Lehrern als Grund nennt. Die staatlich finanzierte Lia Rumantscha wird als gleichrangige Gegenstimme präsentiert, ohne Finanzierung oder Auftrag zu markieren, während die betroffenen Eltern und Lehrer nicht zu Wort kommen.",
+    "quelle_datum": "2026-11-27",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "Regionaljournal Graubünden",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009"
+  },
+  {
+    "slug": "das-mehrwertsteuer-nein-das-srf-in-der-bildlegende-versteckt",
+    "title": "Das Mehrwertsteuer-Nein, das SRF in der Bildlegende versteckt",
+    "date": "2026-12-02",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/das-mehrwertsteuer-nein-das-srf-in-der-bildlegende-versteckt.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Abstimmungen",
+      "Wirtschaft"
+    ],
+    "themen": [
+      "Rüstungsfinanzierung",
+      "Mehrwertsteuer",
+      "Parlamentsberichterstattung",
+      "Direkte Demokratie",
+      "Volksabstimmung"
+    ],
+    "tags": [
+      "Mehrwertsteuer",
+      "Rüstungsfonds",
+      "Bildlegende",
+      "Auslassung",
+      "Taktik-Framing",
+      "Volksentscheid",
+      "Kostenasymmetrie",
+      "Nationalrat"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Linke will plötzlich mehr Geld fürs Militär – die Hintergründe",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Tuena",
+      "De Ventura",
+      "Martin Pfister",
+      "Jauslin"
+    ],
+    "institutionen": [
+      "SRF",
+      "Nationalrat",
+      "Ständerat",
+      "Bundesrat",
+      "SVP",
+      "FDP",
+      "SP",
+      "GLP",
+      "Die Mitte"
+    ],
+    "gesetze_vorlagen": [
+      "Mehrwertsteuererhöhung für Rüstungsausgaben",
+      "13. AHV-Rente",
+      "Rüstungsfonds"
+    ],
+    "these": "SRF versteckt den direktdemokratischen Kontext eines Volks-Neins zur Mehrwertsteuer in einer Bildlegende und rahmt eine Steuererhöhung als Parteienkrimi, während die Kosten für Konsumenten unsichtbar bleiben.",
+    "zusammenfassung": "9min.ch kritisiert einen SRF-Rendez-vous-Beitrag zur Rüstungsfinanzierung, der das Volks-Nein zur Mehrwertsteuererhöhung vom Sonntag nur in einer Bildlegende erwähnt und die Kosten der neuen Steuer nicht beziffert. Der Beitrag rahme die Debatte als Taktik-Krimi zwischen Parteien, während er die Entkoppelung des Rüstungsfonds von der Steuerabstimmung und die direktdemokratische Dimension vollständig auslässt. Die Kosten des Sparens werden sichtbar gemacht, die Kosten der Steuer bleiben unsichtbar.",
+    "quelle_datum": "2026-12-01",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M010"
+  },
+  {
+    "slug": "das-nein-der-mehrheit-heisst-chaos-das-ja-verantwortung",
+    "title": "Das Nein der Mehrheit heisst Chaos, das Ja Verantwortung",
+    "date": "2026-12-02",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/das-nein-der-mehrheit-heisst-chaos-das-ja-verantwortung.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Wirtschaft"
+    ],
+    "themen": [
+      "Budgetdebatte Nationalrat",
+      "Schuldenbremse und Einnahmenschätzung",
+      "Parlamentsberichterstattung",
+      "Voranschlag 2027",
+      "Asymmetrie in der Quellenwahl"
+    ],
+    "tags": [
+      "Budgetdebatte",
+      "unheilige Allianz",
+      "Framing",
+      "Schuldenbremse",
+      "Voranschlag 2027",
+      "Mehrheit als Störfall",
+      "Behörde als neutrale Quelle",
+      "Plan als Befund"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Start zur Budgetdebatte im Nationalrat: Vorwürfe und Forderungen",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Karin Keller-Sutter",
+      "Lars Guggisberg",
+      "Tamara Funiciello",
+      "Pius Kaufmann",
+      "Alex Farinelli",
+      "Peter Schilliger",
+      "Simon Stadler"
+    ],
+    "institutionen": [
+      "SRF",
+      "Nationalrat",
+      "Finanzkommission",
+      "Bundesrat",
+      "Eidgenössische Finanzverwaltung",
+      "Keystone-SDA",
+      "20 Minuten",
+      "OECD",
+      "Ständerat"
+    ],
+    "gesetze_vorlagen": [
+      "Voranschlag 2027",
+      "Schuldenbremse",
+      "Entlastungspaket 27",
+      "OECD-Ergänzungssteuer",
+      "Übergangsbudget"
+    ],
+    "these": "SRF rahmt eine parlamentarische Mehrheit, die ein reguläres Instrument nutzt, als verantwortungslose «unheilige Allianz», während die Minderheit unter «Verantwortung» gestellt wird, und verschweigt dabei wesentliche Zahlen, Prognoseunsicherheiten und rechtliche Konsequenzen.",
+    "zusammenfassung": "Der SRF-Beitrag zur Budgetdebatte bezeichnet SVP, SP und Grüne als «unheilige Allianz», während FDP, Mitte und GLP unter «Parlament in der Verantwortung» stehen, ohne dass das Etikett zugeschrieben wird. Der Beitrag verschweigt das Ausgabenwachstum von 2,7 Milliarden Franken, die Unsicherheit der Einnahmenschätzungen und die rechtlichen Folgen eines Nein. Die Finanzministerin erscheint als neutrale Warnerin, obwohl sie die Vorlage vertritt, und das Ja-Lager erhält mit vier Stimmen doppelt so viel Raum wie das Nein-Lager.",
+    "quelle_datum": "2026-12-01",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M007"
+  },
+  {
+    "slug": "der-freiwillige-werbeverzicht-den-der-bund-ueberwacht",
+    "title": "Der freiwillige Werbeverzicht, den der Bund überwacht",
+    "date": "2026-12-02",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/der-freiwillige-werbeverzicht-den-der-bund-ueberwacht.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Lebensmittelwerbung für Kinder",
+      "Freiwillige Selbstregulierung vs. Ko-Regulierung",
+      "Bundesamt als Gesetzgeber ohne Parlament",
+      "Übergewicht bei Kindern",
+      "WHO-Nährwertprofil als Schweizer Massstab"
+    ],
+    "tags": [
+      "BLV",
+      "Werbeverzicht",
+      "Selbstregulierung",
+      "Kinderwerbung",
+      "WHO-Profil",
+      "Framing",
+      "Ko-Regulierung",
+      "Swiss Pledge"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Weniger Reklame für Süsses und Fettiges: Branche zieht mit",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Kontextmangel"
+    ],
+    "personen": [],
+    "institutionen": [
+      "Bundesamt für Lebensmittelsicherheit und Veterinärwesen",
+      "SRF",
+      "WHO",
+      "Stiftung für Konsumentenschutz",
+      "Hochschule Arc",
+      "NZZ",
+      "Bundesrat",
+      "Coca-Cola",
+      "Kellogg",
+      "Mars",
+      "Nestlé",
+      "PepsiCo",
+      "Unilever",
+      "Mondelez",
+      "Danone",
+      "Haribo"
+    ],
+    "gesetze_vorlagen": [
+      "Lebensmittelgesetz-Revision",
+      "Swiss Pledge",
+      "Volksinitiative «Kinder und Jugendliche ohne Tabakwerbung»"
+    ],
+    "these": "SRF rahmt eine vom BLV unter Gesetzesdruck ausgehandelte, überwachte und mit öffentlichem Ausschluss bewehrte Vereinbarung als freiwilliges Mitziehen der Branche und lässt wesentliche Kontexte weg.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Beitrag über die Vereinbarung zur Einschränkung von Kinderwerbung. SRF bezeichne die Vereinbarung als freiwillig, obwohl das BLV jahrelang mit einem Gesetz gedroht hatte, die Umsetzung überwacht und Verstösse öffentlich machen kann. Wesentliche Kontexte wie der bestehende Swiss Pledge seit 2010, die Gesetzespläne von 2024 und die Frage der demokratischen Legitimation fehlen. Zudem werde das BLV nicht als Verhandlungspartei markiert, und Eltern als primäre Entscheider kommen nicht vor.",
+    "quelle_datum": "2026-12-01",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "Info3",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M017"
+  },
+  {
+    "slug": "europas-aufruestung-gekauft-wird-sicherheit-gemessen-wird-wachstum",
+    "title": "Europas Aufrüstung: Gekauft wird Sicherheit, gemessen wird Wachstum",
+    "date": "2026-12-02",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/europas-aufruestung-gekauft-wird-sicherheit-gemessen-wird-wachstum.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Sicherheitspolitik"
+    ],
+    "themen": [
+      "Europäische Aufrüstung",
+      "Verteidigungshaushalte",
+      "Wirtschaftswachstum vs. Sicherheitszweck",
+      "EU-Schuldenregeln",
+      "Rüstungsbeschaffung"
+    ],
+    "tags": [
+      "ReArm Europe",
+      "Wachstumsprojektion",
+      "Szenario vs. Befund",
+      "Importkritik",
+      "Schuldenfinanzierung",
+      "Bastiat",
+      "wiiw-Studie",
+      "Konjunkturrahmen"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Europas Aufrüstung bringt der Wirtschaft kaum Schwung",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Einordnungsfehler"
+    ],
+    "personen": [
+      "Valdis Dombrovskis",
+      "Frédéric Bastiat"
+    ],
+    "institutionen": [
+      "SRF",
+      "EU-Kommission",
+      "wiiw",
+      "Nato",
+      "IWF",
+      "SIPRI",
+      "EU-Parlament",
+      "Wirtschafts- und Währungsausschuss"
+    ],
+    "gesetze_vorlagen": [
+      "ReArm Europe/Readiness 2030",
+      "SAFE"
+    ],
+    "these": "SRF misst Europas Aufrüstung am Wachstumseffekt statt am Sicherheitszweck und macht aus einem Kommissionsszenario einen Befund, während Zweck, Gegenleistung und wahre Kosten unsichtbar bleiben.",
+    "zusammenfassung": "Der Artikel kritisiert den SRF-Beitrag zur wiiw-Studie über europäische Rüstungsausgaben, weil er Verteidigungsausgaben am Konjunkturmassstab statt am Sicherheitszweck misst. SRF übernehme eine Kommissionsprojektion als Befund, verschweige das ursprüngliche Wachstumsversprechen der Kommission, die Schuldenfinanzierung bis 2028 und die Studienempfehlungen zur EU-Koordination. Die Bildlegende stelle Waffenimporte als Verlust dar, obwohl sie eine Sicherheitsentscheidung angesichts fehlender europäischer Kapazitäten seien.",
+    "quelle_datum": "2026-11-28",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 2,
+    "muster_id": "M007"
+  },
+  {
     "slug": "der-stopp-der-keinen-einzigen-stoerer-entfernt",
     "title": "Der Stopp, der keinen einzigen Störer entfernt",
     "date": "2026-12-01",
@@ -91,8 +433,8 @@
       "Framing",
       "institutionelle Verantwortung"
     ],
-    "kritisiertes_medium": "SRF",
-    "kritisierter_beitrag": "Mutmassliche IS-Unterstützer in der Schweiz: Immer wieder ‹Vedad›",
+    "kritisiertes_medium": "Schweiz Aktuell",
+    "kritisierter_beitrag": "Mutmassliche IS-Unterstützer in der Schweiz: Immer wieder «Vedad»",
     "kritisierter_autor": "",
     "kritik_typ": [
       "Fehlinformation",
@@ -124,7 +466,7 @@
     "these": "SRF rahmt eine Anti-Terror-Razzia als persönlichen Lebenslauf eines Unbelehrbaren und verschweigt dabei die institutionellen Entscheide, Gesetzesgrundlagen, das korrekte Strafmass und das Urteil von 2024.",
     "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Beitrag über einen mutmasslichen IS-Unterstützer und kritisiert, dass SRF die Geschichte als persönlichen Lebenslauf erzählt statt als institutionelle Chronologie. SRF nennt ein falsches Strafmass (bedingt statt unbedingt), verschweigt die Operation der Bundesanwaltschaft am selben Tag und das Urteil des Bundesstrafgerichts von 2024, und ordnet das Jugendstrafrecht nicht in den gesetzlichen Rahmen ein. Damit wird der Rückfall als Charakterzug einer Person dargestellt statt als Ergebnis von Gesetzen und Behördenentscheiden.",
     "quelle_datum": "2026-11-30",
-    "quelle_format": "Broadcast",
+    "quelle_format": "Online-Artikel",
     "quelle_sendung": "Schweiz Aktuell",
     "quelle_redaktion": "SRF News",
     "kritik_schwere": 3,

@@ -1,118 +1,139 @@
 ---
-title: 'Die Anti-Terror-Razzia, die SRF als Lebenslauf erzählt'
+title: Die Anti-Terror-Razzia, die SRF als Lebenslauf erzählt
 date: '2026-12-01'
 status: published
 type: medienkritik
-coverImage: >-
-  /images/medienkritik/die-anti-terror-razzia-die-srf-als-lebenslauf-erzaehlt.webp
+coverImage: /images/medienkritik/die-anti-terror-razzia-die-srf-als-lebenslauf-erzaehlt.webp
 tweetId: ''
 categories:
-  - SRF/SRG
-  - Sicherheitspolitik
-  - Demokratie
+- SRF/SRG
+- Sicherheitspolitik
+- Demokratie
 tags:
-  - SRF
-  - Schweiz Aktuell
-  - Vedad
-  - Bundesanwaltschaft
-  - Jugendstrafrecht
-  - Fehlinformation
-  - Framing
-  - institutionelle Verantwortung
+- SRF
+- Schweiz Aktuell
+- Vedad
+- Bundesanwaltschaft
+- Jugendstrafrecht
+- Fehlinformation
+- Framing
+- institutionelle Verantwortung
 seo:
-  description: >-
-    SRF nennt für den Fall «Vedad» ein falsches Strafmass und verschweigt die
-    Razzia der Bundesanwaltschaft und das Urteil von 2024. Eine Medienkritik.
-kritisiertes_medium: SRF
-kritisierter_beitrag: 'Mutmassliche IS-Unterstützer in der Schweiz: Immer wieder ‹Vedad›'
-quelle_url: >-
-  https://www.srf.ch/news/schweiz/anti-terror-razzien-mutmassliche-is-unterstuetzer-in-der-schweiz-immer-wieder-vedad
+  description: SRF nennt für den Fall «Vedad» ein falsches Strafmass und verschweigt die Razzia der Bundesanwaltschaft
+    und das Urteil von 2024. Eine Medienkritik.
+kritisiertes_medium: Schweiz Aktuell
+kritisierter_beitrag: 'Mutmassliche IS-Unterstützer in der Schweiz: Immer wieder «Vedad»'
+quelle_url: https://www.srf.ch/news/schweiz/anti-terror-razzien-mutmassliche-is-unterstuetzer-in-der-schweiz-immer-wieder-vedad
 quelle_datum: '2026-11-30'
-quelle_format: Broadcast
+quelle_format: Online-Artikel
 quelle_sendung: Schweiz Aktuell
 quelle_redaktion: SRF News
 verfassung:
   gesamt: 3
   sachgerecht:
     stufe: 3
-    begruendung: >-
-      Die einzige konkrete Strafangabe «Elf Monate unbedingt» ist falsch: Das
-      Jugendgericht Winterthur sprach 2019 eine bedingte Strafe aus und rechnete
-      zehn Monate an. Zudem fehlt das Urteil des Bundesstrafgerichts von 2024
-      (34 Monate, davon 18 bedingt), womit das Kernurteil der «kaum Wirkung»
-      zeigenden Gefängnisaufenthalte und Behandlung ohne überprüfbare Grundlage
-      bleibt. Mildernd wirken die formal durchgehaltene Unschuldsvermutung und
-      die Offenlegung der Identifikation über «mehrere Quellen».
+    begruendung: 'Die einzige konkrete Strafangabe «Elf Monate unbedingt» ist falsch: Das Jugendgericht
+      Winterthur sprach 2019 eine bedingte Strafe aus und rechnete zehn Monate an. Zudem fehlt das Urteil
+      des Bundesstrafgerichts von 2024 (34 Monate, davon 18 bedingt), womit das Kernurteil der «kaum Wirkung»
+      zeigenden Gefängnisaufenthalte und Behandlung ohne überprüfbare Grundlage bleibt. Mildernd wirken
+      die formal durchgehaltene Unschuldsvermutung und die Offenlegung der Identifikation über «mehrere
+      Quellen».'
   vielfalt:
     stufe: 2
-    begruendung: >-
-      Weder die Bundesanwaltschaft noch die Gerichte oder die Verteidigung
-      kommen zu Wort oder werden mit Namen genannt. Dreimal stützt ein
-      «offenbar» ohne Absender tragende Aussagen über Autorität, Szenenstellung
-      und das Scheitern der Massnahmen.
+    begruendung: Weder die Bundesanwaltschaft noch die Gerichte oder die Verteidigung kommen zu Wort oder
+      werden mit Namen genannt. Dreimal stützt ein «offenbar» ohne Absender tragende Aussagen über Autorität,
+      Szenenstellung und das Scheitern der Massnahmen.
   meinungsbildung:
     stufe: 3
-    begruendung: >-
-      Der Beitrag nennt weder den Tatvorwurf der Bundesanwaltschaft
-      (Unterstützung von Al-Qaïda und IS) noch den Strafrahmen nach Art. 25 JStG
-      und dem damaligen AQ/IS-Gesetz noch dessen Verschärfung durch Art. 260ter
-      StGB. Die Herkunft der Eltern steht ohne Hinweis auf die Rechtsfolgen der
-      Staatsangehörigkeit im Beitrag. Der Rahmen «immer wieder» nimmt so das
-      Urteil über einen Unbelehrbaren vorweg, bevor der heutige Verdacht
-      überhaupt benannt ist.
+    begruendung: Der Beitrag nennt weder den Tatvorwurf der Bundesanwaltschaft (Unterstützung von Al-Qaïda
+      und IS) noch den Strafrahmen nach Art. 25 JStG und dem damaligen AQ/IS-Gesetz noch dessen Verschärfung
+      durch Art. 260ter StGB. Die Herkunft der Eltern steht ohne Hinweis auf die Rechtsfolgen der Staatsangehörigkeit
+      im Beitrag. Der Rahmen «immer wieder» nimmt so das Urteil über einen Unbelehrbaren vorweg, bevor
+      der heutige Verdacht überhaupt benannt ist.
   ombudsstelle: möglich
-  satz: >-
-    SRF erzählt eine Anti-Terror-Razzia der Bundesanwaltschaft als Lebenslauf
-    eines Rückfälligen, nennt dabei ein falsches Strafmass und verschweigt das
-    Urteil von 2024 ebenso wie den heutigen Tatvorwurf, sodass sich die Leser
-    kein eigenes Urteil über die Wirkung von Strafe und Massnahmen bilden
-    können.
+  satz: SRF erzählt eine Anti-Terror-Razzia der Bundesanwaltschaft als Lebenslauf eines Rückfälligen,
+    nennt dabei ein falsches Strafmass und verschweigt das Urteil von 2024 ebenso wie den heutigen Tatvorwurf,
+    sodass sich die Leser kein eigenes Urteil über die Wirkung von Strafe und Massnahmen bilden können.
   at: '2026-12-01'
 themen:
-  - Anti-Terror-Razzia
-  - Jugendstrafrecht
-  - Islamismus-Berichterstattung
-  - Behördenkommunikation
-  - Unschuldsvermutung
+- Anti-Terror-Razzia
+- Jugendstrafrecht
+- Islamismus-Berichterstattung
+- Behördenkommunikation
+- Unschuldsvermutung
 kritisierter_autor: ''
 kritik_typ:
-  - Fehlinformation
-  - Auslassung
-  - Framing
+- Fehlinformation
+- Auslassung
+- Framing
 personen:
-  - Vedad
+- Vedad
 institutionen:
-  - SRF
-  - Bundesanwaltschaft
-  - Bundesamt für Polizei
-  - Jugendanwaltschaft
-  - Jugendgericht Winterthur
-  - Bundesstrafgericht
-  - Schaffhauser Polizei
-  - Staatssekretariat für Migration
-  - Parlament
+- SRF
+- Bundesanwaltschaft
+- Bundesamt für Polizei
+- Jugendanwaltschaft
+- Jugendgericht Winterthur
+- Bundesstrafgericht
+- Schaffhauser Polizei
+- Staatssekretariat für Migration
+- Parlament
 gesetze_vorlagen:
-  - Art. 25 JStG
-  - Art. 260ter StGB
-  - Art. 66a StGB
-  - AQ/IS-Gesetz
-  - Ausschaffungsinitiative
-  - präventive Terrormassnahmen
-these: >-
-  SRF rahmt eine Anti-Terror-Razzia als persönlichen Lebenslauf eines
-  Unbelehrbaren und verschweigt dabei die institutionellen Entscheide,
-  Gesetzesgrundlagen, das korrekte Strafmass und das Urteil von 2024.
-zusammenfassung: >-
-  Der 9min-Artikel analysiert einen SRF-Beitrag über einen mutmasslichen
-  IS-Unterstützer und kritisiert, dass SRF die Geschichte als persönlichen
-  Lebenslauf erzählt statt als institutionelle Chronologie. SRF nennt ein
-  falsches Strafmass (bedingt statt unbedingt), verschweigt die Operation der
-  Bundesanwaltschaft am selben Tag und das Urteil des Bundesstrafgerichts von
-  2024, und ordnet das Jugendstrafrecht nicht in den gesetzlichen Rahmen ein.
-  Damit wird der Rückfall als Charakterzug einer Person dargestellt statt als
-  Ergebnis von Gesetzen und Behördenentscheiden.
+- Art. 25 JStG
+- Art. 260ter StGB
+- Art. 66a StGB
+- AQ/IS-Gesetz
+- Ausschaffungsinitiative
+- präventive Terrormassnahmen
+these: SRF rahmt eine Anti-Terror-Razzia als persönlichen Lebenslauf eines Unbelehrbaren und verschweigt
+  dabei die institutionellen Entscheide, Gesetzesgrundlagen, das korrekte Strafmass und das Urteil von
+  2024.
+zusammenfassung: Der 9min-Artikel analysiert einen SRF-Beitrag über einen mutmasslichen IS-Unterstützer
+  und kritisiert, dass SRF die Geschichte als persönlichen Lebenslauf erzählt statt als institutionelle
+  Chronologie. SRF nennt ein falsches Strafmass (bedingt statt unbedingt), verschweigt die Operation der
+  Bundesanwaltschaft am selben Tag und das Urteil des Bundesstrafgerichts von 2024, und ordnet das Jugendstrafrecht
+  nicht in den gesetzlichen Rahmen ein. Damit wird der Rückfall als Charakterzug einer Person dargestellt
+  statt als Ergebnis von Gesetzen und Behördenentscheiden.
 kritik_schwere: 3
 muster_id: M011
+beanstandung:
+  publikation: 'Schweiz Aktuell, «Mutmassliche IS-Unterstützer in der Schweiz: Immer wieder ‹Vedad›»'
+  publiziert: '2026-11-30'
+  format: online
+  punkte:
+  - id: p1
+    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+    zitat: 'Die Strafe: Elf Monate unbedingt.'
+    text: Das Jugendgericht Winterthur verurteilte die Geschwister am 27.2.2019 zu bedingten Freiheitsstrafen
+      von zehn und elf Monaten mit einem Jahr Probezeit und rechnete dem Bruder zehn der elf Monate an.
+      Die einzige konkrete Strafangabe im Beitrag ist damit falsch und prägt den Eindruck einer wirkungslosen
+      Strafe.
+    kurz: Strafe von 2019 war bedingt, nicht unbedingt
+  - id: p2
+    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+    zitat: Heute Montag wurde der 29-Jährige aus Winterthur erneut festgenommen, mit fünf weiteren mutmasslichen
+      Terrorismusunterstützern.
+    text: Der Beitrag nennt weder die Bundesanwaltschaft und fedpol als handelnde Behörden noch die 19
+      Hausdurchsuchungen in SH, ZH und TG noch den Tatvorwurf der Unterstützung von Al-Qaïda und IS. Auch
+      dass die Schaffhauser Polizei die Moschee in Neuhausen wegen Radikalisierungsverdachts schloss,
+      fehlt.
+    kurz: Behörden und aktueller Tatvorwurf der Razzia fehlen
+  - id: p3
+    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+    zitat: Vedad wird festgenommen, bleibt bis im Juli 2020 in Untersuchungshaft.
+    text: Die Chronologie endet 2020 und verschweigt, dass die Berufungskammer des Bundesstrafgerichts
+      den Mann 2024 wegen mehrfacher Widerhandlung gegen das IS-Verbot und Betrugs zu 34 Monaten verurteilte,
+      davon 18 bedingt. Dieses Urteil wird nur als Beleg («gemäss einem späteren Urteil») ohne Gericht,
+      Datum und Strafmass herangezogen.
+    kurz: Urteil des Bundesstrafgerichts von 2024 fehlt
+  - id: p4
+    grund: Erkennbarkeit von Meinungen (Art. 4 Abs. 2 RTVG)
+    zitat: Die früheren Gefängnisaufenthalte und eine verordnete Behandlung haben offenbar kaum Wirkung
+      gezeigt.
+    text: Die Wertung erscheint als Tatsache, ohne dass der Beitrag sagt, welche Behandlung von wem und
+      für welchen Zeitraum angeordnet wurde, und ohne Quelle für das «offenbar». Das Urteil von 2024 und
+      dessen Vollzug, die zur Beurteilung nötig wären, werden nicht erwähnt.
+    kurz: Wertung zur Wirkung der Massnahmen ohne Grundlage
 ---
 
 *Zwölf Jahre, drei Festnahmen, zwei Gerichtsurteile, und in der ganzen Chronologie, die SRF zum Fall «Vedad» ausbreitet, trägt eine einzige Behörde einen Namen: die Jugendanwaltschaft im ersten Eintrag. Der Text beginnt mit dem Satz «Noch keine 30 Jahre alt, doch er weiss, wie es läuft: Festnahme, Strafverfahren, Urteil – der junge Mann kennt das». Damit wird die Wiederholung zum Charakterzug eines Menschen und nicht zum Ergebnis von Gesetzen und Entscheiden. Verschwiegen werden die Operation der Bundesanwaltschaft vom selben Tag und das zweite Urteil von 2024, und das einzige genannte Strafmass ist falsch. Wer als Stimmbürger über Strafrahmen, Landesverweisung und präventive Terrormassnahmen mitbestimmt, erfährt nicht, welches Gesetz galt, wer urteilte und was die Urteile bewirkt haben.*

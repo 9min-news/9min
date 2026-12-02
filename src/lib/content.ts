@@ -22,6 +22,13 @@ export type Verfassung = {
   at?: string
 }
 
+export type Beanstandung = {
+  publikation: string
+  publiziert: string   // YYYY-MM-DD, date of the critiqued publication (deadline: +20 days)
+  format: 'online' | 'sendung'
+  punkte: { id: string; grund: string; zitat: string; text: string; kurz: string }[]
+}
+
 export interface ArticleFrontmatter {
   title: string
   subtitle?: string
@@ -62,6 +69,7 @@ export interface ArticleFrontmatter {
   // Editorial
   kritik_schwere?: 1 | 2 | 3
   verfassung?: Verfassung
+  beanstandung?: Beanstandung
   verwandte_artikel?: string[]
   muster_id?: string
 }

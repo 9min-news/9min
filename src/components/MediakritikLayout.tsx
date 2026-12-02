@@ -9,6 +9,7 @@ import { BookmarkButton } from './BookmarkButton'
 import { ArticleCard } from './ArticleCard'
 import { mdxComponents } from './mdx'
 import { VerfassungBox } from './VerfassungBox'
+import { BeanstandenBox } from './BeanstandenBox'
 import { formatDate, calculateReadingTime } from '@/lib/utils'
 import { getAllArticles } from '@/lib/content'
 import { getAllMuster } from '@/lib/muster'
@@ -228,6 +229,9 @@ export async function MediakritikLayout({ article }: { article: Article }) {
         </div>
 
         {frontmatter.verfassung && <VerfassungBox v={frontmatter.verfassung} />}
+        {frontmatter.beanstandung && (frontmatter.verfassung?.gesamt ?? 0) >= 3 && (
+          <BeanstandenBox b={frontmatter.beanstandung} url={frontmatter.quelle_url} />
+        )}
 
         {/* Closing gold line */}
         <div
