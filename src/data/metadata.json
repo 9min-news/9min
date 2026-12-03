@@ -1,5 +1,350 @@
 [
   {
+    "slug": "das-feuerwerksverbot-fuer-das-die-firmen-geradestehen-sollen",
+    "title": "Das Feuerwerksverbot, für das die Firmen geradestehen sollen",
+    "date": "2026-12-03",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/das-feuerwerksverbot-fuer-das-die-firmen-geradestehen-sollen.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Abstimmungen",
+      "Demokratie"
+    ],
+    "themen": [
+      "Feuerwerksverbot",
+      "Abstimmungsberichterstattung",
+      "Föderalismus",
+      "Regionaljournalismus",
+      "direkte Demokratie"
+    ],
+    "tags": [
+      "Feuerwerksinitiative",
+      "Regionaljournal",
+      "Siegerinterview",
+      "Framing",
+      "Auslassung",
+      "Föderalismus",
+      "Verfassungsartikel 74a",
+      "Aargau"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Er hat die Initiative angestossen: Freut er sich auf Silvester?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Selektion"
+    ],
+    "personen": [
+      "Roman Huber",
+      "Corinne Meister"
+    ],
+    "institutionen": [
+      "SRF",
+      "Bundeskanzlei",
+      "Bundesrat",
+      "Parlament",
+      "Nationalrat",
+      "Ständerat",
+      "SVP",
+      "FDP",
+      "Grüne",
+      "Verein Tierschutz Helfer",
+      "Weco Suisse"
+    ],
+    "gesetze_vorlagen": [
+      "Feuerwerksinitiative",
+      "Verfassungsartikel 74a",
+      "indirekter Gegenvorschlag",
+      "kantonale Volksinitiative zum Schutz von Menschen, Tieren und Umwelt vor privaten Feuerwerken (Aargau 2015)"
+    ],
+    "these": "SRF rahmt einen politischen Verfassungsentscheid mit Verlierern als persönliche Erfolgsgeschichte des Initianten und blendet die Kosten, die regionale Vorgeschichte, den Vollzug und die Gegenseite systematisch aus.",
+    "zusammenfassung": "Der Artikel analysiert einen SRF-Regionaljournal-Beitrag, der den Initianten der Feuerwerksinitiative porträtiert und das Verbot als Vorfreude auf einen leisen Silvester inszeniert. Kritisiert werden die fehlende Erwähnung der Aargauer Vorgeschichte, des 1. August als weiteres betroffenes Datum, der Übergangsfrist und der Gegnerargumente. Der Beitrag personalisiere einen politischen Entscheid und überlasse die Kostenfrage dem Sieger, ohne sie journalistisch zu prüfen.",
+    "quelle_datum": "2026-12-01",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Regionaljournal Aargau Solothurn",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M011"
+  },
+  {
+    "slug": "der-hueter-der-genfer-konventionen-soll-partei-ergreifen",
+    "title": "Der Hüter der Genfer Konventionen soll Partei ergreifen",
+    "date": "2026-12-03",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/der-hueter-der-genfer-konventionen-soll-partei-ergreifen.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "EU/Aussenpolitik",
+      "Sicherheitspolitik"
+    ],
+    "themen": [
+      "Neutralitätspolitik Schweiz",
+      "Nahost-Konflikt und Gaza",
+      "Genfer Konventionen Depositarrolle",
+      "EU-Sanktionen und Schweiz",
+      "Völkerrechtliche Einordnung Völkermordvorwurf"
+    ],
+    "tags": [
+      "Neutralität",
+      "Depositarstaat",
+      "Genfer Konventionen",
+      "Sanktionen",
+      "Völkermordvorwurf",
+      "SRF",
+      "Jean-Daniel Ruch",
+      "Cassis"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Ex-Botschafter wirft Schweiz Passivität in der Nahost-Politik vor",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Jean-Daniel Ruch",
+      "Carla Del Ponte",
+      "Ignazio Cassis"
+    ],
+    "institutionen": [
+      "SRF",
+      "EDA",
+      "Bundesrat",
+      "Seco",
+      "EU",
+      "UNO",
+      "OSZE",
+      "Internationaler Gerichtshof",
+      "Internationaler Strafgerichtshof",
+      "Genfer Konventionen"
+    ],
+    "gesetze_vorlagen": [
+      "Embargogesetz"
+    ],
+    "these": "Der SRF-Beitrag rahmt die neutrale Zurückhaltung der Schweiz als Passivität, indem er das Wort Neutralität konsequent auslässt und die Depositarrolle einseitig als Anklagepflicht statt als Vermittlerpflicht darstellt.",
+    "zusammenfassung": "9min.ch kritisiert einen SRF-Beitrag, in dem Ex-Botschafter Ruch der Schweiz Passivität in der Nahost-Politik vorwirft. Der Beitrag erwähne das Wort Neutralität kein einziges Mal, lasse den rechtlichen Kontext des Völkermordvorwurfs ebenso weg wie die vollständige berufliche Laufbahn Ruchs und die tatsächliche Tätigkeit der Schweiz als Depositarstaat. Dadurch erscheine Zurückhaltung als Defizit statt als politisches Prinzip.",
+    "quelle_datum": "2026-12-01",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009"
+  },
+  {
+    "slug": "dreimal-nein-diesmal-keine-frage",
+    "title": "Dreimal Nein, diesmal keine Frage",
+    "date": "2026-12-03",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/dreimal-nein-diesmal-keine-frage.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Wirtschaft"
+    ],
+    "themen": [
+      "Olympische Winterspiele 2038",
+      "Volksabstimmung/Referendum",
+      "öffentliche Ausgaben",
+      "Medienberichterstattung",
+      "Kostenhaftung"
+    ],
+    "tags": [
+      "Olympia",
+      "SRF",
+      "Volksabstimmung",
+      "Ständerat",
+      "Bundesrat",
+      "Kosten",
+      "Defizitgarantie",
+      "Framing"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "90 Jahre nach St. Moritz rückt Olympia in der Schweiz näher",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Gmür-Schönenberger",
+      "Engler",
+      "Dieth",
+      "Metzler",
+      "Pfister"
+    ],
+    "institutionen": [
+      "SRF",
+      "Bundesrat",
+      "Ständerat",
+      "Nationalrat",
+      "Swiss Olympic",
+      "IOC",
+      "SVP",
+      "SP",
+      "Grüne",
+      "Gewerkschaftsbund",
+      "Organisationsverein"
+    ],
+    "gesetze_vorlagen": [
+      "Planungsbeschluss Olympia 2038"
+    ],
+    "these": "SRF rahmt den einstimmigen Ständeratsentscheid für Olympia 2038 als Jubiläum, verschweigt aber drei Volksnein, die Gesamtsumme von 2,2 Milliarden Franken und die offene Haftungslücke, und stellt den Verzicht auf eine Volksabstimmung als Verfahrensdetail dar statt als politische Entscheidung mit Absender.",
+    "zusammenfassung": "Der Artikel kritisiert den SRF-Beitrag zu Olympia 2038, weil er drei vorherige Volksnein (Graubünden 2013/2017, Wallis 2018) verschweigt, das Gesamtbudget von 2,2 Milliarden Franken nicht nennt und die Frage der Defizithaftung offen lässt. Zudem wird der Verzicht auf ein fakultatives Referendum als Verfahrensdetail dargestellt, obwohl eine breite Allianz von SVP bis Grünen eine Volksabstimmung gefordert hatte. Die Berichterstattung zitiert nur Pro-Stimmen und rahmt den Entscheid als Jubiläum statt als politische Wahl.",
+    "quelle_datum": "2026-12-02",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M010"
+  },
+  {
+    "slug": "srf-rechnet-die-13-ahv-nur-am-rentenalter-ab",
+    "title": "SRF rechnet die 13. AHV nur am Rentenalter ab",
+    "date": "2026-12-03",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/srf-rechnet-die-13-ahv-nur-am-rentenalter-ab.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Abstimmungen",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "13. AHV-Rente Finanzierung",
+      "Rentenalter-Debatte",
+      "Medien-Framing bei Sozialversicherungen",
+      "Direkte Demokratie und Preisinformation"
+    ],
+    "tags": [
+      "13. AHV",
+      "Rentenalter",
+      "Finanzierung",
+      "SRF",
+      "Framing",
+      "Auslassung",
+      "Umlageverfahren",
+      "Bundesbeitrag"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Wie viel länger müssten wir arbeiten, um die 13. AHV zu bezahlen?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Mühlemann"
+    ],
+    "institutionen": [
+      "SRF",
+      "BSV",
+      "Bund",
+      "SP",
+      "Grüne",
+      "Gewerkschaften",
+      "Arbeitgeberverband",
+      "Economiesuisse",
+      "Gewerkschaftsbund"
+    ],
+    "gesetze_vorlagen": [
+      "13. AHV-Rente",
+      "Rentenalter 66",
+      "Mehrwertsteuererhöhung"
+    ],
+    "these": "SRF rechnet die Kosten der 13. AHV-Rente ausschliesslich in Arbeitsmonaten durch ein höheres Rentenalter ab und lässt alle anderen Finanzierungswege unbeziffert, was das demokratische Preisblatt unvollständig und verzerrt macht.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Beitrag vom 30.11.2026, der die Kosten der 13. AHV-Rente nur in Arbeitsmonaten durch ein höheres Rentenalter beziffert. Kritisiert wird, dass andere Finanzierungswege wie Lohnprozente, Steuern oder Fondsverzehr unbeziffert bleiben, der Bundesbeitrag in einer Infobox verschwindet und das «wir» nur Erwerbstätige umfasst. Die Asymmetrie zeigt sich auch darin, dass Unschärfe nur bei bürgerlichen Akteuren moniert wird, nicht bei linken.",
+    "quelle_datum": "2026-11-30",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Heute Morgen",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004"
+  },
+  {
+    "slug": "wer-entscheidet-wofuer-der-staat-punkte-verteilt",
+    "title": "Wer entscheidet, wofür der Staat Punkte verteilt?",
+    "date": "2026-12-03",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/wer-entscheidet-wofuer-der-staat-punkte-verteilt.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Social Scoring",
+      "staatliche Verhaltenssteuerung",
+      "Datenschutz",
+      "Medienberichterstattung",
+      "Demokratische Kontrolle"
+    ],
+    "tags": [
+      "Social Scoring",
+      "TA-Swiss",
+      "Studie",
+      "SRF",
+      "Auslassung",
+      "China-Assoziation",
+      "Datenschutzgesetz",
+      "Interessenkonflikt"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Studie warnt: Behörden nutzen vermehrt Punktesystem",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Huma Khamis",
+      "Johan Rochel",
+      "Nicolas Grosjean"
+    ],
+    "institutionen": [
+      "SRF",
+      "RTS",
+      "TA-Swiss",
+      "Akademien der Wissenschaften Schweiz",
+      "Bund",
+      "Staatssekretariat für Migration",
+      "EDÖB",
+      "Basler Verkehrsbetriebe",
+      "EPFL",
+      "Interface Politikstudien",
+      "ethix",
+      "Europarat",
+      "EU"
+    ],
+    "gesetze_vorlagen": [
+      "Datenschutzgesetz",
+      "EU AI Act",
+      "KI-Rahmenübereinkommen des Europarats",
+      "Bundesverfassung Art. 5"
+    ],
+    "these": "SRF meldet eine Warnung vor staatlichem Social Scoring, lässt aber die konkreten roten Linien und härteren Schweizer Fälle weg, die die eigene Quelle bietet, und verschweigt einen Interessenkonflikt durch eine RTS-Journalistin in der Begleitgruppe.",
+    "zusammenfassung": "Der Artikel analysiert einen SRF-Beitrag über eine TA-Swiss-Studie zu Social Scoring in der Schweiz. SRF zeige nur das harmloseste Beispiel (Basler Tram), übernehme die China-Assoziation ohne die Einordnung der Studie und lasse die konkreten roten Linien sowie härtere Fälle wie das KI-Zuweisungssystem des Staatssekretariats für Migration weg. Zudem werde der bestehende Datenschutzrahmen verschwiegen und ein Interessenkonflikt durch die RTS-Journalistin Huma Khamis in der Begleitgruppe der Studie nicht markiert.",
+    "quelle_datum": "2026-11-27",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M006"
+  },
+  {
     "slug": "98-zu-0-und-srf-meldet-romanisch-unter-druck",
     "title": "98 zu 0, und SRF meldet «Romanisch unter Druck»",
     "date": "2026-12-02",
