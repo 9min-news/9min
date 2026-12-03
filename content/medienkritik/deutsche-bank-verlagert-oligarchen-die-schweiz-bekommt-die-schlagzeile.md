@@ -1,112 +1,134 @@
 ---
-title: 'Deutsche Bank verlagert Oligarchen, die Schweiz bekommt die Schlagzeile'
+title: Deutsche Bank verlagert Oligarchen, die Schweiz bekommt die Schlagzeile
 date: '2026-11-18'
 status: published
 type: medienkritik
-coverImage: >-
-  /images/medienkritik/deutsche-bank-verlagert-oligarchen-die-schweiz-bekommt-die-schlagzeile.webp
+coverImage: /images/medienkritik/deutsche-bank-verlagert-oligarchen-die-schweiz-bekommt-die-schlagzeile.webp
 tweetId: ''
 categories:
-  - SRF/SRG
-  - Wirtschaft
-  - Medienrecht
+- SRF/SRG
+- Wirtschaft
+- Medienrecht
 tags:
-  - Bankgeheimnis
-  - Deutsche Bank
-  - Oligarchen
-  - Framing
-  - Schweiz als Drehscheibe
-  - automatischer Informationsaustausch
-  - Russland-Sanktionen
-  - Subjektverschiebung
+- Bankgeheimnis
+- Deutsche Bank
+- Oligarchen
+- Framing
+- Schweiz als Drehscheibe
+- automatischer Informationsaustausch
+- Russland-Sanktionen
+- Subjektverschiebung
 seo:
-  description: >-
-    SRF 10vor10 stellt Buchungen der Deutschen Bank von 2015 als Eigenschaft der
-    Schweiz dar. Die Stellungnahme der Bank und die Rechtslage seit 2018 fehlen.
-kritisiertes_medium: SRF
+  description: SRF 10vor10 stellt Buchungen der Deutschen Bank von 2015 als Eigenschaft der Schweiz dar.
+    Die Stellungnahme der Bank und die Rechtslage seit 2018 fehlen.
+kritisiertes_medium: 10vor10
 kritisierter_beitrag: Die Schweiz als Drehscheibe für heikle Geschäfte mit Oligarchen
-quelle_url: >-
-  https://www.srf.ch/news/wirtschaft/datenleck-bei-deutsche-bank-die-schweiz-als-drehscheibe-fuer-heikle-geschaefte-mit-oligarchen
+quelle_url: https://www.srf.ch/news/wirtschaft/datenleck-bei-deutsche-bank-die-schweiz-als-drehscheibe-fuer-heikle-geschaefte-mit-oligarchen
 quelle_datum: '2026-11-17'
-quelle_format: Broadcast
+quelle_format: Online-Artikel
 quelle_sendung: 10vor10
 quelle_redaktion: SRF News
 verfassung:
   gesamt: 3
   sachgerecht:
     stufe: 3
-    begruendung: >-
-      Pieths Vermutung («wohl weil die Privatsphäre hier besonders geschützt
-      ist») wird in eigener Stimme zur Feststellung «Der Grund: das Schweizer
-      Bankgeheimnis», und die Gegendarstellung der Deutschen Bank, die genau
-      dieses Motiv bestreitet, fehlt. Das «nichts Illegales» von Kunz, die
-      fehlenden Belege und die Einschränkung auf 2015 stehen offen im Text und
-      mildern die Bewertung, korrigieren aber nicht den Titel, der eine
-      Momentaufnahme von 2015 im Präsens zur Eigenschaft der Schweiz macht.
+    begruendung: 'Pieths Vermutung («wohl weil die Privatsphäre hier besonders geschützt ist») wird in
+      eigener Stimme zur Feststellung «Der Grund: das Schweizer Bankgeheimnis», und die Gegendarstellung
+      der Deutschen Bank, die genau dieses Motiv bestreitet, fehlt. Das «nichts Illegales» von Kunz, die
+      fehlenden Belege und die Einschränkung auf 2015 stehen offen im Text und mildern die Bewertung,
+      korrigieren aber nicht den Titel, der eine Momentaufnahme von 2015 im Präsens zur Eigenschaft der
+      Schweiz macht.'
   vielfalt:
     stufe: 2
-    begruendung: >-
-      Zwei Experten mit gegensätzlichen Einschätzungen kommen zu Wort. Die
-      Betroffene, der ein Motiv unterstellt wird, bleibt ohne Stimme, und die
-      Finma erscheint nur mit einem Textbaustein über künftige Massnahmen.
+    begruendung: Zwei Experten mit gegensätzlichen Einschätzungen kommen zu Wort. Die Betroffene, der
+      ein Motiv unterstellt wird, bleibt ohne Stimme, und die Finma erscheint nur mit einem Textbaustein
+      über künftige Massnahmen.
   meinungsbildung:
     stufe: 2
-    begruendung: >-
-      Es fehlt die Vorgeschichte, die ein eigenes Urteil erst möglich macht: der
-      automatische Informationsaustausch ab 2017/2018, die Übernahme der
-      EU-Sanktionen 2022 und die Busse von 2017 für Russlandgeschäfte über
-      Moskau, London und New York. Ungenannt bleiben auch die Urheber der
-      Recherche und die Behörden, die die Bank zur Änderung gezwungen haben.
-      «Der Grossteil» wird nicht als Anteil am Russlandgeschäft einer einzigen
-      Bank eingeordnet.
+    begruendung: 'Es fehlt die Vorgeschichte, die ein eigenes Urteil erst möglich macht: der automatische
+      Informationsaustausch ab 2017/2018, die Übernahme der EU-Sanktionen 2022 und die Busse von 2017
+      für Russlandgeschäfte über Moskau, London und New York. Ungenannt bleiben auch die Urheber der Recherche
+      und die Behörden, die die Bank zur Änderung gezwungen haben. «Der Grossteil» wird nicht als Anteil
+      am Russlandgeschäft einer einzigen Bank eingeordnet.'
   ombudsstelle: möglich
-  satz: >-
-    Der Beitrag erklärt die Vermutung eines Experten zur Ursache, verschweigt
-    die Gegendarstellung der Deutschen Bank und macht im Titel aus der
-    Buchungspraxis einer Frankfurter Bank von 2015 eine heutige Eigenschaft der
-    Schweiz.
+  satz: Der Beitrag erklärt die Vermutung eines Experten zur Ursache, verschweigt die Gegendarstellung
+    der Deutschen Bank und macht im Titel aus der Buchungspraxis einer Frankfurter Bank von 2015 eine
+    heutige Eigenschaft der Schweiz.
   at: '2026-11-18'
 themen:
-  - Bankgeheimnis im Fokus
-  - Framing des Finanzplatzes Schweiz
-  - Oligarchen-Geschäfte der Deutschen Bank
-  - Verantwortungszurechnung in der Berichterstattung
+- Bankgeheimnis im Fokus
+- Framing des Finanzplatzes Schweiz
+- Oligarchen-Geschäfte der Deutschen Bank
+- Verantwortungszurechnung in der Berichterstattung
 kritisierter_autor: ''
 kritik_typ:
-  - Framing
-  - Auslassung
-  - Kontextmangel
+- Framing
+- Auslassung
+- Kontextmangel
 personen:
-  - Pieth
-  - Kunz
-  - Trump
-  - Epstein
-  - Putin
+- Pieth
+- Kunz
+- Trump
+- Epstein
+- Putin
 institutionen:
-  - Deutsche Bank
-  - SRF
-  - Finma
-  - Bundesrat
-  - Tages-Anzeiger
-  - Tamedia
+- Deutsche Bank
+- SRF
+- Finma
+- Bundesrat
+- Tages-Anzeiger
+- Tamedia
 gesetze_vorlagen:
-  - automatischer Informationsaustausch
-  - EU-Sanktionen gegen Russland
-these: >-
-  Der SRF-Beitrag rahmt die Buchungspraxis einer Frankfurter Bank aus dem Jahr
-  2015 als Wesensmerkmal der Schweiz und verschiebt damit die Haftung vom
-  handelnden Akteur auf das Land und seinen Rechtsrahmen.
-zusammenfassung: >-
-  9min.ch kritisiert den SRF-Beitrag, weil er die Buchungspraxis der Deutschen
-  Bank aus dem Jahr 2015 im Titel als Eigenschaft der Schweiz darstellt, während
-  die Entlastung im Text bleibt. Der Beitrag lasse die Gegendarstellung der Bank
-  weg, verschweige den automatischen Informationsaustausch und die
-  Sanktionsübernahme durch den Bundesrat sowie die Frage nach
-  Entscheidungsträgern und Aufsicht. Dadurch entstehe ein Imageschaden für den
-  Finanzplatz und das Bankkundengeheimnis, der durch das Framing selbst
-  hergestellt werde.
+- automatischer Informationsaustausch
+- EU-Sanktionen gegen Russland
+these: Der SRF-Beitrag rahmt die Buchungspraxis einer Frankfurter Bank aus dem Jahr 2015 als Wesensmerkmal
+  der Schweiz und verschiebt damit die Haftung vom handelnden Akteur auf das Land und seinen Rechtsrahmen.
+zusammenfassung: 9min.ch kritisiert den SRF-Beitrag, weil er die Buchungspraxis der Deutschen Bank aus
+  dem Jahr 2015 im Titel als Eigenschaft der Schweiz darstellt, während die Entlastung im Text bleibt.
+  Der Beitrag lasse die Gegendarstellung der Bank weg, verschweige den automatischen Informationsaustausch
+  und die Sanktionsübernahme durch den Bundesrat sowie die Frage nach Entscheidungsträgern und Aufsicht.
+  Dadurch entstehe ein Imageschaden für den Finanzplatz und das Bankkundengeheimnis, der durch das Framing
+  selbst hergestellt werde.
 kritik_schwere: 3
 muster_id: M006
+beanstandung:
+  publikation: 10vor10, «Die Schweiz als Drehscheibe für heikle Geschäfte mit Oligarchen»
+  publiziert: '2026-11-17'
+  format: online
+  punkte:
+  - id: p1
+    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+    zitat: Die Schweiz als Drehscheibe für heikle Geschäfte mit Oligarchen
+    text: Der Titel beschreibt im Präsens einen Zustand. Die Daten belegen jedoch nur die Buchungspraxis
+      eines einzelnen Instituts «zumindest 2015», rund 60 Prozent seiner Russland-Aktivitäten. Nicht erwähnt
+      wird, dass die Schweiz seit 2017 Kontodaten für den automatischen Informationsaustausch sammelt,
+      diesen mit Russland ab Anfang 2018 anwandte und am 28. Februar 2022 die EU-Sanktionen übernahm.
+    kurz: Titel stellt Lage von 2015 als heutigen Zustand dar
+  - id: p2
+    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+    zitat: Die Deutsche Bank hat die Hochrisiko-Kunden in die Schweiz verlagert, wohl weil die Privatsphäre
+      hier besonders geschützt ist.
+    text: Der Bank wird ein Motiv unterstellt, ihre Stellungnahme gegenüber den Recherche-Medien fehlt
+      aber. Darin bestreitet sie, russische Kunden vor Behörden verbergen zu wollen, und begründet die
+      Konzentration in der Schweiz mit der Komplexität der Vermögensverwaltung.
+    kurz: Stellungnahme der Deutschen Bank fehlt
+  - id: p3
+    grund: Erkennbarkeit von Meinungen (Art. 4 Abs. 2 RTVG)
+    zitat: 'So hätten sie den Datenaustausch mit anderen Ländern limitieren können. Der Grund: das Schweizer
+      Bankgeheimnis.'
+    text: Der Experte äussert eine Vermutung («wohl»), die Redaktion stellt sie in eigener Stimme als
+      feststehende Ursache dar. Unerwähnt bleibt, dass die Deutsche Bank 2017 wegen russischer «Mirror
+      Trades» über Moskau, London und New York mit rund 630 Millionen Dollar gebüsst wurde, also ohne
+      Bezug zum Schweizer Bankgeheimnis.
+    kurz: Expertenvermutung wird als redaktionelle Tatsache dargestellt
+  - id: p4
+    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+    zitat: Diese Bestimmungen habe die Bank nun offenbar benutzt, um keine Daten weiterzugeben, nicht
+      einmal ans Mutterhaus.
+    text: Der Beitrag nennt weder die angeblichen nachrichtendienstlichen Normen im Strafgesetzbuch, noch
+      prüft er, ob diese eine Weitergabe an die Konzernzentrale tatsächlich verbieten. Damit bleibt offen,
+      ob die Zurückhaltung gegenüber Frankfurt gesetzlich vorgegeben war oder ein Entscheid der Bank.
+    kurz: Rechtsgrundlage für Schweigen gegenüber Mutterhaus nicht belegt
 ---
 
 *Das einzige Bild des Beitrags zeigt laut Legende «Der Hauptsitz der Deutschen Bank in Frankfurt am Main». Die Überschrift darüber nennt die Schweiz. Im Text sagt der eigene Experte, die Bank habe «die Hochrisiko-Kunden in die Schweiz verlagert». Der zweite Experte findet «nichts Illegales», und die Zahl, die alles trägt, gilt «zumindest 2015». Das Publikum erfährt nicht, dass die Deutsche Bank den Vorwurf bestreitet, und auch nicht, dass die Schweiz seither Kontodaten automatisch austauscht und die Russland-Sanktionen übernommen hat. Auf dem Spiel steht mehr als ein Imageschaden: Wird das Bankkundengeheimnis, das jedem Sparer gleich zusteht, zur Ursache eines Konzernversagens erklärt, gerät die finanzielle Privatsphäre aller unter Verdacht. Gleichzeitig verschwindet die Frage, wer entschieden und wer beaufsichtigt hat.*

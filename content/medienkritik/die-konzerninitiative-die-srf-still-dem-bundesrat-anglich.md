@@ -1,33 +1,29 @@
 ---
-title: 'Die Konzerninitiative, die SRF still dem Bundesrat anglich'
+title: Die Konzerninitiative, die SRF still dem Bundesrat anglich
 date: '2026-11-26'
 status: published
 type: medienkritik
-coverImage: >-
-  /images/medienkritik/die-konzerninitiative-die-srf-still-dem-bundesrat-anglich.webp
+coverImage: /images/medienkritik/die-konzerninitiative-die-srf-still-dem-bundesrat-anglich.webp
 tweetId: ''
 categories:
-  - SRF/SRG
-  - Abstimmungen
-  - EU/Aussenpolitik
+- SRF/SRG
+- Abstimmungen
+- EU/Aussenpolitik
 tags:
-  - Konzernverantwortungsinitiative
-  - stille Änderung
-  - EU-Lieferkettenrichtlinie
-  - Bundesrat
-  - Gegenvorschlag
-  - Infobox
-  - Korrekturhinweis
-  - Volksmehr 2020
+- Konzernverantwortungsinitiative
+- stille Änderung
+- EU-Lieferkettenrichtlinie
+- Bundesrat
+- Gegenvorschlag
+- Infobox
+- Korrekturhinweis
+- Volksmehr 2020
 seo:
-  description: >-
-    SRF nennt in der Infobox zur Konzerninitiative plötzlich die Schwellen des
-    Bundesrats: 5000 statt 1000 Angestellte, ohne Korrekturhinweis. Die
-    Differenz fehlt.
-kritisiertes_medium: SRF News
+  description: 'SRF nennt in der Infobox zur Konzerninitiative plötzlich die Schwellen des Bundesrats:
+    5000 statt 1000 Angestellte, ohne Korrekturhinweis. Die Differenz fehlt.'
+kritisiertes_medium: SRF 4 News
 kritisierter_beitrag: 'Konzernverantwortung: Bundesrat passt sich der EU an'
-quelle_url: >-
-  https://www.srf.ch/news/schweiz/gegenvorschlag-zu-initiative-konzernverantwortung-bundesrat-passt-sich-der-eu-an
+quelle_url: https://www.srf.ch/news/schweiz/gegenvorschlag-zu-initiative-konzernverantwortung-bundesrat-passt-sich-der-eu-an
 quelle_datum: '2026-11-25'
 quelle_format: Online-Artikel
 quelle_sendung: SRF 4 News
@@ -36,85 +32,109 @@ verfassung:
   gesamt: 3
   sachgerecht:
     stufe: 3
-    begruendung: >-
-      Die Infobox schreibt der Initiative nach einer Änderung ohne Hinweis die
-      Schwelle des Bundesrats zu (5000 Angestellte, 1,5 Milliarden statt 1000
-      und 450 Millionen) und tilgt damit den Kernunterschied der Vorlage. Der
-      Titel macht zudem die Selbstauskunft der Regierung zur EU-Konformität zur
-      Tatsache, obwohl economiesuisse diese bestritt. Der Fliesstext arbeitet
-      sorgfältig, er zitiert die Beweislastregel wörtlich und weist die Zahl der
-      betroffenen Konzerne dem Bundesrat zu.
+    begruendung: Die Infobox schreibt der Initiative nach einer Änderung ohne Hinweis die Schwelle des
+      Bundesrats zu (5000 Angestellte, 1,5 Milliarden statt 1000 und 450 Millionen) und tilgt damit den
+      Kernunterschied der Vorlage. Der Titel macht zudem die Selbstauskunft der Regierung zur EU-Konformität
+      zur Tatsache, obwohl economiesuisse diese bestritt. Der Fliesstext arbeitet sorgfältig, er zitiert
+      die Beweislastregel wörtlich und weist die Zahl der betroffenen Konzerne dem Bundesrat zu.
   vielfalt:
     stufe: 2
-    begruendung: >-
-      Ausser dem Bundesrat kommt niemand zu Wort, obwohl Koalition für
-      Konzernverantwortung, Grüne, FDP, GLP und economiesuisse am selben Tag
-      Stellung nahmen. Initianten und Wirtschaft fehlen gleichermassen, keine
-      Seite wird bevorzugt, und die Abstimmung steht nicht unmittelbar bevor.
+    begruendung: Ausser dem Bundesrat kommt niemand zu Wort, obwohl Koalition für Konzernverantwortung,
+      Grüne, FDP, GLP und economiesuisse am selben Tag Stellung nahmen. Initianten und Wirtschaft fehlen
+      gleichermassen, keine Seite wird bevorzugt, und die Abstimmung steht nicht unmittelbar bevor.
   meinungsbildung:
     stufe: 3
-    begruendung: >-
-      Auf der Seite tragen Initiative und Gegenvorschlag dieselbe Zahl. Damit
-      kann der Leser zum entscheidenden Punkt, der Differenz zwischen 1000 und
-      5000, kein eigenes Urteil bilden. Zudem fehlen die Lockerung der
-      EU-Lieferkettenrichtlinie durch den Omnibus I als Ursprung der Schwelle,
+    begruendung: Auf der Seite tragen Initiative und Gegenvorschlag dieselbe Zahl. Damit kann der Leser
+      zum entscheidenden Punkt, der Differenz zwischen 1000 und 5000, kein eigenes Urteil bilden. Zudem
+      fehlen die Lockerung der EU-Lieferkettenrichtlinie durch den Omnibus I als Ursprung der Schwelle,
       das Volksmehr von 2020 und die seit 2022 geltenden Regeln.
   ombudsstelle: aussichtsreich
-  satz: >-
-    Der Beitrag schreibt der Initiative nach einer Änderung ohne Hinweis die
-    Schwelle des Bundesrats zu und tilgt so den Kernunterschied zwischen beiden
-    Vorlagen. Zudem macht er die Selbstauskunft der Regierung zur EU-Angleichung
-    zum Titel, ohne die Lockerung des EU-Massstabs und die Einwände beider
+  satz: Der Beitrag schreibt der Initiative nach einer Änderung ohne Hinweis die Schwelle des Bundesrats
+    zu und tilgt so den Kernunterschied zwischen beiden Vorlagen. Zudem macht er die Selbstauskunft der
+    Regierung zur EU-Angleichung zum Titel, ohne die Lockerung des EU-Massstabs und die Einwände beider
     Seiten zu nennen.
   at: '2026-11-26'
 themen:
-  - Konzernverantwortungsinitiative
-  - Gegenvorschlag zur Konzernverantwortungsinitiative
-  - EU-Lieferkettenrichtlinie
-  - Stille Artikeländerung ohne Korrekturhinweis
-  - Volksabstimmung 2020
+- Konzernverantwortungsinitiative
+- Gegenvorschlag zur Konzernverantwortungsinitiative
+- EU-Lieferkettenrichtlinie
+- Stille Artikeländerung ohne Korrekturhinweis
+- Volksabstimmung 2020
 kritisierter_autor: ''
 kritik_typ:
-  - Auslassung
-  - Behördenpropaganda
-  - Framing
+- Auslassung
+- Behördenpropaganda
+- Framing
 personen:
-  - Meret Schneider
+- Meret Schneider
 institutionen:
-  - SRF
-  - Bundesrat
-  - EU
-  - EU-Parlament
-  - economiesuisse
-  - Swissholdings
-  - Koalition für Konzernverantwortung
-  - FDP
-  - GLP
-  - Grüne
-  - Revisionsaufsichtsbehörde
+- SRF
+- Bundesrat
+- EU
+- EU-Parlament
+- economiesuisse
+- Swissholdings
+- Koalition für Konzernverantwortung
+- FDP
+- GLP
+- Grüne
+- Revisionsaufsichtsbehörde
 gesetze_vorlagen:
-  - Konzernverantwortungsinitiative
-  - Gegenvorschlag zur Konzernverantwortungsinitiative
-  - EU-Lieferkettenrichtlinie
-  - Omnibus I
-  - indirekter Gegenvorschlag zur ersten Konzernverantwortungsinitiative
-these: >-
-  SRF hat durch eine stille Änderung der Infobox die zentrale Differenz zwischen
-  Initiative und Gegenvorschlag beseitigt und die Selbstauskunft des Bundesrats
-  als Tatsache präsentiert, wodurch der Stimmbürger die wesentliche Information
-  für seine Entscheidung verliert.
-zusammenfassung: >-
-  Der Artikel kritisiert, dass SRF in seinem Beitrag zur
-  Konzernverantwortungsinitiative nachträglich und ohne Korrekturhinweis die
-  Schwellenwerte der Initiative durch die des Bundesrats ersetzt hat, wodurch
-  die wichtigste Differenz zwischen den Vorlagen verschwand. Zudem wird die
-  EU-Konformität des Entwurfs im Titel als Tatsache präsentiert, obwohl sie vom
-  Bundesrat selbst stammt und von Wirtschaftsverbänden bestritten wird. Der
-  Beitrag lässt den Kontext der EU-Lockerung der Lieferkettenrichtlinie, das
-  Volksmehr von 2020 und die Stimmen von Initianten und Wirtschaft vollständig
-  fehlen.
+- Konzernverantwortungsinitiative
+- Gegenvorschlag zur Konzernverantwortungsinitiative
+- EU-Lieferkettenrichtlinie
+- Omnibus I
+- indirekter Gegenvorschlag zur ersten Konzernverantwortungsinitiative
+these: SRF hat durch eine stille Änderung der Infobox die zentrale Differenz zwischen Initiative und Gegenvorschlag
+  beseitigt und die Selbstauskunft des Bundesrats als Tatsache präsentiert, wodurch der Stimmbürger die
+  wesentliche Information für seine Entscheidung verliert.
+zusammenfassung: Der Artikel kritisiert, dass SRF in seinem Beitrag zur Konzernverantwortungsinitiative
+  nachträglich und ohne Korrekturhinweis die Schwellenwerte der Initiative durch die des Bundesrats ersetzt
+  hat, wodurch die wichtigste Differenz zwischen den Vorlagen verschwand. Zudem wird die EU-Konformität
+  des Entwurfs im Titel als Tatsache präsentiert, obwohl sie vom Bundesrat selbst stammt und von Wirtschaftsverbänden
+  bestritten wird. Der Beitrag lässt den Kontext der EU-Lockerung der Lieferkettenrichtlinie, das Volksmehr
+  von 2020 und die Stimmen von Initianten und Wirtschaft vollständig fehlen.
 kritik_schwere: 3
 muster_id: M005
+beanstandung:
+  publikation: 'SRF 4 News: «Konzernverantwortung: Bundesrat passt sich der EU an»'
+  publiziert: '2026-11-25'
+  format: online
+  punkte:
+  - id: p1
+    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+    zitat: Schweizer Konzerne mit mehr als 5000 Angestellten und einem Umsatz von 1.5 Milliarden Franken
+    text: Die Infobox «Das will die Initiative erreichen» nannte bei der Publikation am 25.11.2026 noch
+      1000 Angestellte und 450 Millionen Franken, wie auch die wortgleiche SRF-Box zur Einreichung vom
+      27.5.2025. Am 26.11.2026 stehen dort ohne Korrekturhinweis die Schwellen des bundesrätlichen Gegenvorschlags,
+      womit der zentrale Unterschied zwischen Initiative und Gegenvorschlag auf der Seite nicht mehr erkennbar
+      ist.
+    kurz: Infobox nennt Schwellen des Gegenvorschlags statt der Initiative
+  - id: p2
+    grund: Erkennbarkeit von Meinungen (Art. 4 Abs. 2 RTVG)
+    zitat: 'Konzernverantwortung: Bundesrat passt sich der EU an'
+    text: Im Text wird die EU-Orientierung korrekt im Konjunktiv dem Communiqué des Bundesrats zugeschrieben,
+      der Titel übernimmt sie aber als Tatsache. economiesuisse hielt am selben Tag fest, die Haftungsregel
+      gehe über EU-Recht hinaus («Die EU verlangt eine solche Regelung nicht.»), und auch Swissholdings
+      sah die Angleichung nicht ganz erreicht.
+    kurz: Titel übernimmt Selbstauskunft des Bundesrats als Tatsache
+  - id: p3
+    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+    zitat: Gelten sollen die neuen Sorgfaltspflichten für Unternehmen mit mehr als 5000 Vollzeitstellen
+      und einem weltweiten Umsatz von über 1.5 Milliarden Franken.
+    text: 'Der Beitrag sagt nicht, dass diese Schwelle aus einer Lockerung der EU stammt: Mit dem Omnibus
+      I (Trilog-Einigung 9.12.2025, vom EU-Parlament am 16.12.2025 gebilligt) wurde die Lieferkettenrichtlinie
+      auf Unternehmen ab 5000 Beschäftigten und 1,5 Milliarden Euro Umsatz beschränkt und ihr Start auf
+      2029 verschoben.'
+    kurz: Lockerung der EU-Lieferkettenrichtlinie durch Omnibus I fehlt
+  - id: p4
+    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+    zitat: nachdem ein ähnlicher Text 2020 an der Urne knapp abgelehnt worden war
+    text: Die erste Konzernverantwortungsinitiative erhielt am 29.11.2020 rund 50,7 Prozent Ja-Stimmen
+      und scheiterte allein am Ständemehr mit 8,5 zu 14,5 Ständen. Zudem fehlt der Hinweis, dass seit
+      dem 1.1.2022 bereits ein indirekter Gegenvorschlag mit Berichts- und Sorgfaltspflichten zu Konfliktmineralien
+      und Kinderarbeit in Kraft ist.
+    kurz: Volksmehr 2020 und geltende Regeln seit 2022 fehlen
 ---
 
 *Die SRF-Infobox «Das will die Initiative erreichen» nannte zuerst 1000 Angestellte und 450 Millionen Franken Umsatz. Seither nennt sie 5000 Angestellte und 1,5 Milliarden, also genau die Zahlen, die der Bundesrat für seinen Gegenvorschlag vorschlägt. Noch um 15:24 Uhr am Publikationstag stand dort die erste Fassung; geändert wurde sie danach, ohne Korrekturhinweis. Darüber steht ein Titel, der aus einer Selbstauskunft der Regierung eine Tatsache macht: «Bundesrat passt sich der EU an». Der Beitrag verschweigt, dass die EU ihre Regeln zuvor selbst gelockert hat, dass die Vorlage von links wie von rechts bestritten wird und dass das Volk 2020 Ja gesagt hatte. Dabei braucht der Stimmbürger, der über diese Initiative entscheiden wird, vor allem eine Information: worin sie sich vom Gegenvorschlag unterscheidet.*

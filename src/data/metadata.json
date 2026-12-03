@@ -1626,7 +1626,7 @@
       "Wahlkampf",
       "Wirtschaftswachstum"
     ],
-    "kritisiertes_medium": "SRF",
+    "kritisiertes_medium": "SRF4 News, Echo der Zeit",
     "kritisierter_beitrag": "Steht Pedro Sánchez' migrationsfreundliches Modell vor dem Aus?",
     "kritisierter_autor": "",
     "kritik_typ": [
@@ -1662,9 +1662,9 @@
     "these": "Der SRF-Beitrag verschweigt die konkrete Regierungsentscheidung (Sonderregularisierung mit über 1 Million Anträgen) und übernimmt unkritisch die These eines einzelnen Experten, Migration sei wirtschaftlich bedingt und politisch kaum steuerbar, was die Regierung entlastet und die Wahlentscheidung entwertet.",
     "zusammenfassung": "9min.ch kritisiert einen SRF Echo der Zeit Beitrag vom 26.11.2026, der Spaniens Migrationspolitik vor der Wahl behandelt. Der Beitrag verschweigt die zentrale Regierungsentscheidung (Sonderregularisierung mit 1'174'978 Anträgen), übernimmt unkritisch die Wirtschaftsthese eines einzelnen Experten, prüft Oppositionsaussagen auf Rechtmässigkeit, bestätigt aber Regierungsaussagen, und relativiert Ankunftszahlen mit der günstigsten verfügbaren Jahreszahl. Die Regierung erscheint als Mahnerin statt als Urheberin der umstrittenen Massnahme.",
     "quelle_datum": "2026-11-26",
-    "quelle_format": "Broadcast",
-    "quelle_sendung": "Echo der Zeit",
-    "quelle_redaktion": "SRF4 News",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF4 News, Echo der Zeit",
+    "quelle_redaktion": "SRF News",
     "kritik_schwere": 3,
     "muster_id": "M006"
   },
@@ -1837,7 +1837,7 @@
       "Korrekturhinweis",
       "Volksmehr 2020"
     ],
-    "kritisiertes_medium": "SRF News",
+    "kritisiertes_medium": "SRF 4 News",
     "kritisierter_beitrag": "Konzernverantwortung: Bundesrat passt sich der EU an",
     "kritisierter_autor": "",
     "kritik_typ": [
@@ -4271,7 +4271,7 @@
       "Russland-Sanktionen",
       "Subjektverschiebung"
     ],
-    "kritisiertes_medium": "SRF",
+    "kritisiertes_medium": "10vor10",
     "kritisierter_beitrag": "Die Schweiz als Drehscheibe für heikle Geschäfte mit Oligarchen",
     "kritisierter_autor": "",
     "kritik_typ": [
@@ -4301,7 +4301,7 @@
     "these": "Der SRF-Beitrag rahmt die Buchungspraxis einer Frankfurter Bank aus dem Jahr 2015 als Wesensmerkmal der Schweiz und verschiebt damit die Haftung vom handelnden Akteur auf das Land und seinen Rechtsrahmen.",
     "zusammenfassung": "9min.ch kritisiert den SRF-Beitrag, weil er die Buchungspraxis der Deutschen Bank aus dem Jahr 2015 im Titel als Eigenschaft der Schweiz darstellt, während die Entlastung im Text bleibt. Der Beitrag lasse die Gegendarstellung der Bank weg, verschweige den automatischen Informationsaustausch und die Sanktionsübernahme durch den Bundesrat sowie die Frage nach Entscheidungsträgern und Aufsicht. Dadurch entstehe ein Imageschaden für den Finanzplatz und das Bankkundengeheimnis, der durch das Framing selbst hergestellt werde.",
     "quelle_datum": "2026-11-17",
-    "quelle_format": "Broadcast",
+    "quelle_format": "Online-Artikel",
     "quelle_sendung": "10vor10",
     "quelle_redaktion": "SRF News",
     "kritik_schwere": 3,
