@@ -1,5 +1,81 @@
 [
   {
+    "slug": "achtzig-maenner-in-basel-kein-wort-zum-polizeieinsatz",
+    "title": "Achtzig Männer in Basel, kein Wort zum Polizeieinsatz",
+    "date": "2026-12-04",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/achtzig-maenner-in-basel-kein-wort-zum-polizeieinsatz.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "Sicherheitspolitik"
+    ],
+    "themen": [
+      "Organisierte Kriminalität in der Schweiz",
+      "Behördenkontrolle und Rechenschaftspflicht",
+      "Versammlungsfreiheit vs. Strafverfolgung",
+      "Übernahme ausländischer Zahlen in Schweizer Berichterstattung"
+    ],
+    "tags": [
+      "10vor10",
+      "Gen-Z-Mafia",
+      "Basel",
+      "organisierte Kriminalität",
+      "Behördenpropaganda",
+      "Stephanie Eymann",
+      "Tolhildan",
+      "Versammlungsfreiheit"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Mitten in Basel: Aufmarsch von mutmasslichen Bandenmitgliedern",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Behördenpropaganda",
+      "Framing"
+    ],
+    "personen": [
+      "Stephanie Eymann",
+      "Özen Aytaç",
+      "Markus Gisin"
+    ],
+    "institutionen": [
+      "SRF",
+      "10vor10",
+      "BKA",
+      "fedpol",
+      "Basler Staatsanwaltschaft",
+      "Kantonspolizei Basel-Stadt",
+      "Bundesrat",
+      "KKJPD",
+      "PKK",
+      "Tolhildan",
+      "Daltonlar",
+      "Rundschau",
+      "Basler Zeitung"
+    ],
+    "gesetze_vorlagen": [
+      "Art. 260ter StGB",
+      "Art. 66a StGB",
+      "Jugendstrafgesetz",
+      "Motion Eichenberger 18.3592",
+      "Motion Fehr Düsel",
+      "nationale Strategie gegen organisierte Kriminalität",
+      "POLAP",
+      "Konkordat KKJPD"
+    ],
+    "these": "SRF lässt bei einem Basler Banden-Aufmarsch die Polizei als Kommentatorin auftreten statt sie zur Rechenschaft zu ziehen, verschweigt eigene Vorrecherche und ersetzt Schweizer Zahlen durch deutsche BKA-Daten.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert den SRF-10vor10-Beitrag über einen Aufmarsch von rund achtzig Männern in Basel, weil er keine Frage an die Polizei zum konkreten Einsatz stellt, ein hängiges Strafverfahren verschweigt und die eigene Rundschau-Vorrecherche nicht einordnet. Regierungsrätin Eymann werde als Kommentatorin gerahmt statt zur Rechenschaft gezogen, deutsche BKA-Zahlen ersetzen Schweizer fedpol-Zahlen, und das Etikett «Gen-Z-Mafia» passe nicht zu Männern mittleren Alters. Das Muster sei eine Behörde, die als Sachverständige für ein Problem auftritt, dessen Lösung ihr obliegt.",
+    "quelle_datum": "2026-12-03",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "10vor10",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M014"
+  },
+  {
     "slug": "das-arztgeheimnis-wackelt-wegen-eines-betrugs-den-niemand-zaehlt",
     "title": "Das Arztgeheimnis wackelt wegen eines Betrugs, den niemand zählt",
     "date": "2026-12-04",
@@ -271,6 +347,33 @@
     "quelle_redaktion": "SRF News",
     "kritik_schwere": 3,
     "muster_id": "M017"
+  },
+  {
+    "slug": "die-grosse-asylreform-die-fruehestens-2029-getestet-wird",
+    "title": "Die grosse Asylreform, die frühestens 2029 getestet wird",
+    "date": "2026-12-04",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-grosse-asylreform-die-fruehestens-2029-getestet-wird.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [],
+    "themen": [],
+    "tags": [],
+    "kritisiertes_medium": "SRF 4 News",
+    "kritisierter_beitrag": "Verfahren, Sicherheit, Integration: Beat Jans legt Asylpaket vor",
+    "kritisierter_autor": "",
+    "kritik_typ": [],
+    "personen": [],
+    "institutionen": [],
+    "gesetze_vorlagen": [],
+    "these": "",
+    "zusammenfassung": "",
+    "quelle_datum": "2026-12-04",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 2,
+    "muster_id": "M007"
   },
   {
     "slug": "ein-ukraine-beitrag-ohne-eine-einzige-ukrainische-stimme",
