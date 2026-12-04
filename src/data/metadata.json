@@ -139,6 +139,80 @@
     "muster_id": "M005"
   },
   {
+    "slug": "die-banklizenz-als-druckmittel-fuer-einen-alten-vergleich",
+    "title": "Die Banklizenz als Druckmittel für einen alten Vergleich",
+    "date": "2026-12-04",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-banklizenz-als-druckmittel-fuer-einen-alten-vergleich.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "Holocaust-Vergleich 1998",
+      "UBS-Banklizenz USA",
+      "Nazi-Konten Credit Suisse",
+      "Medienframing Rechtsfragen"
+    ],
+    "tags": [
+      "UBS",
+      "Credit Suisse",
+      "Holocaust-Vergleich",
+      "Banklizenz",
+      "SRF",
+      "Framing",
+      "Rechtsfrage",
+      "Senator Grassley"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Darum geht es im Streit zwischen der UBS und den USA",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Einordnungsfehler"
+    ],
+    "personen": [
+      "Edward Korman",
+      "Charles Grassley",
+      "Neil Barofsky",
+      "Scott Bessent",
+      "Michael Gould"
+    ],
+    "institutionen": [
+      "SRF",
+      "UBS",
+      "Credit Suisse",
+      "US-Senat",
+      "Justizausschuss des Senats",
+      "OCC",
+      "Finanzministerium USA",
+      "Finma",
+      "Bundesverwaltungsgericht",
+      "Bundesgericht",
+      "Volcker-Kommission",
+      "Senats-Budgetausschuss",
+      "Jenner & Block",
+      "Bundesrat"
+    ],
+    "gesetze_vorlagen": [
+      "Holocaust-Vergleich 1998",
+      "Banklizenz UBS USA",
+      "Notverordnung Bundesrat AT1-Anleihen"
+    ],
+    "these": "SRF rahmt eine juristische Zuständigkeitsfrage um den Holocaust-Vergleich von 1998 als Duell der Standpunkte und verschweigt dabei wesentliche Fakten zum richterlichen Entscheid, zur vertraglichen Bindung des Untersuchers an die Bank und zum politischen Charakter der Lizenzprüfung.",
+    "zusammenfassung": "Der Artikel kritisiert den SRF-Beitrag zum Streit zwischen UBS und den USA um Nazi-Konten und den Holocaust-Vergleich von 1998. SRF verschweige den richterlichen Entscheid Kormans vom April 2026, die Finanzierung und vertragliche Bindung des Untersuchers Barofsky an die Bank sowie die Freistellung der Schweizer Regierung im Vergleich. Die Rechtsfrage werde als moralisches Duell gerahmt, die Lizenzprüfung fälschlich als «routinemässig» eingestuft.",
+    "quelle_datum": "2026-12-03",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M003"
+  },
+  {
     "slug": "die-dunkelflaute-ist-wetter-die-stromluecke-ist-politik",
     "title": "Die Dunkelflaute ist Wetter, die Stromlücke ist Politik",
     "date": "2026-12-04",
