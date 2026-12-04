@@ -1,5 +1,341 @@
 [
   {
+    "slug": "das-arztgeheimnis-wackelt-wegen-eines-betrugs-den-niemand-zaehlt",
+    "title": "Das Arztgeheimnis wackelt wegen eines Betrugs, den niemand zählt",
+    "date": "2026-12-04",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/das-arztgeheimnis-wackelt-wegen-eines-betrugs-den-niemand-zaehlt.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Ärztliche Schweigepflicht",
+      "Gefälligkeitszeugnisse",
+      "Parlamentsberichterstattung",
+      "Lohnfortzahlung bei Krankheit"
+    ],
+    "tags": [
+      "Schweigepflicht",
+      "Gefälligkeitszeugnisse",
+      "SRF",
+      "Framing",
+      "Arztgeheimnis",
+      "Ständerat",
+      "Lohnfortzahlung",
+      "Vertrauensarzt"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Parlament will ärztliche Schweigepflicht lockern",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Flavia Wasserfallen",
+      "Ettlin",
+      "Porchet"
+    ],
+    "institutionen": [
+      "SRF",
+      "Bundesrat",
+      "Ständerat",
+      "Nationalrat",
+      "Gesundheitskommission",
+      "Arbeitgeberverband",
+      "FMH",
+      "Travailsuisse",
+      "Zürcher Amt für Wirtschaft"
+    ],
+    "gesetze_vorlagen": [
+      "Motion 26.3002",
+      "Postulat 22.3196",
+      "Art. 324a OR"
+    ],
+    "these": "SRF rahmt eine Vorlage zur Lockerung der ärztlichen Schweigepflicht als Betrugsbekämpfung, obwohl der beschriebene Mechanismus Gefälligkeitszeugnisse nicht erfasst, beide Seiten keine Zahlen vorlegen und wesentliche Kontexte wie die Ausweitung auf Sozialhilfebehörden, das bestehende freiwillige Vertrauensarztverfahren und der erst beginnende Gesetzgebungsweg fehlen.",
+    "zusammenfassung": "Der Artikel analysiert SRFs Berichterstattung über den Ständeratsentscheid zur Lockerung der ärztlichen Schweigepflicht. Er zeigt, dass SRF zwei getrennte Aufträge der Motion zu einem verschmilzt und die Vorlage als Betrugsbekämpfung rahmt, obwohl der beschriebene Auskunftsmechanismus Gefälligkeitszeugnisse nicht adressiert. Wesentliche Kontexte fehlen: keine Zahlen zum Betrug, die Ausweitung auf Sozialhilfebehörden, das bestehende freiwillige Vertrauensarztverfahren, die Kostenseite der Lohnfortzahlung und der erst beginnende Gesetzgebungsweg.",
+    "quelle_datum": "2026-12-03",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 2,
+    "muster_id": "M004"
+  },
+  {
+    "slug": "das-nacktbild-verbot-das-fuer-jede-bild-ki-gilt",
+    "title": "Das Nacktbild-Verbot, das für jede Bild-KI gilt",
+    "date": "2026-12-04",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/das-nacktbild-verbot-das-fuer-jede-bild-ki-gilt.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "EU/Aussenpolitik",
+      "Zensur/Meinungsfreiheit",
+      "Demokratie"
+    ],
+    "themen": [
+      "KI-Regulierung",
+      "EU-Gesetzgebung",
+      "Schweizer Strafrecht",
+      "Medienframing"
+    ],
+    "tags": [
+      "AI Act",
+      "Nudifier-Apps",
+      "Filterpflicht",
+      "Werkzeughaftung",
+      "Täterstrafrecht",
+      "Deepfakes",
+      "Motion Bürgin",
+      "Motion Mahaim"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Was bedeutet das KI-Nacktbild-Verbot für die Schweiz?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Selektion"
+    ],
+    "personen": [
+      "Henna Virkkunen",
+      "Elon Musk",
+      "Bürgin",
+      "Mahaim"
+    ],
+    "institutionen": [
+      "SRF",
+      "EU-Kommission",
+      "Bundesrat",
+      "OpenAI",
+      "Apple",
+      "Google",
+      "Meta",
+      "Europäisches Parlament"
+    ],
+    "gesetze_vorlagen": [
+      "AI Act (Verordnung EU 2024/1689)",
+      "Omnibus-Revision (Verordnung EU 2026/1744)",
+      "Digital Services Act",
+      "Art. 197a StGB",
+      "Art. 197 StGB",
+      "Art. 179decies StGB",
+      "Motion 26.3851 (Bürgin)",
+      "Motion 26.3458 (Mahaim)"
+    ],
+    "these": "SRF rahmt eine weitreichende Filterpflicht für alle Bild-KI-Anwendungen als enges App-Verbot und verschleiert damit die juristische Tragweite, die Schweizer Handlungsoptionen und die Asymmetrie zwischen Staats- und Privathaftung.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Beitrag zum EU-Verbot von Nudifier-Apps und kritisiert, dass SRF die eigentliche Norm – eine Filterpflicht für alle Bild-KI-Systeme – in einer Infobox versteckt, während die Schlagzeile ein engeres App-Verbot suggeriert. SRF kläre die Schweizer Rechtslage nicht (Art. 197a StGB), nenne die Motionen nur unvollständig und zitiere als einzige wertende Quelle die EU-Kommission als Partei. Die Asymmetrie, dass der Staat vier Jahre Aufschub erhält, private Anbieter aber keinen Tag, bleibe ebenso unerörtert wie die Frage, warum eine Präzisierung des Täterstrafrechts nicht genügt.",
+    "quelle_datum": "2026-12-04",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M005"
+  },
+  {
+    "slug": "die-dunkelflaute-ist-wetter-die-stromluecke-ist-politik",
+    "title": "Die Dunkelflaute ist Wetter, die Stromlücke ist Politik",
+    "date": "2026-12-04",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-dunkelflaute-ist-wetter-die-stromluecke-ist-politik.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Abstimmungen",
+      "Klima/Energie"
+    ],
+    "themen": [
+      "Strompreise und Dunkelflaute",
+      "Atomausstieg und Stromversorgung",
+      "AKW-Neubauverbot-Abstimmung",
+      "Wasserkraftreserve und Winterstromlücke"
+    ],
+    "tags": [
+      "Dunkelflaute",
+      "Strompreise",
+      "Atomausstieg",
+      "AKW-Neubauverbot",
+      "Framing",
+      "Auslassung",
+      "Echo der Zeit",
+      "Wasserkraftreserve"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Warum Europas Strompreise gerade durch die Decke gehen",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [],
+    "institutionen": [
+      "SRF",
+      "Echo der Zeit",
+      "ElCom",
+      "Axpo",
+      "Bund",
+      "Parlament"
+    ],
+    "gesetze_vorlagen": [
+      "Blackout-Initiative",
+      "AKW-Neubauverbot (Aufhebung als Gegenvorschlag)",
+      "Referendum vom 28. Februar 2027"
+    ],
+    "these": "SRF rahmt eine politisch verursachte Stromlücke als Wetterphänomen und verschweigt die bevorstehende Abstimmung über das AKW-Neubauverbot.",
+    "zusammenfassung": "Der Artikel kritisiert den SRF-Beitrag in der Echo der Zeit vom 3. Dezember 2026, der rekordhohe Strompreise bei einer Dunkelflaute primär als meteorologisches Ereignis darstellt. Wesentliche politische Ursachen wie der deutsche Atomausstieg, die strukturelle Schweizer Winterstromlücke und die bevorstehende Abstimmung über das AKW-Neubauverbot am 28. Februar 2027 werden nicht erwähnt. Die wiederkehrende Preisspitze wird als historisches Kuriosum von vor 20 Jahren gerahmt, obwohl sie sich vor zwei Wintern ähnlich ereignete.",
+    "quelle_datum": "2026-12-03",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M017"
+  },
+  {
+    "slug": "mehr-mut-in-lugano-srf-verschweigt-das-russische-veto",
+    "title": "Mehr Mut in Lugano: SRF verschweigt das russische Veto",
+    "date": "2026-12-04",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/mehr-mut-in-lugano-srf-verschweigt-das-russische-veto.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "EU/Aussenpolitik",
+      "Sicherheitspolitik"
+    ],
+    "themen": [
+      "OSZE-Ministerrat Lugano 2026",
+      "Konsensprinzip und Veto-Recht",
+      "Schweizer OSZE-Vorsitz und Neutralität",
+      "Völkerrecht und internationale Institutionen",
+      "Medienframing von Konferenzergebnissen"
+    ],
+    "tags": [
+      "OSZE",
+      "Lugano",
+      "Konsensregel",
+      "Veto",
+      "Neutralität",
+      "Cassis",
+      "Völkerrecht",
+      "Framing"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Wenn der Mut fehlt, wird die OSZE-Konferenz kaum etwas bewirken",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Bernasconi",
+      "Ignazio Cassis",
+      "Karim Khan"
+    ],
+    "institutionen": [
+      "SRF",
+      "OSZE",
+      "Bundesrat",
+      "EDA",
+      "UNO",
+      "Europarat",
+      "OECD",
+      "Internationaler Strafgerichtshof",
+      "USA",
+      "Russland",
+      "China",
+      "KSZE"
+    ],
+    "gesetze_vorlagen": [
+      "Executive Order 14203",
+      "Geldwäschereigesetz"
+    ],
+    "these": "SRF verschweigt die OSZE-Konsensregel und rahmt das mögliche Scheitern der Lugano-Konferenz als Charakterfrage des Schweizer Vorsitzes, obwohl jeder Teilnehmerstaat – insbesondere Russland – ein Veto einlegen kann.",
+    "zusammenfassung": "Der Artikel kritisiert, dass das SRF-Tagesgespräch zur OSZE-Konferenz in Lugano die Konsenspflicht aller 57 Teilnehmerstaaten verschweigt und stattdessen den Erfolg als Frage des «Muts» des Schweizer Bundesrats rahmt. Die Gegenposition bleibt anonym, Rechtsbrecher werden nur auf einer Seite (Russland/China) benannt, während US-Sanktionen gegen den Internationalen Strafgerichtshof unerwähnt bleiben. Die Kosten des Sicherheitsaufwands und die Neutralitätsfrage werden ebenfalls nicht thematisiert.",
+    "quelle_datum": "2026-12-03",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Tagesgespräch",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004"
+  },
+  {
+    "slug": "wer-entscheidet-was-horwer-kinder-auf-dem-schulweg-tragen",
+    "title": "Wer entscheidet, was Horwer Kinder auf dem Schulweg tragen?",
+    "date": "2026-12-04",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/wer-entscheidet-was-horwer-kinder-auf-dem-schulweg-tragen.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "Smartphone-Verbot an Schulen",
+      "Zuständigkeiten und Gewaltenteilung",
+      "Elternrechte versus Schulhoheit",
+      "Cybermobbing als Rechtfertigung",
+      "Medienberichterstattung über Behördenhandeln"
+    ],
+    "tags": [
+      "Handyverbot",
+      "Schulweg",
+      "Gemeinde Horw",
+      "Weisungsbefugnis",
+      "Subsidiarität",
+      "Framing",
+      "Rechtsunsicherheit",
+      "Elterliche Sorge"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Luzerner Gemeinde verbietet Handys jetzt sogar auf dem Schulweg",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Behördenpropaganda"
+    ],
+    "personen": [
+      "Zemp",
+      "Armin Hartmann"
+    ],
+    "institutionen": [
+      "SRF",
+      "Gemeinde Horw",
+      "Kanton Luzern",
+      "Kantonsrat Luzern",
+      "Universität Birmingham",
+      "Jugendanwaltschaft",
+      "Bildungs- und Kulturdepartement Luzern",
+      "SVP",
+      "Parlament St. Gallen",
+      "Bildungsdirektion Nidwalden"
+    ],
+    "gesetze_vorlagen": [
+      "SVP-Postulat Luzern (Smartphone-Verbot)",
+      "SVP-Motion St. Gallen (Smartphone-Verbot)"
+    ],
+    "these": "SRF rahmt ein Handyverbot der Gemeinde Horw als nächste Stufe eines Trends, obwohl die Behörde selbst ihre Befugnis bezweifelt, der Kanton Luzern ein generelles Verbot abgelehnt hat und die Rechtsfrage im Beitrag verdrängt wird.",
+    "zusammenfassung": "Der Artikel kritisiert, dass SRF ein umstrittenes Handyverbot der Gemeinde Horw als Trend-Verschärfung darstellt, während die Behörde zugibt, an der Grenze ihrer Befugnis zu handeln. Wesentliche Kontexte fehlen: der Kanton Luzern hat ein generelles Verbot ausdrücklich abgelehnt, die elterliche Sorge und Erreichbarkeit werden ausgeblendet, und die Forschungslage widerspricht der stillschweigend vorausgesetzten Wirkung. Die Gemeinde wird als neutrale Auskunftsquelle behandelt, obwohl sie eigene Kritik zählt und das Klima selbst deutet.",
+    "quelle_datum": "2026-12-03",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Regionaljournal Ostschweiz",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M005"
+  },
+  {
     "slug": "das-feuerwerksverbot-fuer-das-die-firmen-geradestehen-sollen",
     "title": "Das Feuerwerksverbot, für das die Firmen geradestehen sollen",
     "date": "2026-12-03",
