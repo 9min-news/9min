@@ -199,6 +199,79 @@
     "muster_id": "M017"
   },
   {
+    "slug": "ein-ukraine-beitrag-ohne-eine-einzige-ukrainische-stimme",
+    "title": "Ein Ukraine-Beitrag ohne eine einzige ukrainische Stimme",
+    "date": "2026-12-04",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/ein-ukraine-beitrag-ohne-eine-einzige-ukrainische-stimme.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "EU/Aussenpolitik",
+      "Demokratie"
+    ],
+    "themen": [
+      "Ukraine-Krieg-Berichterstattung",
+      "Meinungsumfragen in der Ukraine",
+      "Westliche Unterstützungsdebatte",
+      "Medien-Framing von Skepsis"
+    ],
+    "tags": [
+      "Ukraine",
+      "SRF",
+      "Meinungsumfragen",
+      "Framing",
+      "Ukrainemüdigkeit",
+      "Kriegsberichterstattung",
+      "Solidarität",
+      "Kosten"
+    ],
+    "kritisiertes_medium": "Radio SRF 4 News",
+    "kritisierter_beitrag": "Was sagt die ukrainische Bevölkerung zum schwindenden Rückhalt?",
+    "kritisierter_autor": "Fredy Gsteiger",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Christian Wehrschütz",
+      "Fredy Gsteiger",
+      "Nicolas Malzacher",
+      "Ursula von der Leyen",
+      "Antonio Costa",
+      "Wolodymyr Selenskyj",
+      "Wladimir Putin"
+    ],
+    "institutionen": [
+      "SRF",
+      "Radio SRF 4 News",
+      "Kyiv International Institute of Sociology",
+      "Gallup",
+      "Rating Group",
+      "CSIS",
+      "Kiel Institute",
+      "Europäische Union",
+      "Europäischer Rat",
+      "Bundesrat",
+      "Alliance Sud",
+      "Werchowna Rada"
+    ],
+    "gesetze_vorlagen": [
+      "Kriegsrecht Ukraine",
+      "Generalmobilmachung Ukraine"
+    ],
+    "these": "Der SRF-Beitrag behauptet, die ukrainische Bevölkerung zu befragen, ersetzt ihre Stimme durch Eindrücke eines österreichischen Korrespondenten, pathologisiert westliche Skepsis als 'Ukrainemüdigkeit' und lässt vorhandene Umfragen, Finanzierungszahlen und den Schweizer Bezug aus.",
+    "zusammenfassung": "Die 9min.ch-Analyse kritisiert einen SRF-Newsplus-Beitrag, der die Meinung der ukrainischen Bevölkerung thematisiert, aber keine einzige ukrainische Stimme enthält und vorhandene Umfragen von KIIS, Gallup und Rating Group ignoriert. Westliche Skepsis wird als 'Ukrainemüdigkeit' pathologisiert, während ukrainische Verbitterung als berechtigt gerahmt wird, was eine Asymmetrie erzeugt. Finanzierungskosten, die Schweizer Beteiligung und der Kontext von Kriegsrecht, Wehrpflicht und ausgesetzten Wahlen fehlen vollständig.",
+    "quelle_datum": "2026-12-03",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Radio SRF 4 News Newsplus",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M016"
+  },
+  {
     "slug": "mehr-mut-in-lugano-srf-verschweigt-das-russische-veto",
     "title": "Mehr Mut in Lugano: SRF verschweigt das russische Veto",
     "date": "2026-12-04",
