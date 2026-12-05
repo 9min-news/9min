@@ -1,5 +1,135 @@
 [
   {
+    "slug": "das-10vor10-interview-das-fuer-srfs-eigene-show-wirbt",
+    "title": "Das 10vor10-Interview, das für SRFs eigene Show wirbt",
+    "date": "2026-12-05",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/das-10vor10-interview-das-fuer-srfs-eigene-show-wirbt.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Billag/Gebühren"
+    ],
+    "themen": [
+      "Verdeckte Eigenwerbung im Nachrichtenformat",
+      "Transparenz bei Koproduktionen",
+      "Trennung von Information und Programmhinweis"
+    ],
+    "tags": [
+      "Eigenwerbung",
+      "10vor10",
+      "Wetten dass",
+      "Kaulitz",
+      "Koproduktion",
+      "Transparenz",
+      "Haushaltsabgabe",
+      "Programmhinweis"
+    ],
+    "kritisiertes_medium": "SRF 10vor10",
+    "kritisierter_beitrag": "Bill Kaulitz: ‹Wir gehen heute mit mehr Leichtigkeit ran›",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Interessenkonflikt"
+    ],
+    "personen": [
+      "Bill Kaulitz",
+      "Tom Kaulitz",
+      "Manuela Diethelm"
+    ],
+    "institutionen": [
+      "SRF",
+      "ZDF",
+      "ORF",
+      "SRG"
+    ],
+    "gesetze_vorlagen": [
+      "Radio- und Fernsehverordnung Art. 11 Abs. 1 Bst. a",
+      "Publizistische Leitlinien Ziffer 4.9",
+      "Initiative «200 Franken sind genug!»"
+    ],
+    "these": "SRF nutzt das Nachrichtenformat 10vor10 als verdeckte Eigenwerbung für die selbst koproduzierte Show «Wetten, dass..?», ohne die eigene Beteiligung als Koproduzent offenzulegen.",
+    "zusammenfassung": "Der Artikel kritisiert, dass 10vor10 ein Interview mit Bill und Tom Kaulitz als Musikerporträt rahmt, aber primär die von SRF mitkoproduzierte Show «Wetten, dass..?» bewirbt, ohne SRFs Rolle zu erwähnen. Während Kultur- und Unterhaltungsbeiträge die Beteiligung offenlegen, verschweigen News-Rubrik und Nachrichtenmagazin sie. Die Kritik sieht darin einen Interessenkonflikt, der die Glaubwürdigkeit des Nachrichtenformats missbraucht und Haushaltsabgabe-Zahler darüber täuscht, ob sie Journalismus oder Programmhinweis sehen.",
+    "quelle_datum": "2026-12-01",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "10vor10",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009"
+  },
+  {
+    "slug": "srf-zeigt-das-basler-tram-nicht-den-asyl-algorithmus",
+    "title": "SRF zeigt das Basler Tram, nicht den Asyl-Algorithmus",
+    "date": "2026-12-05",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/srf-zeigt-das-basler-tram-nicht-den-asyl-algorithmus.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Medienrecht"
+    ],
+    "themen": [
+      "Social Scoring durch Behörden",
+      "Algorithmische Asylverteilung",
+      "Transparenz bei Medienberichterstattung",
+      "Datenschutz und Profiling"
+    ],
+    "tags": [
+      "Social Scoring",
+      "TA-SWISS-Studie",
+      "SEM-Algorithmus",
+      "Asylverteilung",
+      "Auslassung",
+      "Interessenkonflikt",
+      "Datenschutzgesetz",
+      "SRF"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Studie warnt: Behörden nutzen vermehrt Punktesystem",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Interessenkonflikt"
+    ],
+    "personen": [
+      "Huma Khamis",
+      "Rochel",
+      "Dominik Hangartner"
+    ],
+    "institutionen": [
+      "SRF",
+      "RTS",
+      "TA-SWISS",
+      "Akademien der Wissenschaften Schweiz",
+      "Staatssekretariat für Migration",
+      "ETH Zürich",
+      "Stanford",
+      "EnergieSchweiz",
+      "ethix – Lab for Innovation Ethics",
+      "Bund",
+      "Migros",
+      "Strava",
+      "Schufa"
+    ],
+    "gesetze_vorlagen": [
+      "revidiertes Datenschutzgesetz",
+      "EU KI-Verordnung"
+    ],
+    "these": "SRF übernimmt aus einer kritischen Studie die Warnung vor staatlichem Social Scoring, lässt aber die konkreten Verbotsforderungen, den zentralen Anwendungsfall der algorithmischen Asylverteilung und die Interessenkonflikte der Beteiligten weg und schliesst mit einer Empfehlung des Werkzeugs, dessen Grenzen verschwunden sind.",
+    "zusammenfassung": "Der Artikel kritisiert den SRF-Beitrag zu einer TA-SWISS-Studie über Social Scoring, weil er zentrale Forderungen der Studie (Verbote, Recht nicht vermessen zu werden, Freiwilligkeit) weglässt und den gewichtigen Fall des SEM-Asylalgorithmus unerwähnt lässt. Stattdessen belegt SRF die Warnung mit beendeten privaten Kampagnen und schliesst mit einer utilitaristischen Empfehlung, die nicht aus der Studie stammt. Zudem bleiben die institutionellen Verflechtungen zwischen Bund, TA-SWISS, RTS und SRF unmarkiert.",
+    "quelle_datum": "2026-12-01",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009"
+  },
+  {
     "slug": "achtzig-maenner-in-basel-kein-wort-zum-polizeieinsatz",
     "title": "Achtzig Männer in Basel, kein Wort zum Polizeieinsatz",
     "date": "2026-12-04",
@@ -356,23 +486,65 @@
     "coverImage": "/images/medienkritik/die-grosse-asylreform-die-fruehestens-2029-getestet-wird.webp",
     "tweetId": "",
     "readingTime": 7,
-    "categories": [],
-    "themen": [],
-    "tags": [],
-    "kritisiertes_medium": "SRF 4 News",
+    "categories": [
+      "Migration",
+      "SRF/SRG",
+      "Demokratie"
+    ],
+    "themen": [
+      "Asylstrategie 2027",
+      "Behördenkommunikation und Medien",
+      "Asylverfahren und Beschleunigung"
+    ],
+    "tags": [
+      "Asylreform",
+      "Beat Jans",
+      "SRF",
+      "Testphase",
+      "Auslassung",
+      "Framing",
+      "Nothilfe",
+      "Beschleunigung"
+    ],
+    "kritisiertes_medium": "SRF",
     "kritisierter_beitrag": "Verfahren, Sicherheit, Integration: Beat Jans legt Asylpaket vor",
     "kritisierter_autor": "",
-    "kritik_typ": [],
-    "personen": [],
-    "institutionen": [],
-    "gesetze_vorlagen": [],
-    "these": "",
-    "zusammenfassung": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Beat Jans"
+    ],
+    "institutionen": [
+      "SRF",
+      "Bundesrat",
+      "SEM",
+      "SVP",
+      "SP",
+      "Schweizerische Flüchtlingshilfe",
+      "FDP",
+      "Mitte",
+      "Nationalrat",
+      "Ständerat",
+      "Staatspolitische Kommission",
+      "Kantone",
+      "Städte",
+      "Gemeinden"
+    ],
+    "gesetze_vorlagen": [
+      "Asylstrategie 2027",
+      "Motion Würth",
+      "Vorentwurf Asylstrategie"
+    ],
+    "these": "SRF rahmt eine Testphase frühestens 2029 als grosse Asylreform und übernimmt Behördenzahlen ohne Basis, Kosten und Widersprüche, sodass der Stimmbürger eine Reform nicht von einer Ankündigung unterscheiden kann.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Beitrag zur Asylstrategie 2027 von Bundesrat Beat Jans. Er zeigt, dass SRF wesentliche Zahlen aus den Bundesunterlagen weglässt (Zielgruppe, Kosten, Kantonswiderspruch), das Etikett grosse Reform mit dem Startdatum frühestens 2029 nie kontrastiert und Behördenzahlen unkritisch übernimmt. Zudem wird eine Asymmetrie in der Quellendarstellung kritisiert: Die Flüchtlingshilfe erhält Namen und Box, die SVP nur ein anonymes Zitat, FDP und Mitte fehlen.",
     "quelle_datum": "2026-12-04",
     "quelle_format": "Online-Artikel",
     "quelle_sendung": "SRF 4 News",
     "quelle_redaktion": "SRF News",
-    "kritik_schwere": 2,
+    "kritik_schwere": 3,
     "muster_id": "M007"
   },
   {

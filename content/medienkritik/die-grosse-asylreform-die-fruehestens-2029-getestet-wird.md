@@ -6,14 +6,25 @@ type: medienkritik
 coverImage: >-
   /images/medienkritik/die-grosse-asylreform-die-fruehestens-2029-getestet-wird.webp
 tweetId: ''
-categories: []
-tags: []
+categories:
+  - Migration
+  - SRF/SRG
+  - Demokratie
+tags:
+  - Asylreform
+  - Beat Jans
+  - SRF
+  - Testphase
+  - Auslassung
+  - Framing
+  - Nothilfe
+  - Beschleunigung
 seo:
   description: >-
     SRF nennt Jans' Asylpaket eine «grosse Reform». Das Startdatum 2029, der
     Nenner der «4000» und die Kosten stehen nur in der Bildlegende oder gar
     nicht.
-kritisiertes_medium: SRF 4 News
+kritisiertes_medium: SRF
 kritisierter_beitrag: 'Verfahren, Sicherheit, Integration: Beat Jans legt Asylpaket vor'
 quelle_url: >-
   https://www.srf.ch/news/schweiz/asylstrategie-2027-verfahren-sicherheit-integration-beat-jans-legt-asylpaket-vor
@@ -59,6 +70,49 @@ verfassung:
     werden.
   at: '2026-12-04'
 muster_id: M007
+themen:
+  - Asylstrategie 2027
+  - Behördenkommunikation und Medien
+  - Asylverfahren und Beschleunigung
+kritisierter_autor: ''
+kritik_typ:
+  - Auslassung
+  - Framing
+  - Asymmetrie
+personen:
+  - Beat Jans
+institutionen:
+  - SRF
+  - Bundesrat
+  - SEM
+  - SVP
+  - SP
+  - Schweizerische Flüchtlingshilfe
+  - FDP
+  - Mitte
+  - Nationalrat
+  - Ständerat
+  - Staatspolitische Kommission
+  - Kantone
+  - Städte
+  - Gemeinden
+gesetze_vorlagen:
+  - Asylstrategie 2027
+  - Motion Würth
+  - Vorentwurf Asylstrategie
+these: >-
+  SRF rahmt eine Testphase frühestens 2029 als grosse Asylreform und übernimmt
+  Behördenzahlen ohne Basis, Kosten und Widersprüche, sodass der Stimmbürger
+  eine Reform nicht von einer Ankündigung unterscheiden kann.
+zusammenfassung: >-
+  Der 9min-Artikel analysiert einen SRF-Beitrag zur Asylstrategie 2027 von
+  Bundesrat Beat Jans. Er zeigt, dass SRF wesentliche Zahlen aus den
+  Bundesunterlagen weglässt (Zielgruppe, Kosten, Kantonswiderspruch), das
+  Etikett grosse Reform mit dem Startdatum frühestens 2029 nie kontrastiert und
+  Behördenzahlen unkritisch übernimmt. Zudem wird eine Asymmetrie in der
+  Quellendarstellung kritisiert: Die Flüchtlingshilfe erhält Namen und Box, die
+  SVP nur ein anonymes Zitat, FDP und Mitte fehlen.
+kritik_schwere: 3
 ---
 
 *Die Vernehmlassung läuft bis im März 2027. Danach folgen Botschaft, zwei Räte und Referendumsfrist, und frühestens 2029 beginnt der Test, den SRF zum Kernstück einer «grossen Asylreform» erklärt. Der Titel reiht «Verfahren, Sicherheit, Integration» als gleichrangige Säulen, das Startdatum steht nur in der Bildlegende. Weggelassen hat SRF, was am selben Tag in den Unterlagen des Bundes stand: dass die «bis zu 4000» pro Jahr gemeint sind, dass die Zielgruppe rund ein Fünftel aller Gesuche stellt und was das Paket kostet und spart. Ohne Ausgangsgrösse, Preis und Vollzugsstand kann der Steuerzahler und Stimmbürger eine Reform nicht von einer Ankündigung mit Testlauf unterscheiden.*
