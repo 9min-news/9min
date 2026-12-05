@@ -1,5 +1,80 @@
 [
   {
+    "slug": "aeschi-zu-stur-ohne-reue-zu-glatt-mit-reue",
+    "title": "Aeschi: zu stur ohne Reue, zu glatt mit Reue",
+    "date": "2026-12-05",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/aeschi-zu-stur-ohne-reue-zu-glatt-mit-reue.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Abstimmungen",
+      "Demokratie"
+    ],
+    "themen": [
+      "Bundesratswahl 2026",
+      "Medienrahmung von Kandidaten",
+      "PR-Beratung als Charakterfrage",
+      "Asymmetrie in der Berichterstattung"
+    ],
+    "tags": [
+      "Thomas Aeschi",
+      "Bundesratswahl",
+      "Samstagsrundschau",
+      "Charmeoffensive",
+      "PR-Beratung",
+      "Wählbarkeit",
+      "Framing",
+      "Rechtsgleichheit"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Die Charmeoffensive von Bundesratskandidat Thomas Aeschi",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Thomas Aeschi",
+      "Christoph Blocher",
+      "Pierre Alain Schnegg",
+      "Michael Graber",
+      "Simon Stadler",
+      "Yvonne Bürgin",
+      "Andri Silberschmidt",
+      "Beat Jans",
+      "Jon Pults",
+      "Ruslan Stefantschuk"
+    ],
+    "institutionen": [
+      "SRF",
+      "SVP",
+      "FDP",
+      "Mitte-Fraktion",
+      "Bundesrat",
+      "Bundesversammlung",
+      "Bundesanwaltschaft",
+      "Terre des Femmes",
+      "NZZ am Sonntag",
+      "Staatssekretariat für Migration",
+      "EU-Asylagentur"
+    ],
+    "gesetze_vorlagen": [
+      "Motion Rutz",
+      "SVP-Statuten zur wilden Wahl"
+    ],
+    "these": "SRF rahmt Aeschis übliche PR-Beratung als Charakterfrage, während dieselbe Praxis bei anderen Kandidaten als Normalfall gilt, und übernimmt Fraktions-Vetoansprüche als eigenen Massstab, ohne sie als solche zu kennzeichnen.",
+    "zusammenfassung": "Der Artikel analysiert einen SRF-Samstagsrundschau-Beitrag über Thomas Aeschi als Bundesratskandidat. Er zeigt, dass SRF PR-Beratung bei Aeschi als «Charmeoffensive» rahmt, obwohl die eigene Infobox sie als Normalfall ausweist und SRF sie 2023 bei Jans/Pults sachlich beschrieb. Zudem werden wesentliche Kontexte weggelassen: die SVP-Statuten zur wilden Wahl, die Herkunft der Entschuldigungsforderung aus der SRF-Arena und die korrekte juristische Einordnung des Bundeshaus-Vorfalls.",
+    "quelle_datum": "2026-12-05",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Samstagsrundschau",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004"
+  },
+  {
     "slug": "das-10vor10-interview-das-fuer-srfs-eigene-show-wirbt",
     "title": "Das 10vor10-Interview, das für SRFs eigene Show wirbt",
     "date": "2026-12-05",
@@ -58,6 +133,76 @@
     "quelle_redaktion": "SRF News",
     "kritik_schwere": 3,
     "muster_id": "M009"
+  },
+  {
+    "slug": "rechenzentrum-gland-kosten-nutzen-rechnung-ohne-einen-steuerfranken",
+    "title": "Rechenzentrum Gland: Kosten-Nutzen-Rechnung ohne einen Steuerfranken",
+    "date": "2026-12-05",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/rechenzentrum-gland-kosten-nutzen-rechnung-ohne-einen-steuerfranken.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Rechenzentrum Gland",
+      "Kosten-Nutzen-Darstellung",
+      "Abwärmenutzung",
+      "Nutzungsplanung",
+      "Medienkritik"
+    ],
+    "tags": [
+      "SRF",
+      "Gland",
+      "Rechenzentrum",
+      "Stack",
+      "Abwärme",
+      "Kosten-Nutzen-Rechnung",
+      "ThermorésÔ",
+      "Planungswert"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Rechenzentrum in Gland: Kluft zwischen Versprechen und Realität",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Yves Froidevaux",
+      "Alberto Mocchi"
+    ],
+    "institutionen": [
+      "SRF",
+      "RTS",
+      "Stack",
+      "Safe Host",
+      "IPI Partners",
+      "ThermorésÔ",
+      "SEIC",
+      "Stadt Gland",
+      "Bundesrat",
+      "Grosser Rat",
+      "Bund"
+    ],
+    "gesetze_vorlagen": [
+      "Waadtländer Baugesetz",
+      "CLOUD Act",
+      "Motion Mocchi",
+      "Bundespflicht Abwärmenutzung"
+    ],
+    "these": "SRF liefert unter dem Titel einer Kosten-Nutzen-Rechnung nur die Kostenseite, misst ein Unternehmen an einem unverbindlichen Planungswert und rahmt einen unterzeichneten Wärmevertrag als gebrochenes Versprechen.",
+    "zusammenfassung": "Der Artikel analysiert einen SRF-Beitrag über das Rechenzentrum in Gland und zeigt, dass die angekündigte Kosten-Nutzen-Rechnung nur Lasten liefert, während Einnahmen, Investitionssummen und ein bestehender Wärmevertrag verschwiegen werden. Ein unverbindlicher Planungswert wird zum Massstab gemacht, an dem ein Privater scheitert, während die Gemeinde als Akteurin unsichtbar bleibt. Die Stromzahl von 314 Millionen kWh lässt sich mit den Netzzahlen des Betreibers SEIC kaum vereinbaren.",
+    "quelle_datum": "2026-12-02",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M007"
   },
   {
     "slug": "srf-zeigt-das-basler-tram-nicht-den-asyl-algorithmus",
