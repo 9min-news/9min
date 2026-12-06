@@ -102,6 +102,7 @@ zusammenfassung: >-
   Programmhinweis sehen.
 kritik_schwere: 3
 muster_id: M009
+dossier: srg-haushaltsabgabe
 ---
 
 *Vier Tage bevor SRF 1 die Comeback-Ausgabe von «Wetten, dass..?» live überträgt, interviewt 10vor10 deren Moderatoren. Dass SRF diese Show selbst koproduziert, erfährt der Zuschauer an keiner Stelle. Der Beitrag gibt sich als Musikerporträt: Im «Wirbel um die kultige Fernsehshow» gehe «oft vergessen», dass Bill und Tom Kaulitz «in erster Linie Musiker sind», heisst es im Lead, und die erste Frage gilt dann doch der Show. Verschwiegen wird, dass der Fragesteller Partei ist, weil SRF die Sendung zusammen mit ZDF und ORF koproduziert und im eigenen Programm ausstrahlt. Wer die Haushaltsabgabe zahlt, kann so im Nachrichtenmagazin nicht unterscheiden, ob er Journalismus sieht oder einen Programmhinweis. Bezahlt hat er beides.*

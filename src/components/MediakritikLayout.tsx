@@ -13,6 +13,7 @@ import { BeanstandenBox } from './BeanstandenBox'
 import { formatDate, calculateReadingTime } from '@/lib/utils'
 import { getAllArticles } from '@/lib/content'
 import { getAllMuster } from '@/lib/muster'
+import { dossierIndex } from '@/lib/dossiers'
 import type { Article } from '@/lib/content'
 import Link from 'next/link'
 
@@ -36,6 +37,8 @@ export async function MediakritikLayout({ article }: { article: Article }) {
   const musterEntry = frontmatter.muster_id
     ? getAllMuster().find(m => m.id === frontmatter.muster_id)
     : undefined
+
+  const dossier = frontmatter.dossier ? dossierIndex()[frontmatter.dossier] : undefined
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -187,6 +190,36 @@ export async function MediakritikLayout({ article }: { article: Article }) {
               </Link>
             )}
           </div>
+        )}
+
+        {/* Zeitachse: the dossier this critique belongs to, and its register row */}
+        {(dossier || frontmatter.register) && (
+          <p style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '13px',
+            color: 'var(--color-textgrau)',
+            margin: '-16px 0 32px',
+            lineHeight: 1.6,
+          }}>
+            {dossier && (
+              <>
+                Teil des Dossiers{' '}
+                <Link href={`/dossiers/${frontmatter.dossier}`} style={{ color: 'var(--color-tannengruen)', textUnderlineOffset: '3px' }}>
+                  {dossier.title}
+                </Link>
+                {' '}· {dossier.count} {dossier.count === 1 ? 'Beitrag' : 'Beiträge'} seit {formatDate(dossier.seit)}
+              </>
+            )}
+            {dossier && frontmatter.register && <br />}
+            {frontmatter.register && (
+              <>
+                <Link href="/rechenschaft" style={{ color: 'var(--color-tannengruen)', textUnderlineOffset: '3px' }}>
+                  Rechenschaft
+                </Link>
+                : {frontmatter.register.wer} · Folge: {frontmatter.register.folge}
+              </>
+            )}
+          </p>
         )}
 
         {/* Quelle link */}

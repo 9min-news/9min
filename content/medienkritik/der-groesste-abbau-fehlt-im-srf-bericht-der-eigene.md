@@ -116,6 +116,7 @@ zusammenfassung: >-
   Volksabstimmungen zur Medienfinanzierung.
 kritik_schwere: 3
 muster_id: M009
+dossier: srg-haushaltsabgabe
 ---
 
 *Rund 260 der mindestens 363 Stellen, gegen deren Abbau am Samstag auf dem Bundesplatz demonstriert wurde, entfallen laut der Aufstellung der Organisatoren auf die SRG. Der SRF-Bericht über diese Kundgebung nennt die SRG mit keinem Wort. Die Zusammenfassung meldet noch nüchtern, man habe «gegen Entlassungen in der Medienbranche demonstriert». Der Titel macht daraus einen Protest «für Journalismus und Demokratie» und übernimmt damit die Deutung der Veranstalter, deren Mottos «Journalismus retten – Demokratie verteidigen» und «Weniger Journalismus – weniger Demokratie» lauteten, als eigene Überschrift, ohne Anführungszeichen. Dass die Gewerkschaft des SRG-Personals zur Kundgebung aufgerufen hatte und der Sender über einen Protest gegen die Sparrunde des eigenen Hauses berichtet, erfährt der Leser nicht. Der Gebührenzahler finanziert diesen Sender per Gesetz, der Stimmbürger hat zweimal über die Medienfinanzierung entschieden, und beiden fehlt damit die Angabe, die sie zur Beurteilung der Forderungen am dringendsten bräuchten: wer hier Partei ist.*

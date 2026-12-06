@@ -121,6 +121,7 @@ zusammenfassung: >-
   Einordnung des Bundeshaus-Vorfalls.
 kritik_schwere: 3
 muster_id: M004
+dossier: keins
 ---
 
 *«Thomas Aeschi ist da keine Ausnahme», schreibt SRF in einer Infobox über die PR-Beratung, die sich Bundesratskandidaten heute holen. Wenige Zeilen später fragt dieselbe Sendung, wie glaubwürdig seine «Last-Minute-Entschuldigungsoffensive» sei. Das Urteil steht, bevor Aeschi spricht: Der Titel nennt es «Charmeoffensive», der Lead kündigt an, der «ansonsten so scharfzüngige und linientreue Fraktionschef» runde «Ecken und Kanten» ab. Verschwiegen wird, dass die Forderung nach einer Entschuldigung in einer SRF-Sendung entstand, dass Schnegg aus seiner Partei flöge, nähme er eine wilde Wahl an, und dass noch niemand weiss, welches Departement der Gewählte führt. Den Bundesrat wählt die Bundesversammlung, nicht der Stimmbürger. Was dieser über die Wählbarkeit erfährt, ist fast nur Rahmung, und ein gebührenfinanzierter Sender, der weder Sturheit noch Reue gelten lässt, prägt mit, welcher Vertreter der grössten Partei als «wählbar» gilt.*

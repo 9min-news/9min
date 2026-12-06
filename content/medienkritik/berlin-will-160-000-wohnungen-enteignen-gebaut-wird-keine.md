@@ -119,6 +119,7 @@ zusammenfassung: >-
   ist.
 kritik_schwere: 3
 muster_id: M006
+dossier: keins
 ---
 
 *Auf Zetteln in Berlin-Friedrichshain bitten Wohnungssucher um einen Zufallstreffer. Die Antwort, auf die sich Linke, Grüne und SPD in ihren Sondierungen geeinigt haben, verschafft keinem von ihnen eine Wohnung: Rund 160'000 Wohnungen sollen den Eigentümer wechseln, neu entsteht dadurch keine. «Echo der Zeit» erzählt den Mangel als Naturvorgang, «die Stadt wächst», die Mieten sind «geradezu explodiert», und als Handelnde treten nur Vermieter und Konzerne auf. Verschwiegen wird, dass Berlin zu wenig baut, dass sein härtester Preiseingriff bereits in Karlsruhe gescheitert ist und dass das Land einen Teil der Bestände einst selbst verkauft hat. Auf dem Spiel stehen Milliarden auf Kredit und ein Eigentumsschutz, der ab einer politisch gesetzten Zahl endet. Auch Zürich streitet über Mietzinsbegrenzung und Vorkaufsrechte.*

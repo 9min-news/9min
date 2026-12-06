@@ -67,6 +67,7 @@ quelle_sendung: ''
 quelle_redaktion: ''
 kritik_schwere: 3
 muster_id: M017
+dossier: zuwanderung
 ---
 
 *Wie der Tages-Anzeiger die Familiennachzugs-Debatte entschärft — indem er die entscheidende Frage nach der Qualität der Migration durch die Quantität ersetzt*

@@ -117,6 +117,7 @@ zusammenfassung: >-
   unmarkiert.
 kritik_schwere: 3
 muster_id: M009
+dossier: e-id-ueberwachung
 ---
 
 *Im Basler Tram war ein Lächeln für Mitfahrer fünf Punkte wert, sechsmal weniger als ein Dankeschön ans Personal. So beschreibt die TA-SWISS-Studie die Kampagne der Basler Verkehrsbetriebe, die SRF als Beispiel bringt. Den Algorithmus, mit dem das Staatssekretariat für Migration seit 2020 in einem Pilot einen Teil der anerkannten Flüchtlinge auf die Kantone verteilt, nennt dieselbe Studie, SRF aber nicht. Der Beitrag meldet im Titel Behörden, die «vermehrt» Punkte vergeben, und schliesst mit dem Satz, Social Scoring könne «durchaus ein interessantes Mittel sein»; was die Studie dem Staat verbieten will, verschwindet dazwischen. Der Stimmbürger erfährt, dass ein Gesetz kommen soll, nicht aber, welche Schranken es der Verwaltung setzen müsste.*

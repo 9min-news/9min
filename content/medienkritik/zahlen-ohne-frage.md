@@ -69,6 +69,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF Data
 kritik_schwere: 2
 muster_id: M017
+dossier: zuwanderung
 ---
 
 *Zur SRF-Berichterstattung *[«So viel Geld fliesst in die Abstimmungskampagnen»](https://www.srf.ch/news/schweiz/keine-10-mio-schweiz-so-viel-geld-fliesst-in-die-abstimmungskampagnen)*, 7. Mai 2026*

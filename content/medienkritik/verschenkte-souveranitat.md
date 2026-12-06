@@ -83,6 +83,7 @@ quelle_sendung: ''
 quelle_redaktion: 9min.ch
 kritik_schwere: 3
 muster_id: M001
+dossier: neutralitaet
 ---
 
 ## Das Matterhorn entfernt

@@ -110,6 +110,7 @@ zusammenfassung: >-
   sie eingegangen ist und mit welcher Legitimation.
 kritik_schwere: 2
 muster_id: M008
+dossier: klima-energie
 ---
 
 *600 Millionen, knapp 900 Millionen, mindestens eine Milliarde, dazu ein «fairer Anteil» von 450 bis 600 Millionen: In einem Interview über Steuergeld für ärmere Länder stehen vier Grössen für dieselbe Sache im Raum, und niemand klärt, welche stimmt. Den Rahmen setzt die erste Frage des Moderators, bevor eine einzige Zahl geprüft ist: «Nun hat die Schweiz beschlossen, ihre Zahlungen zu kürzen. Das ist doch fatal für die Klimaverhandlungen, aber vor allem auch für die betroffenen Länder.» Dass die öffentlichen Klimagelder des Bundes seit 2019 um rund zwei Drittel gestiegen sind, erfährt der Hörer nicht. Der Steuerzahler erfährt damit weder, wie viel er heute tatsächlich aufbringt, noch wer ihn auf ein Ziel verpflichtet hat, das bis 2035 weiter wachsen soll.*

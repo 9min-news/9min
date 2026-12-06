@@ -63,6 +63,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF News
 kritik_schwere: 3
 muster_id: M017
+dossier: gesundheit-bag
 ---
 
 *Warum SRF die Aufarbeitung der Vergangenheit feiert — und die Aufarbeitung der Gegenwart vor Bundesgericht bekämpft*

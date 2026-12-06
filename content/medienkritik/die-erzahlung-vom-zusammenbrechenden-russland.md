@@ -64,6 +64,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF News International
 kritik_schwere: 3
 muster_id: M003
+dossier: neutralitaet
 ---
 
 *Wie SRF Wirtschaftskrise und Kriegsrekrutierung verknüpft — und dabei die unbequemen Fragen vermeidet

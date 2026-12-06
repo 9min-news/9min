@@ -120,6 +120,7 @@ zusammenfassung: >-
   für ein Problem auftritt, dessen Lösung ihr obliegt.
 kritik_schwere: 3
 muster_id: M014
+dossier: keins
 ---
 
 *Rund achtzig schwarz gekleidete Männer stellen sich zehn Gehminuten vom Bahnhof Basel SBB auf, «wie eine übergrosse Fussballmannschaft», skandieren Parolen, applaudieren und stellen die Bilder auf Tiktok. «10vor10» nennt das knapp zwei Wochen später «offensichtlich eine Machtdemonstration des organisierten Verbrechens». Der eigene Titel spricht dagegen von «mutmasslichen Bandenmitgliedern», und die Dachzeile legt alles unter «Gen-Z-Mafia» ab, obwohl der erste Absatz Männer «mittleren Alters» beschreibt. Was der Zuschauer nicht erfährt: was die Polizei an jenem Abend tat, dass bei der Basler Staatsanwaltschaft nach einem Einsatz in einem Tolhildan-Lokal ein Verfahren hängig ist und was SRF einen Monat zuvor selbst recherchiert hatte. Auf dem Spiel steht die Kernleistung, für die der Bürger Steuern zahlt und auf eigene Gewalt verzichtet, und die Frage, ob ein Gebührensender sie überprüft oder die zuständige Behörde bloss kommentieren lässt.*

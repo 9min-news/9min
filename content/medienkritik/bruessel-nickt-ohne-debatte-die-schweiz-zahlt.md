@@ -108,6 +108,7 @@ zusammenfassung: >-
   die Schweiz.
 kritik_schwere: 3
 muster_id: M014
+dossier: eu-vertragspaket
 ---
 
 *SRF-Korrespondent Matthias Strasser vergleicht, wie man «mancherorts» in der EU auf die Schweiz blickt, mit dem Interesse der Schweiz an der EU-Fischereipolitik: «Man ist kaum betroffen». Aus diesem Parlament kam am 25. November «ohne vorherige Diskussion» das Ja zu den Bilateralen III. SRF macht daraus «das klare Votum», mit dem die EU der Schweiz «voraus» sei, während in Bern noch «gerungen» wird. Der Beitrag verschweigt, wer im Streitfall das EU-Recht verbindlich auslegt und was die Schweiz für das Paket bezahlt. Für den Stimmbürger, der «wohl 2028» entscheidet, ist das keine Formsache. Er stimmt über die Bindung an künftiges EU-Recht ab, über die Folgen einer Ablehnung solchen Rechts und über 350 Millionen Franken im Jahr.*

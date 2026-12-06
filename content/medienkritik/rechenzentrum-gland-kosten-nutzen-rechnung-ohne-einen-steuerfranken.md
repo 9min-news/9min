@@ -183,6 +183,7 @@ zusammenfassung: >-
   Netzzahlen des Betreibers SEIC kaum vereinbaren.
 kritik_schwere: 3
 muster_id: M007
+dossier: klima-energie
 ---
 
 *SRF stellt seinen Beitrag über das Rechenzentrum in Gland unter die Dachzeile «Kosten-Nutzen-Rechnung». Er zählt 80'000 Server, 314 Millionen Kilowattstunden und 30 Angestellte, nennt aber keinen einzigen Steuerfranken. Der Titel verspricht eine «Kluft zwischen Versprechen und Realität». Das Versprechen hat jedoch keinen Absender, der verfehlte Sollwert stammt aus einem unverbindlichen Gutachten, und die ausbleibende Abwärme ist vertraglich zugesichert. Verschwiegen wird, dass die Gemeinde, die sich «ziemlich nackt» nennt, am Wärmenetz beteiligt ist und den neuen Bau selbst bewilligt hat. Die Stimmbürger von Gland, die über Zonenpläne und damit über weitere Rechenzentren entscheiden, erhalten eine fragwürdige Stromzahl und keine einzige Einnahme. Der Gebührenzahler finanziert eine Abwägung, der eine Waagschale fehlt.*

@@ -120,6 +120,7 @@ zusammenfassung: >-
   eingestuft.
 kritik_schwere: 3
 muster_id: M003
+dossier: cs-ubs
 ---
 
 *Im März 2026 bat die UBS den Bundesrichter in Brooklyn, der den Holocaust-Vergleich der Schweizer Banken genehmigt hatte, um die Feststellung, dieser decke «alle Ansprüche, vergangene, gegenwärtige und künftige» ab. Am 7. April lehnte Edward Korman ab, weil keine konkrete Klage vorliege, und hielt fest: «the agreement will continue to speak for itself». SRF erwähnt diesen Entscheid nicht. Der Beitrag stellt die Rechtsfrage, um die der ganze Streit kreist, als blossen «Standpunkt» der Bank dar, eingeleitet mit einem Satz, der das Geschehen zum Wetter macht: «Der Grossbank UBS droht in den USA grosses Ungemach.» Auf dem Spiel steht, ob ein gerichtlich genehmigter Vergleich, der auch die Schweizer Regierung aus Ansprüchen entliess, Rechtssicherheit schafft oder nur so lange hält, bis ein Ausschussvorsitzender im US-Senat ihn über ein Lizenzverfahren unter Druck setzt.*

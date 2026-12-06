@@ -114,6 +114,7 @@ zusammenfassung: >-
   Freiheitsbedingungen durch die Personalisierung einer Familie.
 kritik_schwere: 3
 muster_id: M011
+dossier: keins
 ---
 
 *Auf einem Zürcher Spielplatz trägt die zwölfjährige Liana ein rosa Kopftuch mit weisser Schleife, ihre Schwestern tragen Zöpfe, ihre Mutter trägt das Haar offen. Wer dem Mädchen das Kopftuch vorgelebt hat, steht nicht auf diesem Spielplatz, und SRF fragt nicht nach. Die erste Bildlegende setzt den Rahmen, die Mutter wolle ihre Töchter «ohne kulturelle und religiöse Erwartungen erziehen», und der Schlusssatz bestätigt ihn: «Wichtig sei ihr, dass Liana die Wahl habe». Dazwischen erklärt die eigene Expertin, dass Achtjährige die Folgen eines Kopftuchs nicht einschätzen können und es aus Zugehörigkeit tragen. In Aargau und Zürich verlangen Parlamentsmehrheiten ein Verbot an Schulen, doch Eltern und Stimmbürger erfahren nicht, ob ein Mädchen dort frei wählen und frei wieder ablegen kann, wo das Kopftuch nach der Mehrheitslehre Pflicht ist.*

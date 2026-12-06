@@ -67,6 +67,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF
 kritik_schwere: 3
 muster_id: M010
+dossier: gesundheit-bag
 ---
 
 *Derselbe Sender, dieselbe Woche.*

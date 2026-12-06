@@ -105,6 +105,7 @@ zusammenfassung: >-
   wird, nicht bei linken.
 kritik_schwere: 3
 muster_id: M004
+dossier: ahv-renten
 ---
 
 *Am 3. März 2024 sagte das Stimmvolk mit 58,25 Prozent Ja zur 13. AHV-Rente und mit 74,7 Prozent Nein zu Rentenalter 66, an ein und demselben Sonntag. Knapp drei Jahre später rechnet SRF von allen Wegen, die neue Rente zu bezahlen, genau einen durch: jenen, den das Volk damals verworfen hat. Schon der Titel legt das Raster fest. Er stellt den Preis der Rente nur in Lebensarbeitszeit aus, und das «wir», das länger arbeiten müsste, umfasst allein die Erwerbstätigen. Für Erwerbstätige, Steuerzahler und Stimmbürger steht damit genau das auf dem Spiel, was der Titel verspricht und der Beitrag nicht einlöst: wer die jährlich vier bis fünf Milliarden Franken trägt, über die er nie in Franken spricht.*

@@ -63,6 +63,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF News
 kritik_schwere: 3
 muster_id: M017
+dossier: srg-haushaltsabgabe
 ---
 
 *Zur SRF-Berichterstattung *[«Ausschreitungen in der Zürcher Innenstadt»](https://www.srf.ch/news/schweiz/krawallmacher-unterwegs-ausschreitungen-in-der-zuercher-innenstadt)*, 3. Mai 2026, 09:25 Uhr*

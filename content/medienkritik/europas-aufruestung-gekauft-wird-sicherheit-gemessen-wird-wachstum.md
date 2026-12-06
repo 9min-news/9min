@@ -107,6 +107,7 @@ zusammenfassung: >-
   Sicherheitsentscheidung angesichts fehlender europäischer Kapazitäten seien.
 kritik_schwere: 2
 muster_id: M007
+dossier: neutralitaet
 ---
 
 *Die Staaten der EU geben heute rund 100 Milliarden Euro mehr für Verteidigung aus als 2021. SRF beurteilt dieses Geld danach, wie viel Konjunktur es erzeugt, nicht danach, wie viel Sicherheit es kauft. Die Zusammenfassung macht aus einer Szenariorechnung der EU-Kommission einen Befund: «Ein Ausgabenanstieg um 1.5 Prozent des BIP bewirkt lediglich ein Wachstumsplus von 0.5 Prozent.» Verschwiegen wird, dass die Kommission selbst Wachstum versprochen hatte, und was die Milliarden an Verteidigungsfähigkeit gebracht haben. Bezahlt wird die Aufrüstung vom Steuerzahler, bis 2028 über Schulden, danach laut Studie über Steuern oder Kürzungen; was er dafür erhält, steht nirgends.*

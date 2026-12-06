@@ -126,6 +126,7 @@ zusammenfassung: >-
   eine umstrittene Ausdehnung der EMRK als gesicherte Pflicht präsentiert.
 kritik_schwere: 3
 muster_id: M005
+dossier: klimaseniorinnen-egmr
 ---
 
 *Anfang November ehrte der Europarat die Klimaseniorinnen mit seinem Demokratie-Innovationspreis, Anfang Dezember verlangt laut SRF sein Ministerkomitee von der Schweiz zusätzliche Klimamassnahmen: Beides steht im selben Beitrag, verbunden durch nichts als die Chronologie. Der Titel macht aus einem Gremium von Regierungsvertretern schlicht «den Europarat», der «fordert», und der erste Satz macht aus der Forderung eine Erinnerung an eine Pflicht, deren Umfang in Strassburg bemessen wird. Zu Wort kommt allein die Klagepartei, über ein Communiqué von Greenpeace. Bundesrat und Parlament, die das Urteil kritisiert haben, erscheinen ebenso wenig wie das Stimmvolk, das an der Urne über diese Politik entschieden hat. Für den Stimmbürger geht es um die Frage, wer über Ziele, Mittel und Kosten der Schweizer Klimapolitik bestimmt, und für den Gebührenzahler darum, ob sein Sender diesen Konflikt überhaupt sichtbar macht.*

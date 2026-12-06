@@ -66,6 +66,7 @@ quelle_sendung: ''
 quelle_redaktion: ''
 kritik_schwere: 3
 muster_id: M004
+dossier: eu-vertragspaket
 ---
 
 *Zur Karriere eines Vorwurfs*

@@ -68,6 +68,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF News
 kritik_schwere: 3
 muster_id: M017
+dossier: e-id-ueberwachung
 ---
 
 *Wie SRF die Massenüberwachung von Flugpassagieren normalisiert — und das grösste Schlupfloch nicht als Systemfehler, sondern als Detailfrage behandelt*

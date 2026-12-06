@@ -109,6 +109,7 @@ zusammenfassung: >-
   am fehlenden Zusatzpapier statt an der verfehlten Emissionsreduktion gemessen.
 kritik_schwere: 3
 muster_id: M007
+dossier: klima-energie
 ---
 
 *Mehr als die Hälfte des Pipelinegases, das die EU 2025 importierte, kam aus Norwegen, dem Land, das SRF der Schweiz als Vorbild mit «detaillierten Plänen» für den Ausstieg aus Öl und Gas vorhält. Das Prädikat vergibt der Beitrag gleich im ersten Satz in eigener Stimme: «Auf dem Podium stehen die Vorbilder». Einen Zwischentitel später heisst das Schweizer Klimagesetz «Zusammenfassung bereits beschlossener Ziele». Verschwiegen werden die gesetzlichen Zwischenziele dieses Gesetzes und die Tatsache, dass der Entwurf der Abschlusserklärung vom Vortag keinen ausdrücklichen Hinweis auf fossile Brennstoffe enthielt. Für den Stimmbürger steht das Gewicht seines Entscheids vom 18. Juni 2023 auf dem Spiel. Der Steuerzahler wiederum erfährt nicht, wer über seine Franken entscheidet: das Parlament, nicht der Minister auf der Bühne.*

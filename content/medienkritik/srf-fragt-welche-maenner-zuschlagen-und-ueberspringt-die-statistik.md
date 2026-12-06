@@ -1,29 +1,33 @@
 ---
-title: SRF fragt, welche Männer zuschlagen, und überspringt die Statistik
+title: 'SRF fragt, welche Männer zuschlagen, und überspringt die Statistik'
 date: '2026-11-26'
 status: published
 type: medienkritik
-coverImage: /images/medienkritik/srf-fragt-welche-maenner-zuschlagen-und-ueberspringt-die-statistik.webp
+coverImage: >-
+  /images/medienkritik/srf-fragt-welche-maenner-zuschlagen-und-ueberspringt-die-statistik.webp
 tweetId: ''
 categories:
-- SRF/SRG
-- Gesellschaft
-- Migration
+  - SRF/SRG
+  - Gesellschaft
+  - Migration
 tags:
-- häusliche Gewalt
-- Lernprogramme
-- Migrationshintergrund
-- Manosphere
-- PKS-Statistik
-- Interessenkonflikt
-- Unschuldsvermutung
-- Framing
+  - häusliche Gewalt
+  - Lernprogramme
+  - Migrationshintergrund
+  - Manosphere
+  - PKS-Statistik
+  - Interessenkonflikt
+  - Unschuldsvermutung
+  - Framing
 seo:
-  description: 'SRF fragt, welche Männer zuschlagen, und nennt Temperamente statt der Bundeszahlen: 56
-    Prozent der Beschuldigten häuslicher Gewalt haben keinen Schweizer Pass.'
+  description: >-
+    SRF fragt, welche Männer zuschlagen, und nennt Temperamente statt der
+    Bundeszahlen: 56 Prozent der Beschuldigten häuslicher Gewalt haben keinen
+    Schweizer Pass.
 kritisiertes_medium: Club
-kritisierter_beitrag: Wie gewalttätige Männer lernen, nicht mehr zuzuschlagen
-quelle_url: https://www.srf.ch/news/gesellschaft/lernprogramme-gegen-gewalt-wie-gewalttaetige-maenner-lernen-nicht-mehr-zuzuschlagen
+kritisierter_beitrag: 'Wie gewalttätige Männer lernen, nicht mehr zuzuschlagen'
+quelle_url: >-
+  https://www.srf.ch/news/gesellschaft/lernprogramme-gegen-gewalt-wie-gewalttaetige-maenner-lernen-nicht-mehr-zuzuschlagen
 quelle_datum: '2026-11-24'
 quelle_format: Online-Artikel
 quelle_sendung: Club
@@ -32,64 +36,79 @@ verfassung:
   gesamt: 1
   sachgerecht:
     stufe: 1
-    begruendung: Die Zahlen sind korrekt, die Infobox benennt Kausalitätsgrenze, Hellfeld-Messung und
-      fehlenden Femizidbezug. Ungenannt bleibt, dass die Studie aus demselben Amt stammt, das die Programme
-      durchführt, und dass Reglis Nichtaufnahme von Risikofällen den Gruppenvergleich verzerren kann;
+    begruendung: >-
+      Die Zahlen sind korrekt, die Infobox benennt Kausalitätsgrenze,
+      Hellfeld-Messung und fehlenden Femizidbezug. Ungenannt bleibt, dass die
+      Studie aus demselben Amt stammt, das die Programme durchführt, und dass
+      Reglis Nichtaufnahme von Risikofällen den Gruppenvergleich verzerren kann;
       das sind Transparenzmängel in einem Nebenpunkt.
   vielfalt:
     stufe: 1
-    begruendung: Es spricht einzig der Programmleiter, und die Evidenz stammt aus seinem eigenen Amt.
-      Eine externe Stimme zur Wirksamkeit oder zur Zuweisung ohne Urteil fehlt. Im Interviewformat mit
-      Verweis auf die Club-Sendung mit mehreren Fachpersonen bleibt dies ein Mangel ohne Verzerrung des
+    begruendung: >-
+      Es spricht einzig der Programmleiter, und die Evidenz stammt aus seinem
+      eigenen Amt. Eine externe Stimme zur Wirksamkeit oder zur Zuweisung ohne
+      Urteil fehlt. Im Interviewformat mit Verweis auf die Club-Sendung mit
+      mehreren Fachpersonen bleibt dies ein Mangel ohne Verzerrung des
       Gesamteindrucks.
   meinungsbildung:
     stufe: 2
-    begruendung: 'Die Zuweisung von Männern ohne Schuldspruch unter Androhung von Untersuchungshaft wird
-      erwähnt, aber nicht eingeordnet: keine Rechtsgrundlage, keine Schwelle, keine Anfechtbarkeit, keine
-      Zahl der Betroffenen. Zudem nennt der Beitrag als Präventionsrisiko nur die Manosphere ohne Zahl
-      und lässt den vom EBG belegten Faktor Migrationshintergrund samt dessen Erklärung über Belastungen
-      und Barrieren weg.'
+    begruendung: >-
+      Die Zuweisung von Männern ohne Schuldspruch unter Androhung von
+      Untersuchungshaft wird erwähnt, aber nicht eingeordnet: keine
+      Rechtsgrundlage, keine Schwelle, keine Anfechtbarkeit, keine Zahl der
+      Betroffenen. Zudem nennt der Beitrag als Präventionsrisiko nur die
+      Manosphere ohne Zahl und lässt den vom EBG belegten Faktor
+      Migrationshintergrund samt dessen Erklärung über Belastungen und Barrieren
+      weg.
   ombudsstelle: unwahrscheinlich
-  satz: Der Beitrag verschweigt, dass die zitierte Wirkungsstudie vom selben Amt stammt, das die Lernprogramme
-    durchführt, und lässt die Zuweisung von Männern ohne Schuldspruch unter Haftdrohung ohne rechtliche
-    Einordnung stehen.
+  satz: >-
+    Der Beitrag verschweigt, dass die zitierte Wirkungsstudie vom selben Amt
+    stammt, das die Lernprogramme durchführt, und lässt die Zuweisung von
+    Männern ohne Schuldspruch unter Haftdrohung ohne rechtliche Einordnung
+    stehen.
   at: '2026-11-26'
 themen:
-- Häusliche Gewalt
-- Lernprogramme für Täter
-- Migrationsstatistik und Prävention
-- Interessenkonflikt bei Wirkungsevaluation
-- Strafprozessualer Zwang
+  - Häusliche Gewalt
+  - Lernprogramme für Täter
+  - Migrationsstatistik und Prävention
+  - Interessenkonflikt bei Wirkungsevaluation
+  - Strafprozessualer Zwang
 kritisierter_autor: ''
 kritik_typ:
-- Auslassung
-- Framing
-- Interessenkonflikt
+  - Auslassung
+  - Framing
+  - Interessenkonflikt
 personen:
-- Regli
+  - Regli
 institutionen:
-- SRF
-- Eidgenössisches Gleichstellungsbüro
-- Bundesamt für Statistik
-- Polizeiliche Kriminalstatistik
-- Kanton Zürich
-- Amt für Justizvollzug und Wiedereingliederung
-- Zürcher Justizdirektion
+  - SRF
+  - Eidgenössisches Gleichstellungsbüro
+  - Bundesamt für Statistik
+  - Polizeiliche Kriminalstatistik
+  - Kanton Zürich
+  - Amt für Justizvollzug und Wiedereingliederung
+  - Zürcher Justizdirektion
 gesetze_vorlagen:
-- Art. 55a Abs. 2 StGB
-- Art. 237 StPO
-these: SRF stellt die richtige Frage nach den Tätern häuslicher Gewalt, lässt aber den statistisch belegten
-  Risikofaktor Migrationshintergrund weg, rahmt eine strafprozessuale Zwangsmassnahme unter Haftdrohung
-  als pädagogisches Lernangebot und übergeht den Interessenkonflikt einer internen Wirkungsstudie.
-zusammenfassung: Der 9min-Artikel kritisiert einen SRF-Club-Beitrag über Lernprogramme gegen häusliche
-  Gewalt, weil er den Faktor Migrationshintergrund, den das EBG mit Zahlen belegt und aus dem es gezielte
-  Prävention ableitet, vollständig auslässt, während die Manosphere ohne Zahl genannt wird. Zudem wird
-  der Interessenkonflikt verschwiegen, dass die evaluierende Studie aus derselben Behörde stammt, die
-  das Programm leitet, und der strafprozessuale Zwangscharakter mit Haftdrohung als pädagogisches Lernangebot
-  gerahmt. Die Rechtsgrundlage nach Art. 55a StGB und Art. 237 StPO wird nicht eingeordnet, insbesondere
-  dass Teilnehmer möglicherweise nicht verurteilt sind.
+  - Art. 55a Abs. 2 StGB
+  - Art. 237 StPO
+these: >-
+  SRF stellt die richtige Frage nach den Tätern häuslicher Gewalt, lässt aber
+  den statistisch belegten Risikofaktor Migrationshintergrund weg, rahmt eine
+  strafprozessuale Zwangsmassnahme unter Haftdrohung als pädagogisches
+  Lernangebot und übergeht den Interessenkonflikt einer internen Wirkungsstudie.
+zusammenfassung: >-
+  Der 9min-Artikel kritisiert einen SRF-Club-Beitrag über Lernprogramme gegen
+  häusliche Gewalt, weil er den Faktor Migrationshintergrund, den das EBG mit
+  Zahlen belegt und aus dem es gezielte Prävention ableitet, vollständig
+  auslässt, während die Manosphere ohne Zahl genannt wird. Zudem wird der
+  Interessenkonflikt verschwiegen, dass die evaluierende Studie aus derselben
+  Behörde stammt, die das Programm leitet, und der strafprozessuale
+  Zwangscharakter mit Haftdrohung als pädagogisches Lernangebot gerahmt. Die
+  Rechtsgrundlage nach Art. 55a StGB und Art. 237 StPO wird nicht eingeordnet,
+  insbesondere dass Teilnehmer möglicherweise nicht verurteilt sind.
 kritik_schwere: 3
 muster_id: M004
+dossier: keins
 ---
 
 *«Was sind das für Männer, die bei Ihnen sitzen?», fragt SRF den Leiter der Zürcher Lernprogramme gegen Gewalt, und lässt die Antwort bei Temperamenten bewenden: impulsiv, still und kontrolliert, gekränkt, eifersüchtig. Staatszugehörigkeit und Aufenthaltsstatus, die die Polizeiliche Kriminalstatistik seit 2009 für Beschuldigte häuslicher Gewalt erfasst, kommen im Gespräch nicht vor. Als Risiko für die Prävention wird einzig die «Manosphere» genannt, ohne eine einzige Zahl. Für Steuerzahler und Stimmbürger geht es um zweierlei: ob Prävention dort ansetzt, wohin die Zahlen zeigen, und unter welchen Bedingungen der Staat Männer ohne Schuldspruch unter Haftdrohung in einen Kurs schickt.*

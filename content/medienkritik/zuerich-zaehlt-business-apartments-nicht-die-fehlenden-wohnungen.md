@@ -112,6 +112,7 @@ zusammenfassung: >-
   zur hängigen Airbnb-Initiative werde so ein verzerrtes Bild vermittelt.
 kritik_schwere: 3
 muster_id: M010
+dossier: keins
 ---
 
 *Von Ende 2021 bis Ende 2025 wuchs die Stadt Zürich um 16'089 Einwohner, ihr Wohnungsbestand aber nur um rund 8900 Wohnungen. In der SRF-Meldung über Business-Apartments steht davon kein Wort. Die Dachzeile «Kurzer Aufenthalt, hohe Preise» setzt den Ton, und den einzigen Satz, der überhaupt eine Ursache nennt, liefert die SP: Wohnungen seien verloren gegangen, «weil Immobilienfirmen mit Business-Apartments ihre Renditen optimieren könnten». Verschwiegen werden der Mangel selbst, neben dem die Apartments eine Randgrösse sind, und die Frage, ob die neuen Regeln gegen sie etwas ausrichten. Der Stimmbürger, der über die hängige Airbnb-Initiative und den Gegenvorschlag des Stadtrats befinden wird, erfährt von der Bedrohung. Er erfährt nicht, ob die Gegenmassnahme am Kern des Problems vorbeizielt, und auch nicht, was sie Mieter auf Wohnungssuche kostet.*

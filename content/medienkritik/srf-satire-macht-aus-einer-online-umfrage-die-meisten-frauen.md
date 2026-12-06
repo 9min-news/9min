@@ -111,6 +111,7 @@ zusammenfassung: >-
   die methodische Rückfrage selbst zur Pointe.
 kritik_schwere: 3
 muster_id: M008
+dossier: gesundheit-bag
 ---
 
 *Eine Frau steht in Frankreich stundenlang an einer Demonstration, umgeben von Angst, Lärm und Gas, und Tage später gerät ihr Zyklus durcheinander. Ob es das Gas war, der Stress oder der Zufall, kann eine Online-Umfrage ohne Vergleichsgruppe nicht klären. Die «Zytlupe» von SRF 1 macht aus genau dieser Unterscheidung einen Witz über die «zarten Pflänzchen». Ihr Fundament ist ein Satz ohne Ironie, verlinkt auf das eigene Nachrichtenressort: Aus «knapp 10'000 befragten Frauen» werden «die meisten Frauen, die in den Tränengasnebel der Polizei gerieten». Dabei ginge es um genau die Studie, die den betroffenen Frauen sagen könnte, ob sie tatsächlich gefährdet sind. Die Satire macht die Frage danach zur Pointe.*

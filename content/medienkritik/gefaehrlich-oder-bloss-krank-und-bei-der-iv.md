@@ -107,6 +107,7 @@ zusammenfassung: >-
   erörtert.
 kritik_schwere: 3
 muster_id: M009
+dossier: keins
 ---
 
 *Dass der Täter von Aarau eine IV-Rente bezog, weiss SRF nur von seinen Eltern. Eine Bildlegende später steht dieselbe Angabe ohne Quelle in einem Satz, der mit «Die Tatsache» beginnt. Auf diesem Fundament soll eine ganze Versichertengruppe für die Waffenbehörde meldbar werden. Der Titel verspricht ein Melderecht für «gefährliche Personen», der Text beschreibt eines für Versicherte, «die ihrer Ansicht nach keine Waffe besitzen dürften», nach Ansicht der IV-Stelle. Für jeden Versicherten mit psychischer Diagnose geht es um die Frage, ob die Akte, die er für seine Rente offenlegt, zur Grundlage für den Verlust legalen Eigentums werden kann, und wer haftet, wenn die Ansicht falsch war.*

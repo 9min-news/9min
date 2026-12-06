@@ -120,6 +120,7 @@ zusammenfassung: >-
   Frontex-Finanzierung durch die Schweiz unerwähnt.
 kritik_schwere: 3
 muster_id: M006
+dossier: zuwanderung
 ---
 
 *Am 15. Mai 2026 verabschiedete das Ministerkomitee des Europarats in Chişinău eine Erklärung zur Migration, im Konsens aller 46 Mitgliedstaaten, die Schweiz eingeschlossen. SRF erwähnt die Erklärung, erklärt sie aber mit der «Drohung einzelner Mitgliedsländer», die «dahinter» stehe. Das Urteil aus Strassburg erscheint so als Antwort eines Gerichts auf die «politische Grosswetterlage». Dass alle Regierungen zugestimmt haben, auch Bern, steht nirgends. Die Schlagzeile «zulässig» steht zudem über einem Urteil, das alle drei beklagten Staaten in Teilen verurteilt. Der Stimmbürger erfährt nicht, dass seine eigene Regierung die Linie mitgetragen hat, über die berichtet wird, und damit auch nicht, bei wem er Rechenschaft verlangen könnte.*

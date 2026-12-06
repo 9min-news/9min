@@ -111,6 +111,7 @@ zusammenfassung: >-
   Gerechtigkeitsfrage gegenüber bestehenden Teilzeitkräften bleibt unbehandelt.
 kritik_schwere: 3
 muster_id: M009
+dossier: keins
 ---
 
 *Wer bei SRF auf «Hier geht es zu den Studienergebnissen» klickt, landet nicht bei der Berner Fachhochschule, sondern auf 4-tagewoche.ch, der Website von Tempora Labs. Diese Firma hat den Pilot mitdurchgeführt, und ihr Gründer Veit Hailperin erklärt im selben Beitrag, warum sich die Schweizer mit der kürzeren Woche schwertun. Schon der erste Satz setzt den Rahmen: «35 statt 42 Stunden», und das «bei gleichem Lohn». Damit wird der Lohn zur Ausgangslage erklärt und nicht als Kostenfrage behandelt. Dass nur vier Organisationen teilnahmen, keine formale Kontrollgruppe beschrieben ist und die Hochschule ihre Kernbefunde als Einschätzungen der Mitarbeiter formuliert, erfährt das Publikum nicht. Auf dem Spiel steht eine Stundenlohnerhöhung um ein Fünftel, und der Gebührenzahler finanziert einen Beitrag, der die Interessenlage seiner Hauptquelle nur zur Hälfte offenlegt.*

@@ -102,6 +102,7 @@ zusammenfassung: >-
   Franken pro Lohn und Franken gespart zu antworten.
 kritik_schwere: 3
 muster_id: M012
+dossier: ahv-renten
 ---
 
 *Die Antwort auf die Frage im Titel steht auf jedem Lohnausweis im Land: Der Bundesrat will die Lohnbeiträge an die IV unbefristet um 0,2 Prozentpunkte erhöhen, je zur Hälfte von Angestellten und Arbeitgebern getragen. SRF fragt «Wer zahlt die Rechnung?», beginnt dann aber mit der Sozialministerin und jungen psychisch Kranken und endet bei einem Streit zwischen Verbänden. Was die Vorlage auf der Leistungsseite einspart, beziffert der Beitrag nicht. Dass das Defizit im Referenzszenario des Bundes bis 2030 auf über 600 Millionen Franken wächst, verschweigt er. Lohnempfänger, Arbeitgeber und Stimmbürger sehen den Preis einer Reform, aber nicht, was sie dafür bekommen.*

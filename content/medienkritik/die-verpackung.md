@@ -73,6 +73,7 @@ quelle_sendung: ''
 quelle_redaktion: ''
 kritik_schwere: 2
 muster_id: M004
+dossier: eu-vertragspaket
 ---
 
 Das Dreieck. Sie kennen die Form.

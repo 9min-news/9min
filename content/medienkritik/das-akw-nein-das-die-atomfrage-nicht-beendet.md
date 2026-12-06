@@ -108,6 +108,7 @@ zusammenfassung: >-
   während Behauptungen der Gegner ungeprüft bleiben.
 kritik_schwere: 3
 muster_id: M004
+dossier: klima-energie
 ---
 
 *Österreich, über dessen Windräder die Rundschau nach Wien einfliegt, hat 1978 über ein fertig gebautes Kernkraftwerk abgestimmt: Zwentendorf lieferte nach einem Nein von 50,5 Prozent nie Strom. Die Schweiz stimmt am 28. Februar 2027 über etwas grundlegend anderes ab, nämlich über die Aufhebung eines Neubauverbots. Trotzdem fragt die Bildlegende des SRF-Beitrags, ob «künftig wieder Atomkraftwerke gebaut» werden. Verschwiegen wird, dass Kernkraft im Winterhalbjahr 2024/25 gut ein Drittel des inländischen Stroms lieferte und dass ein Nein die Atomfrage nicht schliesst, sondern eine zweite Abstimmung nach sich zieht. Der Stimmbürger erfährt, wen der Energieminister getroffen hat. Was seine Stimme auslöst und wer ein allfälliges Kraftwerk bezahlen würde, erfährt er nicht.*

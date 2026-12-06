@@ -116,6 +116,7 @@ zusammenfassung: >-
   Kriegsrecht, Wehrpflicht und ausgesetzten Wahlen fehlen vollständig.
 kritik_schwere: 3
 muster_id: M016
+dossier: neutralitaet
 ---
 
 *Auf die Frage, was die ukrainische Bevölkerung sagt, antwortet das einzige Bild des Beitrags mit drei Spitzenpolitikern in Brüssel: Selenski mit Ursula von der Leyen und Antonio Costa, darunter die Legende «Das Land ist auf westliche Unterstützung angewiesen.» Kein Ukrainer spricht selbst. Auskunft gibt ein österreichischer Korrespondent, und seine Antwort beginnt mit einem Eingeständnis: «Zwar fehlen verlässliche Umfragen, doch man spürt ein grosses Unverständnis». Die Umfragen gibt es, SRF nennt keine davon, ebenso wenig wie die Rechnung, die der Schweizer Bürger selbst begleicht. Für Steuerzahler und Stimmbürger heisst ihre Zurückhaltung schon im ersten Satz «eine Art Ukrainemüdigkeit»: ein Symptom, das man behandelt, statt einer Frage, die man beantwortet.*

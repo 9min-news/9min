@@ -118,6 +118,7 @@ zusammenfassung: >-
   neutrale Quelle behandelt, obwohl sie das Paket selbst ausgehandelt haben.
 kritik_schwere: 3
 muster_id: M005
+dossier: eu-vertragspaket
 ---
 
 *Am 19. Mai 2019 stimmte die Schweiz über die EU-Waffenrichtlinie ab. Zuvor hatte der Bundesrat gewarnt, ein Nein gefährde Dublin und Schengen, und 63,7 Prozent sagten Ja. Im SRF-Q&A zu den neuen EU-Verträgen erscheint dieselbe Richtlinie nur als Beleg, dass Mitsprache «etwas bringen kann», weil das Sturmgewehr gerettet wurde. Auf die Frage, ob die Schweiz neues EU-Recht übernehmen muss, lautet die erste Antwort «Nein, sie müsste nicht». Der Preis folgt im Nachsatz; die Schengen-Erfahrung mit diesem Preis und der Entscheid des Ständerats zum Ständemehr fehlen. Für den Stimmbürger geht es darum, was ein Nein wert ist, wenn Ausgleichsmassnahmen folgen dürfen, und ob die Kantone mitzählen.*

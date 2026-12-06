@@ -88,6 +88,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF News
 kritik_schwere: 3
 muster_id: M017
+dossier: keins
 ---
 
 ## SRF und die Grooming-Gangs-Untersuchung: Eine Chronologie des Wegschauens

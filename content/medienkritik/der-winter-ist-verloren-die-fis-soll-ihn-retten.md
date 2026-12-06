@@ -101,6 +101,7 @@ zusammenfassung: >-
   wird als neutraler Experte geführt. Die Anreise zur UNO-Klimakonferenz, auf
   deren Bühne recherchiert wird, bleibt unbilanziert.
 kritik_schwere: 2
+dossier: klima-energie
 ---
 
 *Rund 86 Prozent der Emissionen, die sich der Internationale Skiverband selbst zurechnet, entstehen auf der Anreise der Zuschauer. Die Besserung, die SRF meldet, besteht aus einem umgeplanten Rennkalender und Elektroautos für Funktionäre. Der Titel fällt sein Urteil, bevor eine Zahl genannt ist: «Der Skirennsport sägt am Ast, auf dem er sitzt». Die einzige Zahl, die folgt, steht ohne Vergleich und ohne Methode da, und unerwähnt bleibt, dass dieselbe FIS ihre Emissionen 2023 noch auf knapp 58'000 Tonnen bezifferte. Für den Stimmbürger, der über Klimapolitik entscheidet, und für den Gebührenzahler, der den Beitrag finanziert, geht es um den Massstab: Wer Schuld zuweist, ohne ihre Grösse zu nennen, liefert Moral statt Proportionen.*

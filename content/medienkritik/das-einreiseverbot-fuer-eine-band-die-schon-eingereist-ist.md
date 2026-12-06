@@ -120,6 +120,7 @@ zusammenfassung: >-
   Prüfung, die der Beitrag schuldig bleibe.
 kritik_schwere: 3
 muster_id: M006
+dossier: keins
 ---
 
 *Im Sommer stand Kneecap in Neuenburg auf der Bühne, vor ausverkauftem Haus, und reiste danach weiter. Nun verlangen FDP, SVP und Mitte im Zürcher Stadtparlament, der Stadtrat solle sich beim Bund für ein Einreiseverbot einsetzen. SRF erwähnt den Schweizer Präzedenzfall in zwei Sätzen und fragt nicht nach, was dort geschah. Den Vorwurf der «angeblichen Terrorunterstützung» illustriert der Beitrag mit Meinungen statt mit Taten, und er verschweigt, wer über Einreiseverbote entscheidet und welche Äusserung der Band tatsächlich strafrechtlich relevant sein könnte. Auf dem Spiel steht, ob in der Schweiz das Strafrecht über einen Auftritt entscheidet oder politischer Druck über ein städtisches Darlehen auf eine private Stiftung, und damit auch die freiwillig geschlossenen Verträge der Ticketkäufer.*

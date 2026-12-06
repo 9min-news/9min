@@ -110,6 +110,7 @@ zusammenfassung: >-
   lasse.
 kritik_schwere: 3
 muster_id: M009
+dossier: neutralitaet
 ---
 
 *In Basel errichteten Vermummte vor der Wettsteinbrücke Barrikaden und griffen die Polizei mit Feuerwerk und Steinschleudern an. In Zürich antwortete die Polizei auf einen Durchbruchsversuch mit Gummischrot und Tränengas, in Lausanne mit Wasserwerfern gegen rund fünfzig Vermummte. All das steht im Beitrag selbst, Stadt für Stadt, und darüber setzt SRF den Titel «wenige Zwischenfälle» und die Zusammenfassung «Ausser kleinerer Ausschreitungen verliefen die Kundgebungen friedlich». Ungenannt bleibt, wer die 40'000 Teilnehmer gezählt hat, die als einzige Gesamtzahl dastehen, und was die Forderungen und die bekämpfte «Aufrüstung» kosten. Das zählt: Der Stimmbürger soll über eine Mehrwertsteuererhöhung für die Armee abstimmen, und der Gebührenzahler finanziert einen Beitrag, dessen Überschrift er am eigenen Text nachprüfen muss.*

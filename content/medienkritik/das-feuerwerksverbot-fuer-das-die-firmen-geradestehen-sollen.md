@@ -111,6 +111,7 @@ zusammenfassung: >-
   journalistisch zu prüfen.
 kritik_schwere: 3
 muster_id: M011
+dossier: keins
 ---
 
 *Über dem Wasserschloss bei Brugg, auf einem Hundespaziergang, will das SRF-Regionaljournal vom Initianten der Feuerwerksinitiative wissen, ob er sich auf den ersten leisen Silvester freue. Im selben Sendegebiet, in Walterswil SO, sagt laut demselben Beitrag ein Hersteller, er müsse nun schliessen. Roman Huber richtet den betroffenen Firmen unwidersprochen aus, sie seien «ihren Angestellten gegenüber verantwortlich». Schon die Titelfrage setzt das Verbot als Geschenk voraus, zu klären ist nur noch das Mass der Vorfreude; Resultat, Aargauer Vorgeschichte, Vollzug und der 1. August fehlen. Für den Stimmbürger steht mehr auf dem Spiel als ein ruhiger Abend: Ein bisher legaler Markt wird per Verfassung verboten, Kantone und Gemeinden verlieren Spielraum, und die Kosten landen bei denen, die nicht entschieden haben.*

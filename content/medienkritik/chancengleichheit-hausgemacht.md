@@ -61,6 +61,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF News
 kritik_schwere: 3
 muster_id: M003
+dossier: keins
 ---
 
 *Zum SRF-Beitrag *[«Bericht zur Chancengleichheit: ‹Gravierendes Resultat›»](https://www.srf.ch/news/schweiz/schweizer-schulsystem-bericht-zur-chancengleichheit-gravierendes-resultat)*, 13. Mai 2026*

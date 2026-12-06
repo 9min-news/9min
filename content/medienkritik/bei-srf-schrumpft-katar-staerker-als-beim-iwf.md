@@ -102,6 +102,7 @@ zusammenfassung: >-
   der Arbeiter und die gesetzliche Obergrenze bei Einbürgerungen. Die
   Krisenerzählung bleibt ohne Täter, ohne Vermögensseite und ohne Entscheider.
 kritik_schwere: 3
+dossier: keins
 ---
 
 *Am 17. November 2026 hob der Internationale Währungsfonds seine Prognose für Katar von minus 15,6 auf minus 14,5 Prozent an und attestierte dem Emirat «sizable buffers». Am 18. November sendete 10vor10 die alte Zahl, am 21. November stand sie unverändert online. Der Beitrag spannt eine Klammer von «Ein Land voller Gäste auf Zeit» bis «Und dann trifft es zuerst die Gäste auf Zeit» und erzählt ein Emirat vor dem Sparzwang. Er verschweigt dabei, wer Katars Gasanlagen angegriffen hat, welche Reserven der Staat hält, welche Arbeitsreformen gelten und wer entscheidet, wer zuerst verzichtet. Der Gebührenzahler, der als Stimmbürger Migrations- und Energiefragen beurteilen muss, erhält eine Krisenerzählung ohne Täter, ohne Vermögensseite und ohne Entscheider.*

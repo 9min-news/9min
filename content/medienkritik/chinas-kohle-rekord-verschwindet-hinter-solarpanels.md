@@ -102,6 +102,7 @@ zusammenfassung: >-
   andere mit einem Adjektiv erwähnt bleibe.
 kritik_schwere: 3
 muster_id: M007
+dossier: klima-energie
 ---
 
 *Am Ende des Beitrags zählt SRF Sträucher: In der Kubuqi-Wüste haben die Arbeiter «ein Dutzend Sandweiden gepflanzt. Hunderte sollen noch folgen.» Im Jahr 2025 hat China Kohlekraftwerke mit 78 Gigawatt in Betrieb genommen, so viel wie seit einem Jahrzehnt nicht, und Projektanträge über 161 Gigawatt verzeichnet, so viel wie nie zuvor. Der Beitrag vermisst die Solarwüste bis zum Vergleich mit dem Kanton St. Gallen. Für die Kohle bleibt ihm ein einziges Wort, «zahlreiche», und er nennt weder eine Emissionszahl noch Chinas Klimaziel für 2035. Wer als Stimmbürger eine Schweizer Klimapolitik mitträgt, die sich an minus 50 Prozent gegenüber 1990 misst, erfährt so nicht, in welchem Massstab sich der grösste Emittent der Welt bewegt. Ohne diesen Massstab lassen sich Nutzen und Kosten der eigenen Anstrengung nicht einordnen.*

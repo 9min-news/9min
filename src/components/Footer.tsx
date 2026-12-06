@@ -47,6 +47,21 @@ export function Footer() {
           </li>
           <li>
             <Link
+              href="/rechenschaft"
+              style={{
+                fontFamily: "'GT Sectra', Georgia, serif",
+                fontSize: '14px',
+                color: '#8A9C8A',
+                textDecoration: 'none',
+                transition: 'color 200ms ease',
+              }}
+              className="footer-link"
+            >
+              Rechenschaft
+            </Link>
+          </li>
+          <li>
+            <Link
               href="/archiv"
               style={{
                 fontFamily: "'GT Sectra', Georgia, serif",

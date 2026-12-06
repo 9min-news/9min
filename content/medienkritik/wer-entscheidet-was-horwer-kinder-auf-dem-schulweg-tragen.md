@@ -110,6 +110,7 @@ zusammenfassung: >-
   deutet.
 kritik_schwere: 3
 muster_id: M005
+dossier: keins
 ---
 
 *SRF schreibt selbst, auf dem Schulweg sei die Schule «eigentlich nicht weisungsbefugt», und titelt trotzdem, die Gemeinde Horw verbiete Handys «jetzt sogar auf dem Schulweg». Titel und Lead («einen Gang höher») erzählen eine Verschärfung. Die Dachzeile «Wegen Fällen von Cybermobbing» übernimmt die Begründung der Gemeinde als Ursache, und die Frage, ob Horw das überhaupt darf, rückt ins letzte Drittel und bleibt dort liegen. Unerwähnt bleibt, dass der Kanton Luzern ein generelles Verbot vor einem Jahr ausdrücklich abgelehnt und den Schulen überlassen hat. Auf dem Spiel steht, wer bestimmt, was ein Kind zwischen Haustür und Schulzimmer bei sich trägt, und wer die Last trägt, wenn eine Behörde an ihrer eigenen Zuständigkeit zweifelt: Nach dem Beitrag sind es die Eltern, die Beschwerde führen müssen.*

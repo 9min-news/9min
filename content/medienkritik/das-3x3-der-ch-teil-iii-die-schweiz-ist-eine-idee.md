@@ -67,6 +67,7 @@ quelle_sendung: ''
 quelle_redaktion: 9min.ch
 kritik_schwere: 2
 muster_id: M017
+dossier: eu-vertragspaket
 ---
 
 **Die Schweiz ist eine Idee***

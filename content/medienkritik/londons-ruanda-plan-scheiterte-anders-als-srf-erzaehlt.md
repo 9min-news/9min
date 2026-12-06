@@ -109,6 +109,7 @@ zusammenfassung: >-
   existierende Zentren, obwohl nur Verhandlungen begonnen haben.
 kritik_schwere: 3
 muster_id: M003
+dossier: zuwanderung
 ---
 
 *Im November 2023 erklärt das höchste britische Gericht einstimmig, Ruandas Asylsystem habe Mängel. Fünf Monate später erklärt das Parlament Ruanda per Gesetz zum sicheren Land, und drei Monate danach stellt die neue Regierung Starmer den Plan ein. Echo der Zeit macht aus dieser Abfolge einen Satz mit dem Wort «schliesslich»: Erst tritt der Deal laut SRF in Kraft, dann kippt ihn das Oberste Gericht. Unter dem Zwischentitel «Gescheiterter Asyl-Deal» liefert der Beitrag so die Lehre für Europas neue «Return Hubs» gleich mit, nur stimmt die Reihenfolge nicht, und die Frage, was der neue Plan die Steuerzahler der fünf Staaten kostet, taucht gar nicht erst auf. Wer als Bürger beurteilen will, ob Rückkehrzentren in Ruanda funktionieren können, muss wissen, woran der Vorgänger tatsächlich scheiterte und wer für den Nachfolger bezahlt.*

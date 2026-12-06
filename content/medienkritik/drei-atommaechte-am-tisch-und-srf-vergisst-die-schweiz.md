@@ -120,6 +120,7 @@ zusammenfassung: >-
   Textanalyse.
 kritik_schwere: 3
 muster_id: M014
+dossier: neutralitaet
 ---
 
 *Am 19. November 1985 trafen sich Reagan und Gorbatschow in Genf. In ihrer gemeinsamen Erklärung nach dem Gipfel steht, ein Atomkrieg könne nicht gewonnen werden und dürfe nie geführt werden. Am Jahrestag des Genfer Treffens steht derselbe Grundsatz in der Erklärung, die China nach dem Dreiergipfel von Shenzhen als gemeinsame veröffentlicht hat. Die Online-Fassung des SRF-Tagesgesprächs erschien einen Tag danach und erwähnt sie mit keinem Wort. Sie beginnt mit «Welche Symbolik steckt hinter dem Dreiergipfel?» und überlässt die Antwort einer einzigen Stimme aus dem transatlantischen Lager. Deren «wir» spricht von Europa und nennt die Schweiz nie. Dabei führt dieses Land 2026 den Vorsitz der OSZE, sitzt nicht in der europäischen Verhandlungsgruppe und empfängt in zwei Wochen den OSZE-Ministerrat. Was der Gipfel für die eigene Aussenpolitik bedeutet, erfahren Gebührenzahler und Stimmbürger von ihrem Sender nicht.*

@@ -109,6 +109,7 @@ zusammenfassung: >-
   Wort kommen.
 kritik_schwere: 3
 muster_id: M009
+dossier: keins
 ---
 
 *In der Gemeindeversammlung von Silvaplana stimmte Ende November niemand gegen die zweisprachige Schule: 98 Ja-Stimmen, keine Gegenstimme. Im Beitrag des Regionaljournals Graubünden kommt die Gegenrede trotzdem zu ihrem Platz, vorgetragen vom Generalsekretär einer staatlich finanzierten Sprachorganisation. Die Dachzeile «Romanisch unter Druck» macht aus dem Entscheid eines Dorfes eine Gefährdungslage. Verschwiegen wird, dass die Gemeinde selbst den Mangel an Lehrern mit Puter-Kenntnissen als Grund nennt. Für den Stimmbürger steht mehr auf dem Spiel als eine Lektionentafel: ob sein Entscheid als Ausübung von Selbstbestimmung berichtet wird oder als Risiko für ein Kollektivgut, über das andere sprechen.*

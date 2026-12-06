@@ -112,6 +112,7 @@ zusammenfassung: >-
   und das Verfahren vorschreibt, das die Ungleichheit erzeugt.
 kritik_schwere: 3
 muster_id: M005
+dossier: gesundheit-bag
 ---
 
 *Wer an Krebs erkrankt ist, darf seine Grundversicherung trotzdem wechseln, ohne Gesundheitsprüfung, und die Kündigung muss bis zum 30. November beim Versicherer sein. Ein SRF-Beitrag, am 8. November bei RTS ausgestrahlt und am 18. November online gestellt, verweist auf eine Rangliste, welche Kassen Krebsmedikamente im Einzelfall bezahlen und welche nicht. Dieses Recht erwähnt er mit keinem Wort. Schon der erste Satz macht die Kassenwahl zur «Frage von Leben und Tod», und die Bildlegende spricht das Urteil, bevor eine Zahl kommt: «unterschiedliche Urteile der Kassen». Dass das Bundesamt für Gesundheit die Namen fünf Jahre lang zurückhielt und dass der Bund das Verfahren vorschreibt, in dem die Ungleichheit entsteht, erfährt der Leser nicht. Für den Prämienzahler im Obligatorium ist das der Unterschied zwischen Kunde und Bittsteller: Gegen eine schlechte Kasse hat er genau ein Mittel, und dieses setzt Information voraus.*

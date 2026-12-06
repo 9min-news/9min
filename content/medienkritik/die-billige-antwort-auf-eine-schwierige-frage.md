@@ -67,6 +67,7 @@ quelle_sendung: Treffpunkt
 quelle_redaktion: SRF News
 kritik_schwere: 3
 muster_id: M002
+dossier: e-id-ueberwachung
 ---
 
 *Zum SRF-Beitrag *[«Warum brauchen wir Gesetze?»](https://www.srf.ch/news/srf-news-chats/antworten-auf-ihre-fragen-warum-brauchen-wir-gesetze)* vom 27. April 2026*

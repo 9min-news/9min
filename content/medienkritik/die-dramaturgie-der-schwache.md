@@ -69,6 +69,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF News International
 kritik_schwere: 3
 muster_id: M017
+dossier: neutralitaet
 ---
 
 *Zur SRF-Berichterstattung *[«Russland feiert reduziert – aus Angst vor ukrainischem Angriff»](https://www.srf.ch/news/international/gedenken-an-zweiten-weltkrieg-russland-feiert-reduziert-aus-angst-vor-ukrainischem-angriff)*, 7. Mai 2026*

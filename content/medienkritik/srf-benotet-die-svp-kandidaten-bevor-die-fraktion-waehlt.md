@@ -118,6 +118,7 @@ zusammenfassung: >-
   Meier als einziger Experte zitiert, was einen Interessenkonflikt darstelle.
 kritik_schwere: 3
 muster_id: M009
+dossier: keins
 ---
 
 *Am Freitag, dem 20. November, bestimmt die SVP-Fraktion ihr Bundesratsticket: geheim, mit absolutem Mehr für jeden Platz und voraussichtlich über mehrere Wahlgänge. Die Rangliste dazu hat SRF vorher publiziert. Schon der Titel «SRF schätzt alle möglichen SVP-Tickets ein» macht die eigene Redaktion zum Subjekt der Nachricht. Sortiert wird nach einem einzigen Etikett, «polarisierend», ohne dass der Beitrag sagt, woran er es misst. Er verschweigt zudem, dass die SRG im März eine Volksabstimmung gegen eine Initiative aus SVP-Kreisen bestritten hat und dass die Bundesversammlung SVP-Tickets schon übergangen hat. Der Stimmbürger wählt den Bundesrat nicht selbst und ist auf Erklärung angewiesen. Er bekommt eine Vorsortierung, die er als Gebührenzahler mitfinanziert, ohne zu erfahren, aus welcher Lage sie stammt.*

@@ -104,6 +104,7 @@ zusammenfassung: >-
   von vor 20 Jahren gerahmt, obwohl sie sich vor zwei Wintern ähnlich ereignete.
 kritik_schwere: 3
 muster_id: M017
+dossier: klima-energie
 ---
 
 *Die gut 30'000 deutschen Windräder liefern laut SRF an diesem Donnerstagabend keinen Strom. Was Deutschland trotzdem durch den Abend bringt, kommt aus französischen Reaktoren und Schweizer Stauseen. Das Echo der Zeit erklärt den Preisschock mit einer Dachzeile aus der Meteorologie, «Dunkelflaute», und verortet das letzte vergleichbare Preisniveau «letztmals vor 20 Jahren». Dabei hat dieselbe Wetterlage vor zwei Wintern fast denselben Preis erzeugt. Dass Deutschland im April 2023 seine letzten Kernkraftwerke abgeschaltet hat und die Schweiz im Winter in aller Regel selbst Strom importiert, steht nirgends. Zwölf Wochen bevor die Stimmbürger über die Aufhebung des AKW-Neubauverbots entscheiden, erfahren sie, dass Atomstrom das Nachbarland stützt. Über ihre eigene Abstimmung erfahren sie nichts.*

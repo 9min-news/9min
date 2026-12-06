@@ -7,6 +7,8 @@
  *   VENICE_INFERENCE_KEY=xxx npx tsx scripts/enrich.ts --slug foo --slug bar  # specific slugs
  *   VENICE_INFERENCE_KEY=xxx npx tsx scripts/enrich.ts --muster      # link new articles to content/muster
  *     (--no-llm: literal names only, free · --limit N: at most N model calls · --dry-run: print, write nothing)
+ *   VENICE_INFERENCE_KEY=xxx npx tsx scripts/enrich.ts --dossier     # link new articles to content/dossiers
+ *     (same options; one model call per article, «keins» when no running story fits)
  *
  * After publishing: run plain enrich (new only), then --muster (new only; ~$0.0001 per article).
  *
@@ -28,6 +30,7 @@ const RATE_LIMIT_MS = 1000
 const FORCE = process.argv.includes('--force')
 const AGGREGATE_ONLY = process.argv.includes('--aggregate-only')
 const MUSTER_MODE = process.argv.includes('--muster')
+const DOSSIER_MODE = process.argv.includes('--dossier')
 const DRY_RUN = process.argv.includes('--dry-run')
 const NO_LLM = process.argv.includes('--no-llm')
 const LIMIT = (() => {
@@ -35,7 +38,9 @@ const LIMIT = (() => {
   return i >= 0 ? Number(process.argv[i + 1]) : Infinity
 })()
 const MUSTER_DIR = path.join(process.cwd(), 'content', 'muster')
+const DOSSIER_DIR = path.join(process.cwd(), 'content', 'dossiers')
 const MUSTER_MODEL = 'claude-haiku-5-5'   // public article text; cheap with thinking disabled
+const DOSSIER_MODEL = 'claude-sonnet-5-5'   // haiku without thinking guessed (glaciers → Zuwanderung); topic needs judgment
 const SLUG_ARGS: string[] = []
 for (let i = 0; i < process.argv.length; i++) {
   if (process.argv[i] === '--slug' && process.argv[i + 1]) {
@@ -134,6 +139,9 @@ interface MetadataEntry {
   quelle_redaktion: string
   kritik_schwere: number
   muster_id: string
+  dossier: string
+  gesamt: number | null
+  register: Record<string, unknown> | null
 }
 
 // ---------------------------------------------------------------------------
@@ -424,6 +432,78 @@ async function linkMuster() {
   if (!DRY_RUN) aggregate()
 }
 
+// ---------------------------------------------------------------------------
+// Dossiers: link each critique to the running story it belongs to (content/dossiers)
+// ---------------------------------------------------------------------------
+
+function loadDossiers(): { slug: string; title: string; frage: string; umfasst: string }[] {
+  return fs.readdirSync(DOSSIER_DIR).filter(f => f.endsWith('.md')).sort().map(f => {
+    const { data } = matter(fs.readFileSync(path.join(DOSSIER_DIR, f), 'utf-8'))
+    return { slug: f.replace(/\.md$/, ''), title: String(data.title), frage: String(data.frage ?? ''), umfasst: String(data.umfasst ?? '') }
+  })
+}
+
+async function classifyDossier(data: Record<string, unknown>, content: string, dossiers: ReturnType<typeof loadDossiers>): Promise<string> {
+  // Numbered codes: the model copies «D03» reliably, slugs it paraphrases.
+  const code = (i: number) => `D${String(i + 1).padStart(2, '0')}`
+  const list = dossiers.map((d, i) => `${code(i)} ${d.title}: ${d.umfasst}`).join('\n')
+  const meta = ['themen', 'gesetze_vorlagen', 'institutionen']
+    .map(k => `${k}: ${Array.isArray(data[k]) ? (data[k] as string[]).join(', ') : ''}`).join('\n')
+  const resp = await fetch(`${VENICE_BASE}/chat/completions`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${API_KEY}` },
+    body: JSON.stringify({
+      model: DOSSIER_MODEL,
+      messages: [
+        { role: 'system', content: `Ordne eine Medienkritik von 9min.ch dem Dossier zu, dessen laufende Geschichte sie im Kern behandelt. Massgeblich ist das Sachthema des kritisierten Beitrags, nicht ein Nebenaspekt und nicht die Kritik an SRF selbst (SRF ist in fast allen Beiträgen das kritisierte Medium; srg-haushaltsabgabe nur, wenn es um die SRG als Institution, ihre Finanzierung oder Abstimmungen über sie geht). Fällt das Sachthema unter «Umfasst» eines Dossiers, ordne es zu. «keins» nur, wenn das Thema in keinem Dossier vorkommt (z.B. Auslandspolitik ohne Schweizer Bezug, Gesellschaftsthemen, Kriminalfälle, Kultur). Antworte NUR mit dem Code (z.B. D03) oder «keins».\n\n${list}` },
+        { role: 'user', content: `Titel: ${data.title ?? ''}\nThese: ${data.these ?? ''}\nZusammenfassung: ${data.zusammenfassung ?? ''}\n${meta}\n\nAnfang:\n${content.slice(0, 1200)}` },
+      ],
+      temperature: 0,
+      max_tokens: 15,
+      venice_parameters: { disable_thinking: true, include_venice_system_prompt: false },
+    }),
+  })
+  if (!resp.ok) throw new Error(`Venice API ${resp.status}: ${await resp.text()}`)
+  const out = await resp.json() as { choices: Array<{ message: { content: string } }> }
+  const raw = out.choices[0].message.content ?? ''
+  if (process.env.DEBUG_MUSTER) console.log(`       raw: ${JSON.stringify(raw)}`)
+  const i = Number(raw.match(/D(\d{2})/)?.[1] ?? 0) - 1
+  return dossiers[i]?.slug ?? 'keins'
+}
+
+async function linkDossiers() {
+  const dossiers = loadDossiers()
+  const files = fs.readdirSync(CONTENT_DIR).filter(f => f.endsWith('.md')).sort().reverse()   // newest slugs are not sorted by date; order only matters for --limit
+    .filter(f => SLUG_ARGS.length === 0 || SLUG_ARGS.includes(f.replace(/\.md$/, '')))
+  if (!API_KEY) { console.error('Missing VENICE_INFERENCE_KEY env var'); process.exit(1) }
+  const counts: Record<string, number> = {}
+  let calls = 0
+  for (const file of files) {
+    if (calls >= LIMIT) break
+    const filePath = path.join(CONTENT_DIR, file)
+    const { data, content } = matter(fs.readFileSync(filePath, 'utf-8'))
+    if (data.status !== 'published' || (data.dossier && !FORCE)) continue
+    let slug: string
+    try {
+      slug = await classifyDossier(data, content, dossiers)
+    } catch (e) {
+      console.error(`  ✗  ${file}: ${e}`)
+      continue
+    }
+    calls++
+    counts[slug] = (counts[slug] ?? 0) + 1
+    console.log(`  ${slug.padEnd(22)} ${file}`)
+    if (!DRY_RUN) {
+      data.dossier = slug
+      fs.writeFileSync(filePath, matter.stringify(content, data))
+    }
+    await new Promise(r => setTimeout(r, 300))
+  }
+  console.log(`\nDossiers: ${calls} model calls${DRY_RUN ? ' (dry run, nothing written)' : ''}`)
+  for (const [k, n] of Object.entries(counts).sort((a, b) => b[1] - a[1])) console.log(`  ${k}: ${n}`)
+  if (!DRY_RUN) aggregate()
+}
+
 async function main() {
   if (AGGREGATE_ONLY) {
     aggregate()
@@ -431,6 +511,10 @@ async function main() {
   }
   if (MUSTER_MODE) {
     await linkMuster()
+    return
+  }
+  if (DOSSIER_MODE) {
+    await linkDossiers()
     return
   }
   if (!API_KEY) {
@@ -560,6 +644,9 @@ function aggregate() {
       quelle_redaktion: String(data.quelle_redaktion ?? ''),
       kritik_schwere: typeof data.kritik_schwere === 'number' ? data.kritik_schwere as 1 | 2 | 3 : 2,
       muster_id: String(data.muster_id ?? ''),
+      dossier: String(data.dossier ?? ''),
+      gesamt: typeof data.verfassung?.gesamt === 'number' ? data.verfassung.gesamt : null,
+      register: data.register && typeof data.register === 'object' ? data.register : null,
     })
   }
 

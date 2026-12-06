@@ -66,6 +66,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF News
 kritik_schwere: 3
 muster_id: M017
+dossier: gesundheit-bag
 ---
 
 *Zum SRF-Beitrag *[«Studie: Höhere Krankenkassen-Kosten lohnen sich»](https://www.srf.ch/news/dialog/psychologische-behandlungen-studie-hoehere-krankenkassen-kosten-lohnen-sich)*, 12. Mai 2026*

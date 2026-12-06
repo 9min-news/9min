@@ -81,6 +81,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF News
 kritik_schwere: 3
 muster_id: M017
+dossier: srg-haushaltsabgabe
 ---
 
 Schauen wir, was SRF heute, am 3. Mai 2026, an Schweizer Gebührenzahler liefert.

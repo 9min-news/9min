@@ -68,6 +68,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF News
 kritik_schwere: 3
 muster_id: M017
+dossier: zuwanderung
 ---
 
 *Zum SRF-Artikel *[«Ja zur SVP-Initiative führt laut Studie zu ‹erheblichen Kosten›»](https://www.srf.ch/news/schweiz/keine-10-mio-schweiz-ja-zur-svp-initiative-fuehrt-laut-studie-zu-erheblichen-kosten)*, 13. Mai 2026*

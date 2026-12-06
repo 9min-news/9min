@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { getAllSlugs, getAllArticles } from '@/lib/content'
 import { getAllMuster } from '@/lib/muster'
+import { getAllDossiers } from '@/lib/dossiers'
 
 const BASE = 'https://9min.ch'
 
@@ -13,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/medienkritik`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
     { url: `${BASE}/essays`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE}/muster`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${BASE}/dossiers`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.8 },
+    { url: `${BASE}/rechenschaft`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE}/suche`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.5 },
     { url: `${BASE}/ueber`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
   ]
@@ -31,5 +34,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }))
 
-  return [...staticRoutes, ...articleRoutes, ...musterRoutes]
+  const dossierRoutes: MetadataRoute.Sitemap = getAllDossiers()
+    .filter(d => d.beitraege.length > 0)
+    .map(d => ({
+      url: `${BASE}/dossiers/${d.slug}`,
+      lastModified: new Date(d.zuletzt),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    }))
+
+  return [...staticRoutes, ...articleRoutes, ...musterRoutes, ...dossierRoutes]
 }

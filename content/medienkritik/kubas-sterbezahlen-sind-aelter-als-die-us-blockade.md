@@ -109,6 +109,7 @@ zusammenfassung: >-
   Schlagzeile und Zwischentiteln.
 kritik_schwere: 3
 muster_id: M006
+dossier: keins
 ---
 
 *Laut WHO-Chef Tedros fiel die Lebenserwartung in Kuba von 78,8 Jahren im Jahr 2020 auf 74,4 Jahre im Jahr 2025. Die Massnahme, die SRF in die Schlagzeile setzt, kam erst im Januar 2026. SRF titelt «Kubanische Bevölkerung leidet massiv unter US-Blockade», räumt im Lead ein, die Lebenserwartung sei «schon vor Beginn der Blockade» gesunken, und schreibt im zweiten Absatz selbst, die Zahlen stammten «noch aus der Zeit vor der Verhängung der US-Ölblockade». Verschwiegen wird der Akteur, dem in Kuba die Spitäler, das Stromnetz und der Grossteil der Wirtschaft gehören: die kubanische Regierung. Der Gebührenzahler finanziert damit eine Schlagzeile, die den Zerfall eines staatlichen Gesundheitssystems vom Eigentümer weg auf einen ausländischen Akteur verschiebt, und der Stimmbürger, der über Sanktionspolitik und humanitäre Hilfe urteilen soll, erhält nur die bequemere der beiden Ursachen.*

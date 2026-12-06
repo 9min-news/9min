@@ -113,6 +113,7 @@ zusammenfassung: >-
   Korruptionsverfahrens gegen Milei ausgelassen.
 kritik_schwere: 3
 muster_id: M003
+dossier: keins
 ---
 
 *Im Dezember 2023, Mileis erstem Amtsmonat, stiegen die Preise in Argentinien laut Statistikamt INDEC um 25,5 Prozent, in einem einzigen Monat. In der Drei-Jahres-Bilanz der Tagesschau hat diese Zahl keinen Platz. Der Titel stellt den Erfolg in einen Konzessivsatz, «Weniger Inflation – aber neue Sorgen», und der Text beziffert jeden Verlust auf die Prozentstelle, während «Die Inflation ist gesunken» ohne Ausgangswert und ohne heutigen Stand dasteht. Damit fehlt der Nullpunkt, an dem sich alles andere messen liesse. Wer eine Geldentwertung bilanziert, ohne ihr Ausmass zu nennen, unterschlägt die Steuer, die Sparer und Arme ohne Dollarkonto am härtesten trifft, und der Gebührenzahler erhält ein Urteil ohne Massstab.*

@@ -128,6 +128,7 @@ zusammenfassung: >-
   gemessen wird, die bei anderen Parteien nicht angelegt werden.
 kritik_schwere: 2
 muster_id: M004
+dossier: keins
 ---
 
 *Einen «Anspruch der Romandie auf einen Ticketplatz» kennt die Bundesverfassung nicht, und doch misst SRF das Ticket der wählerstärksten Partei genau daran. Die Dachzeile «Hardliner-Ticket» und der Titel «Und die SVP hat es doch getan …» setzen die Vorannahme, hier habe eine Partei eine Grenze überschritten, die man ihr eigentlich nicht zugetraut hätte. Zwei Dinge erfährt man nicht: Zwei von sieben Bundesratssitzen bleiben in der lateinischen Schweiz, und die Ausschlussklausel gegen Sprengkandidaten ist eine Antwort auf den 12. Dezember 2007. Für den Stimmbürger geht es darum, wer bestimmt, wer die Wähler der stärksten Partei in der Regierung vertritt: die Partei, die sie gewählt haben, oder die Mehrheit ihrer Konkurrenten, deren Massstäbe der gebührenfinanzierte Sender als neutral übernimmt.*

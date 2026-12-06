@@ -115,6 +115,7 @@ zusammenfassung: >-
   und IPCC selbst nicht beanspruchen. Die EU erhält drei wörtliche Zitate, die
   Schweiz nur eine inhaltslose Bestätigung.
 kritik_schwere: 3
+dossier: klima-energie
 ---
 
 *Am Freitag gab Bundesrat Albert Rösti in der SRF-«Arena» der Weltklimakonferenz eine Schulnote: «Ich würde dieser Konferenz die Note 4,5 geben.» Am Sonntag lehnte die Schweizer Delegation in Antalya den Abschlussentwurf ab. Die Tagesschau desselben Senders setzt dieses Nein in den Titel, macht es mit einem einzigen Wort aber zum Anhang der EU: «auch Schweiz lehnt ab». Warum die Schweiz Nein sagte, in wessen Auftrag und was das Nein kostet oder spart, erfährt der Leser nicht. Der Stimmbürger, der an der Urne über Klimagesetze entscheidet und Klimafinanzierung mit seinen Steuern trägt, weiss danach, dass seine Regierung in einem Weltverfahren Nein gesagt hat, aber nicht, wozu.*

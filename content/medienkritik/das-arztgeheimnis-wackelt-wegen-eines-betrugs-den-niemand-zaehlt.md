@@ -113,6 +113,7 @@ zusammenfassung: >-
   beginnende Gesetzgebungsweg.
 kritik_schwere: 2
 muster_id: M004
+dossier: gesundheit-bag
 ---
 
 *Mit einer einzigen Stimme Mehrheit hat der Ständerat dem Bundesrat den Auftrag erteilt, die ärztliche Schweigepflicht gegenüber Arbeitgebern zu lockern. Bei SRF steht das Resultat klein unter dem Foto von Flavia Wasserfallen, einer Gegnerin der Vorlage. Der Beitrag übernimmt den erklärten Zweck als Rahmen: «Mit der Massnahme will das Parlament Betrug mit Gefälligkeitszeugnissen bekämpfen.» Wenige Zeilen später zitiert er einen Wortlaut, der den Arzt nur zur Auskunft verpflichtet, «soweit dies für Arbeitsplatzanpassungen oder die berufliche Wiedereingliederung erforderlich ist». Wie das eine zum anderen führen soll, erklärt SRF nicht. Ebenso wenig erfährt der Leser, dass keine Seite eine Zahl zur Häufigkeit dieses Betrugs vorlegen kann. Für den Arbeitnehmer steht auf dem Spiel, was sein Arzt künftig dem Chef sagen muss. Für den Arbeitgeber geht es darum, wer den Lohn für Absenzen trägt, die er nicht prüfen kann. Und der Stimmbürger erfährt nicht, dass das eigentliche Gesetz erst noch geschrieben wird.*

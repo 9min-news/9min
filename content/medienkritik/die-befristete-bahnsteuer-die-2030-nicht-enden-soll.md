@@ -107,6 +107,7 @@ zusammenfassung: >-
   werde als Hürde gerahmt statt als Entscheidung des Souveräns ernst genommen.
 kritik_schwere: 3
 muster_id: M006
+dossier: bundesfinanzen
 ---
 
 *In der Bildlegende steht der Gotthard-Basistunnel, der «unter anderem mit einem Zuschlag finanziert» wurde, «dem das Volk 1998 zustimmte». Der Zuschlag galt bis zum Abschluss der Bauarbeiten. Der Tunnel ist gebaut, das Promille wird weiter erhoben und steht seit 2016 ohne Ablaufdatum in der Verfassung. SRF fragt im Titel «Was braucht es, damit das Volk Ja sagt?», nennt das Nein in der Dachzeile eine «Hürde» und empfiehlt die Befristung als Erfolgsrezept, ohne zu prüfen, was aus den Befristungen geworden ist. Für den Stimmbürger, der über Mehrwertsteuererhöhungen entscheidet, ist das keine Nebensache: Das Ablaufdatum ist der Preis, zu dem er seine Zustimmung gibt.*

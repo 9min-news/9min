@@ -108,6 +108,7 @@ zusammenfassung: >-
   Neutralitätsfrage werden ebenfalls nicht thematisiert.
 kritik_schwere: 3
 muster_id: M004
+dossier: neutralitaet
 ---
 
 *In Lugano sitzen Delegationen von 57 Staaten, und eine gemeinsame Erklärung des OSZE-Ministerrats braucht die Zustimmung jedes einzelnen, auch jene Russlands. Im SRF-Tagesgespräch kommt diese Regel nicht vor. Dort hängt der Erfolg der Konferenz am «Mut», laut Bildlegende erwartet der Gast die klaren Signale «von der Schweiz», und fehlt dieser Mut, ist das Treffen für ihn vorab eine «Pleite». So wird der Schweizer Vorsitz für ein Ergebnis haftbar gemacht, das jeder andere Teilnehmerstaat verhindern kann. Für den Stimmbürger steht dahinter eine echte Richtungsfrage: Soll die neutrale Schweiz im Vorsitz vermitteln oder als Partei Botschaften senden? Der Beitrag verhandelt sie als Charakterprüfung.*

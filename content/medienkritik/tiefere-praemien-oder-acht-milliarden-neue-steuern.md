@@ -108,6 +108,7 @@ zusammenfassung: >-
   und die Abstimmungsniederlage von 2024 nicht mit dem neuen Anlauf verbinde.
 kritik_schwere: 3
 muster_id: M010
+dossier: gesundheit-bag
 ---
 
 *Vier Milliarden Franken im Jahr sollen allein aus Zuschlägen auf «sehr hohe Einkommen» kommen. Das ist rund ein Drittel dessen, was alle natürlichen Personen der Schweiz 2021 zusammen an direkter Bundessteuer bezahlten. SRF nennt die Summe, setzt sie aber nirgends ins Verhältnis, und übernimmt im Titel das Etikett der Initianten: ein «Anlauf für tiefere Prämien». Sinken würde die Rechnung, die der Versicherte erhält, nicht der Preis der Gesundheit. Das System mit Franchisen und Modellen bleibe «unangetastet», versichert SP-Co-Fraktionschef Samuel Bendahan, und der Beitrag nennt keinen einzigen Kostentreiber, den die Initiative berührt. Wer in den kommenden Monaten um seine Unterschrift gebeten wird, unterschreibt für eine Umbuchung von acht Milliarden Franken jährlich, deren Grösse ihm niemand erklärt hat.*

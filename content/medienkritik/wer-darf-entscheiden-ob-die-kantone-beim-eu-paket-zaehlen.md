@@ -114,6 +114,7 @@ zusammenfassung: >-
   Hindernis dargestellt.
 kritik_schwere: 3
 muster_id: M004
+dossier: eu-vertragspaket
 ---
 
 *Ob beim EU-Vertragspaket neben dem Volk auch die Kantone zählen, wird nach Gerhard Pfisters eigener Rechnung in einer Einigungskonferenz aus je 13 Mitgliedern der beiden Aussenpolitischen Kommissionen vorentschieden. SRF erzählt diese Rechnung ausführlich und nennt das Ständemehr dabei durchgehend eine «Hürde», die das Paket «nehmen» muss oder die man «aus dem Weg» räumen kann. Dass der Bundesrat, der das Paket ausgehandelt hat, für sein eigenes Verhandlungsergebnis ein Verfahren ohne Ständemehr beantragt, erfährt der Leser nicht. Für den Stimmbürger in Uri oder Appenzell Innerrhoden hängt an dieser Regel, ob seine Stimme beim gewichtigsten europapolitischen Entscheid seit dem EWR auch als Standesstimme zählt.*

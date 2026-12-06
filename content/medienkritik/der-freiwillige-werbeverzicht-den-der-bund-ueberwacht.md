@@ -114,6 +114,7 @@ zusammenfassung: >-
   vor.
 kritik_schwere: 3
 muster_id: M017
+dossier: gesundheit-bag
 ---
 
 *Im August 2024 kündigte das Bundesamt für Lebensmittelsicherheit und Veterinärwesen nach jahrelangen erfolglosen Verhandlungen Gesetzespläne zur Einschränkung der Lebensmittelwerbung für Kinder an. Im Dezember 2026 meldet SRF, die Branche verpflichte sich «freiwillig». Der Titel «Branche zieht mit» macht aus einer Vereinbarung, die ein Bundesamt ausgehandelt hat, überwacht und mit öffentlichem Ausschluss absichert, eine Geste der Wirtschaft. Dass der Bund zuvor mit einem Gesetz gedroht hatte und dass eine freiwillige Selbstbeschränkung namens Swiss Pledge seit 2010 läuft, erfährt das Publikum nicht. Auf dem Spiel steht, ob ein Amt ohne Parlamentsbeschluss mit einem fremden Nährwertprofil festlegt, was Kindern beworben werden darf, und wer am Familientisch entscheidet: die Eltern oder ein Bundesamt.*

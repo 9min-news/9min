@@ -68,6 +68,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF News
 kritik_schwere: 3
 muster_id: M003
+dossier: srg-haushaltsabgabe
 ---
 
 *Eine Woche nach der MAZ-Reform: Das Schweigen auf SRF*

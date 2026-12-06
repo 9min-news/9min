@@ -106,6 +106,7 @@ zusammenfassung: >-
   einer Rechnung.
 kritik_schwere: 2
 muster_id: M004
+dossier: keins
 ---
 
 *In einem Überblick über die «wirtschaftlichen Verflechtungen» zweier Bundesratskandidaten zeigt SRF Kühe. Die Bildlegende lautet: «Haben bei Thomas Aeschi das Interesse geweckt. Kühe der Eringer Rasse.» Den Massstab setzen die Zwischentitel in Klammern, «Die (vielen) Mandate von Aeschi» gegen «Die (wenigen) Mandate von Graber». Der Schlusssatz löst ihn ein: Graber sei «weniger vernetzt, dadurch aber allenfalls etwas unabhängiger». Einen konkreten Interessenkonflikt benennt der Beitrag bei keinem der beiden, und Bindungen an den Staat zählt er nicht als Bindung. Am 9. Dezember 2026 wählt die Bundesversammlung. Der Stimmbürger hat dabei keine Stimme, ihm bleibt nur die Öffentlichkeit als Kontrolle, und diese taugt nur, wenn sie Interessen prüft, statt Mandate zu zählen.*

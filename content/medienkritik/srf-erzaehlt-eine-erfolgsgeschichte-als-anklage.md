@@ -104,6 +104,7 @@ zusammenfassung: >-
   Tore führte, und verschiebe damit die Beweislast vom Befund auf das Gefühl.
 kritik_schwere: 2
 muster_id: M008
+dossier: keins
 ---
 
 *Als Brigitte Lembwadio Kanyama einen Klienten im Gefängnis besuchen wollte, hielt jemand sie für eine Angeklagte. Es ist die einzige konkrete Begebenheit in einem Beitrag über fortdauernde Barrieren, und sie steht neben einem Werdegang, der von Kinshasa über Neuenburg bis zum Anwaltstitel führt. Die Rahmung steckt in der Dachzeile, die ein unbelegtes «Erste Schwarze Anwältin» setzt, und in der Frage der Redaktion, die eine «geringe Vertretung Schwarzer Frauen in der Politik» voraussetzt, statt sie zu messen. Verschwiegen wird der Massstab: keine Zahl zur Vertretung, kein Jahr zum Superlativ, keine Nachfrage nach der Hürde, die die Anwältin selbst öffentlich beschrieben hat. Für Gebührenzahler und Stimmbürger ist das keine Stilfrage, denn am Unterschied zwischen offenem Zugang und zugeteiltem Platz entscheidet sich, ob Politik Hürden abbaut oder Anteile verteilt.*

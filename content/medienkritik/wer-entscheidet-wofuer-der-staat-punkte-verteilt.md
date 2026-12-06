@@ -117,6 +117,7 @@ zusammenfassung: >-
   RTS-Journalistin Huma Khamis in der Begleitgruppe der Studie nicht markiert.
 kritik_schwere: 3
 muster_id: M006
+dossier: e-id-ueberwachung
 ---
 
 *Das einzige konkrete Schweizer Beispiel für eine Praxis, die «nicht ohne Gefahren für die Demokratie» sei, ist bei SRF eine Fahrt im historischen Tram, gemeinsam verdient von Basler Fahrgästen, die Sitzplätze freigaben. Drei Absätze weiter steht China, und der Titel «Studie warnt» hält beides zusammen, obwohl der Beitrag Social Scoring am Ende «durchaus ein interessantes Mittel» nennt. Dazwischen gehen die Grenzen verloren, die die zitierte Studie selbst zieht: keine staatlichen Gesamt-Scores, Teilnahme nur freiwillig und ohne Nachteile, ein «Recht, nicht vermessen zu werden». Für den Stimmbürger hängt daran zweierlei: ob ein künftiges Gesetz staatliche Verhaltenssteuerung begrenzt oder bloss ordnet, und ob Parlament und Volk festlegen, welches Verhalten belohnt wird, oder die Verwaltung.*

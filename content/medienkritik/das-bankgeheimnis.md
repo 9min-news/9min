@@ -85,6 +85,7 @@ quelle_sendung: ''
 quelle_redaktion: ''
 kritik_schwere: 3
 muster_id: M017
+dossier: cs-ubs
 ---
 
 ## Der gläserne Tresor

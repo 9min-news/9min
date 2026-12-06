@@ -112,6 +112,7 @@ zusammenfassung: >-
   der eigenen Interessenlage.
 kritik_schwere: 3
 muster_id: M010
+dossier: srg-haushaltsabgabe
 ---
 
 *Am 13. Februar 2022 lehnten 54,6 Prozent der Stimmbürger das Medienpaket ab, das die Förderung privater Medien ausgebaut hätte, auch für Online-Medien. Fast fünf Jahre später berufen sich im «Echo der Zeit» ein Medienjournalist und ein Journalistikprofessor gleich zweimal auf die direkte Demokratie, um eine «Debatte über neue Finanzierungs- und Fördermodelle» zu verlangen. Das Abstimmungsresultat kommt im Beitrag nicht vor. Der Titel fragt, ob die Qualität leide, und der Hauptexperte verneint. Am Ende steht trotzdem der Ruf nach Geld, und die Millionen, die bereits fliessen und eben erst erhöht wurden, bleiben ungenannt. Für den Stimmbürger und Abgabezahler steht auf dem Spiel, ob man ihm eine Debatte anträgt, die er an der Urne schon geführt hat und für deren Ergebnis er heute schon zahlt.*

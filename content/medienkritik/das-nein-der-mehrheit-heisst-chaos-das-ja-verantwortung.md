@@ -120,6 +120,7 @@ zusammenfassung: >-
   das Nein-Lager.
 kritik_schwere: 3
 muster_id: M007
+dossier: bundesfinanzen
 ---
 
 *SVP, SP und Grüne haben 2023 zusammen 126 der 200 Nationalratssitze gewonnen, FDP, Mitte und GLP 67. Im SRF-Beitrag zum Start der Budgetdebatte heisst die erste Gruppe «unheilige Allianz», die zweite steht unter dem Zwischentitel «Parlament in der Verantwortung». Das Etikett steht in Anführungszeichen, aber ohne Absender, und in der Keystone-SDA-Meldung zum Debattenstart fehlt es. Verschwiegen wird zugleich, um wie viel der Voranschlag wächst und auf welcher Prognose seine Konformität mit der Schuldenbremse ruht. Für Steuerzahler und Stimmbürger geht es darum, ob das Nein einer gewählten Mehrheit zu 94 Milliarden Franken als Ausübung der Budgethoheit gilt oder als Störfall.*

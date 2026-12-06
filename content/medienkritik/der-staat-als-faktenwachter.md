@@ -77,6 +77,7 @@ quelle_sendung: ''
 quelle_redaktion: Direktion der Justiz und des Inneren Kanton Zürich
 kritik_schwere: 3
 muster_id: M017
+dossier: e-id-ueberwachung
 ---
 
 *Zur Kampagne «Facts Matter» *(https://factsmatter.ch/) *der Kantone Zürich, St. Gallen und Luzern*

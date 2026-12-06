@@ -118,6 +118,7 @@ zusammenfassung: >-
   vermissen, sodass der Massstab nur nach Süden exportiert wird.
 kritik_schwere: 3
 muster_id: M004
+dossier: keins
 ---
 
 *Ein Sender, den jeder Schweizer Haushalt mit 335 Franken im Jahr finanzieren muss, erklärt den Sender dreier Militärregierungen zur Propaganda. In der Sache hat er recht. Nur nennt er das Kriterium nicht, das ihn selbst vom Verurteilten trennt. Der Kernsatz «Hier wird nicht Journalismus gemacht, sondern Propaganda» stützt sich auf goldenes Licht, Siegesmeldungen und Kampfparolen. Er stützt sich nicht auf die Fragen, an denen sich Propaganda strukturell erkennen lässt: wer Tafouk TV bezahlt, wer die Leitung bestimmt, wer die Konkurrenz verboten hat. Für den Gebührenzahler ist das keine Stilfrage. Ein Urteil ohne offengelegten Massstab lässt sich nie an dem Sender prüfen, den er per Gesetz finanziert.*

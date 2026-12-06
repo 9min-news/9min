@@ -113,6 +113,7 @@ zusammenfassung: >-
   linksextremer Gewalt.
 kritik_schwere: 3
 muster_id: M009
+dossier: keins
 ---
 
 *Am 3. Oktober 2026 gaben die Delegierten der Jungen SVP Schweiz ihrer nationalen Leitung mit Zweidrittelmehrheit das Recht, Mitglieder der Sektionen direkt und ohne Angabe von Gründen auszuschliessen. Gut sieben Wochen später beschloss die Parteileitung den Ausschluss des Luzerner Kantonalpräsidenten und weiterer Mitglieder. Sie stützt sich dabei auf eine Untersuchung, die bis heute niemand öffentlich gesehen hat. SRF 4 News stellt die Betroffenen schon im zweiten Satz unter das Etikett «mutmassliche Rechtsextreme», gewährt ihnen einen einzigen Satz Dementi und lässt dann den eigenen Extremismus-Fachredaktor fragen, ob sich die Partei deutlich genug abgrenze. Dass der Vorwurf bestritten, öffentlich unbelegt und auf eine rund sieben Wochen alte Statutenklausel gestützt ist, erfährt das Publikum nicht. Für jeden Bürger, der einem Verein oder einer Partei angehört, steht mehr auf dem Spiel als der Ruf einer Jungpartei: ob der gebührenfinanzierte Sender einen Ausschluss ohne Gründe als Verfahrensfrage behandelt oder nur als Gesinnungsfrage.*

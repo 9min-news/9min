@@ -112,6 +112,7 @@ zusammenfassung: >-
   steht.
 kritik_schwere: 3
 muster_id: M011
+dossier: keins
 ---
 
 *Die Antwort, die aus dem Interview verschwinden sollte, bestand aus einem einzigen Wort: «Ja». Damit hatte Elif Eralp, Spitzenkandidatin der stärksten Berliner Partei und Anwärterin auf das Amt der Regierenden Bürgermeisterin, dem «Spiegel» bestätigt, dass sie mit früheren Grenzüberschreitungen im Wahlkampf ihrer Partei den Aktivisten Ibrahim Ibrahim meinte. Er soll den getöteten Hamas-Chef Yahya Sinwar als «Märtyrerhelden» bezeichnet haben. SRF erzählt den Vorgang unter dem Zwischentitel «Kommunikationspanne ausgeschlachtet»: Die Frage nennt der Beitrag, die Antwort nicht, und die Begründung des «Spiegel» verschweigt er ganz. Für die Wähler einer Stadt, in der Linke, Grüne und SPD zusammen 91 von 153 Sitzen hätten, und für den Gebührenzahler, der SRF für die Einordnung bezahlt, geht es um die Frage, wer bestimmt, was man über eine Kandidatin erfährt: sie selbst oder die Öffentlichkeit.*

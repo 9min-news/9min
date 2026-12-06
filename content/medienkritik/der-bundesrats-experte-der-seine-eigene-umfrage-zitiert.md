@@ -117,6 +117,7 @@ zusammenfassung: >-
   Gegenposition.
 kritik_schwere: 3
 muster_id: M009
+dossier: keins
 ---
 
 *Der einzige Experte in diesem SRF-Beitrag stützt seine These auf eine Umfrage seines eigenen Instituts, und SRF übernimmt die These wörtlich als Titel. «Dieses SVP-Ticket stellt Konkordanz infrage» setzt voraus, dass Konkordanz die Wählbarkeit einer Person für die anderen Fraktionen meint und nicht die Vertretung der Parteien nach ihrer Stärke. Der Beitrag verschweigt zweierlei: Das Parlament hat der SVP schon zweimal Bundesräte gegeben, die sie nicht nominiert hatte. Und der Präzedenzfall von 1993 verlief anders, als er hier erzählt wird. Für den Stimmbürger geht es darum, wer bestimmt, wer die Wähler der grössten Partei in der Landesregierung vertritt: die Partei, der sie ihre Stimme gaben, oder die Fraktionen, die sie nicht gewählt haben.*

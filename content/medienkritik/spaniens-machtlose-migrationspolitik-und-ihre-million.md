@@ -3,148 +3,190 @@ title: Spaniens machtlose Migrationspolitik und ihre Million Legalisierungsantr�
 date: '2026-11-27'
 status: published
 type: medienkritik
-coverImage: /images/medienkritik/spaniens-machtlose-migrationspolitik-und-ihre-million.webp
+coverImage: >-
+  /images/medienkritik/spaniens-machtlose-migrationspolitik-und-ihre-million.webp
 tweetId: ''
 categories:
-- Migration
-- EU/Aussenpolitik
-- SRF/SRG
+  - Migration
+  - EU/Aussenpolitik
+  - SRF/SRG
 tags:
-- Spanien
-- Migration
-- Regularisierung
-- Pedro Sánchez
-- SRF
-- Echo der Zeit
-- Wahlkampf
-- Wirtschaftswachstum
+  - Spanien
+  - Migration
+  - Regularisierung
+  - Pedro Sánchez
+  - SRF
+  - Echo der Zeit
+  - Wahlkampf
+  - Wirtschaftswachstum
 seo:
-  description: SRF fragt, ob Sánchez' Migrationsmodell vor dem Aus steht, nennt aber die Regularisierung
-    mit 1'174'978 Anträgen nicht. Die Wahl wird zur Tonfrage erklärt.
-kritisiertes_medium: SRF4 News, Echo der Zeit
+  description: >-
+    SRF fragt, ob Sánchez' Migrationsmodell vor dem Aus steht, nennt aber die
+    Regularisierung mit 1'174'978 Anträgen nicht. Die Wahl wird zur Tonfrage
+    erklärt.
+kritisiertes_medium: 'SRF4 News, Echo der Zeit'
 kritisierter_beitrag: Steht Pedro Sánchez' migrationsfreundliches Modell vor dem Aus?
-quelle_url: https://www.srf.ch/news/international/spaniens-rechte-im-aufwind-steht-pedro-sanchez-migrationsfreundliches-modell-vor-dem-aus
+quelle_url: >-
+  https://www.srf.ch/news/international/spaniens-rechte-im-aufwind-steht-pedro-sanchez-migrationsfreundliches-modell-vor-dem-aus
 quelle_datum: '2026-11-26'
 quelle_format: Online-Artikel
-quelle_sendung: SRF4 News, Echo der Zeit
+quelle_sendung: 'SRF4 News, Echo der Zeit'
 quelle_redaktion: SRF News
 verfassung:
   gesamt: 3
   sachgerecht:
     stufe: 3
-    begruendung: Das «migrationsfreundliche Modell» aus dem Titel, die Sonderregularisierung mit 1'174'978
-      Anträgen und das Real Decreto 1155/2024, wird nie genannt, und der Vorwurf der Tatenlosigkeit bleibt
-      unwidersprochen. Hinzu kommen der unbelegte Spitzenplatz beim EU-Wachstum (tatsächlich Rang 5, pro
-      Kopf Rang 10) und die 37'000 «via Meer», die auch Landankünfte enthalten und das Tiefpunktjahr 2025
-      abbilden. Die korrekte Grössenordnung in der Boots-Infobox und die wertungsfreie Wahl-Infobox mildern.
+    begruendung: >-
+      Das «migrationsfreundliche Modell» aus dem Titel, die
+      Sonderregularisierung mit 1'174'978 Anträgen und das Real Decreto
+      1155/2024, wird nie genannt, und der Vorwurf der Tatenlosigkeit bleibt
+      unwidersprochen. Hinzu kommen der unbelegte Spitzenplatz beim EU-Wachstum
+      (tatsächlich Rang 5, pro Kopf Rang 10) und die 37'000 «via Meer», die auch
+      Landankünfte enthalten und das Tiefpunktjahr 2025 abbilden. Die korrekte
+      Grössenordnung in der Boots-Infobox und die wertungsfreie Wahl-Infobox
+      mildern.
   vielfalt:
     stufe: 2
-    begruendung: Die drei Studenten vertreten echte Gegensätze und werden gleichwertig wiedergegeben.
-      Drei Tage vor der Wahl kommt aber weder PP, Vox noch die Regierung selbst zu Wort, und ein einziger
-      Experte prüft den Vox-Slogan auf seine Rechtmässigkeit, während er das Regierungsargument bestätigt
-      und das Schlussurteil über die «fremdenfeindliche Rhetorik» spricht.
+    begruendung: >-
+      Die drei Studenten vertreten echte Gegensätze und werden gleichwertig
+      wiedergegeben. Drei Tage vor der Wahl kommt aber weder PP, Vox noch die
+      Regierung selbst zu Wort, und ein einziger Experte prüft den Vox-Slogan
+      auf seine Rechtmässigkeit, während er das Regierungsargument bestätigt und
+      das Schlussurteil über die «fremdenfeindliche Rhetorik» spricht.
   meinungsbildung:
     stufe: 3
-    begruendung: Die These, Migration hänge mehr von der Wirtschaft als von der Politik ab, wird durch
-      den Beitrag selbst widerlegt («zuerst legal als Touristen») und trotzdem nicht hinterfragt. Damit
-      erübrigt sich die Prüfung der konkreten Regierungsmassnahme. Ohne Zahlen zu Regularisierung, Arbeitslosigkeit
-      der Ausländer (14,5 Prozent) und Pro-Kopf-Wachstum kann der Hörer nicht beurteilen, was sich nach
-      einem Regierungswechsel konkret ändern würde.
+    begruendung: >-
+      Die These, Migration hänge mehr von der Wirtschaft als von der Politik ab,
+      wird durch den Beitrag selbst widerlegt («zuerst legal als Touristen») und
+      trotzdem nicht hinterfragt. Damit erübrigt sich die Prüfung der konkreten
+      Regierungsmassnahme. Ohne Zahlen zu Regularisierung, Arbeitslosigkeit der
+      Ausländer (14,5 Prozent) und Pro-Kopf-Wachstum kann der Hörer nicht
+      beurteilen, was sich nach einem Regierungswechsel konkret ändern würde.
   ombudsstelle: möglich
-  satz: Der Beitrag fragt, ob Sánchez' Migrationsmodell vor dem Aus steht, verschweigt aber die Regularisierung
-    mit über einer Million Anträgen, bestätigt das Wohlstandsargument der Regierung mit einer falschen
-    Wachstumsrangierung und lässt einen einzigen Experten die Wahl zur Frage der Rhetorik erklären.
+  satz: >-
+    Der Beitrag fragt, ob Sánchez' Migrationsmodell vor dem Aus steht,
+    verschweigt aber die Regularisierung mit über einer Million Anträgen,
+    bestätigt das Wohlstandsargument der Regierung mit einer falschen
+    Wachstumsrangierung und lässt einen einzigen Experten die Wahl zur Frage der
+    Rhetorik erklären.
   at: '2026-11-27'
 themen:
-- Spanische Migrationspolitik
-- Sonderregularisierung 2026
-- Wahlkampfberichterstattung
-- Wirtschaftsargumente Migration
-- Medienkritik SRF
+  - Spanische Migrationspolitik
+  - Sonderregularisierung 2026
+  - Wahlkampfberichterstattung
+  - Wirtschaftsargumente Migration
+  - Medienkritik SRF
 kritisierter_autor: ''
 kritik_typ:
-- Auslassung
-- Kontextmangel
-- Selektion
+  - Auslassung
+  - Kontextmangel
+  - Selektion
 personen:
-- Pedro Sánchez
-- Fernando
-- Irene
-- Sandra
-- Andreo
-- Grande-Marlaska
+  - Pedro Sánchez
+  - Fernando
+  - Irene
+  - Sandra
+  - Andreo
+  - Grande-Marlaska
 institutionen:
-- SRF
-- SRF4 News
-- Echo der Zeit
-- Ministerrat
-- Funcas
-- Eurostat
-- Banco de España
-- INE
-- Innenministerium
-- PP
-- Vox
+  - SRF
+  - SRF4 News
+  - Echo der Zeit
+  - Ministerrat
+  - Funcas
+  - Eurostat
+  - Banco de España
+  - INE
+  - Innenministerium
+  - PP
+  - Vox
 gesetze_vorlagen:
-- Real Decreto 1155/2024
-- Sonderregularisierung Januar 2026
-these: Der SRF-Beitrag verschweigt die konkrete Regierungsentscheidung (Sonderregularisierung mit über
-  1 Million Anträgen) und übernimmt unkritisch die These eines einzelnen Experten, Migration sei wirtschaftlich
-  bedingt und politisch kaum steuerbar, was die Regierung entlastet und die Wahlentscheidung entwertet.
-zusammenfassung: 9min.ch kritisiert einen SRF Echo der Zeit Beitrag vom 26.11.2026, der Spaniens Migrationspolitik
-  vor der Wahl behandelt. Der Beitrag verschweigt die zentrale Regierungsentscheidung (Sonderregularisierung
-  mit 1'174'978 Anträgen), übernimmt unkritisch die Wirtschaftsthese eines einzelnen Experten, prüft Oppositionsaussagen
-  auf Rechtmässigkeit, bestätigt aber Regierungsaussagen, und relativiert Ankunftszahlen mit der günstigsten
-  verfügbaren Jahreszahl. Die Regierung erscheint als Mahnerin statt als Urheberin der umstrittenen Massnahme.
+  - Real Decreto 1155/2024
+  - Sonderregularisierung Januar 2026
+these: >-
+  Der SRF-Beitrag verschweigt die konkrete Regierungsentscheidung
+  (Sonderregularisierung mit über 1 Million Anträgen) und übernimmt unkritisch
+  die These eines einzelnen Experten, Migration sei wirtschaftlich bedingt und
+  politisch kaum steuerbar, was die Regierung entlastet und die Wahlentscheidung
+  entwertet.
+zusammenfassung: >-
+  9min.ch kritisiert einen SRF Echo der Zeit Beitrag vom 26.11.2026, der
+  Spaniens Migrationspolitik vor der Wahl behandelt. Der Beitrag verschweigt die
+  zentrale Regierungsentscheidung (Sonderregularisierung mit 1'174'978
+  Anträgen), übernimmt unkritisch die Wirtschaftsthese eines einzelnen Experten,
+  prüft Oppositionsaussagen auf Rechtmässigkeit, bestätigt aber
+  Regierungsaussagen, und relativiert Ankunftszahlen mit der günstigsten
+  verfügbaren Jahreszahl. Die Regierung erscheint als Mahnerin statt als
+  Urheberin der umstrittenen Massnahme.
 kritik_schwere: 3
 muster_id: M006
 beanstandung:
-  publikation: 'SRF4 News, Echo der Zeit: «Steht Pedro Sánchez'' migrationsfreundliches Modell vor dem
-    Aus?»'
+  publikation: >-
+    SRF4 News, Echo der Zeit: «Steht Pedro Sánchez' migrationsfreundliches
+    Modell vor dem Aus?»
   publiziert: '2026-11-26'
   format: online
   punkte:
-  - id: p1
-    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
-    zitat: Die rechte Opposition wirft der Regierung unter dem Sozialisten Pedro Sánchez Tatenlosigkeit
-      vor
-    text: Der Beitrag fragt nach dem Modell der Regierung, nennt aber weder die seit 20.5.2025 geltende
-      Ausländerverordnung (Real Decreto 1155/2024, laut Funcas 900'000 angestrebte Regularisierungen bis
-      2027) noch die Sonderregularisierung 2026, für die statt der erwarteten rund 500'000 insgesamt 1'174'978
-      Anträge eingingen. Dadurch bleibt der Vorwurf der Tatenlosigkeit ohne Einordnung, und ich erfahre
-      nicht, über welche konkrete Politik bei der Wahl entschieden wird.
-    kurz: Regularisierungen der Regierung werden nicht erwähnt
-  - id: p2
-    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
-    zitat: In den vergangen drei Jahren sei Spanien das Land mit dem grössten Wirtschaftswachstum der
-      europäischen Union gewesen
-    text: Laut Eurostat wuchs Spaniens reales BIP 2023 bis 2025 kumuliert um 8,9 Prozent, was Rang 5 in
-      der EU hinter Zypern, Malta, Kroatien und Litauen bedeutet. Pro Kopf waren es rund 5,5 Prozent und
-      Rang 10.
-    kurz: Spanien war nicht EU-Spitzenreiter beim Wachstum
-  - id: p3
-    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
-    zitat: Die wirtschaftliche Notwendigkeit der Zuwanderung werde auch eine mögliche rechte Regierung
-      nicht ignorieren können
-    text: 'Die Notwendigkeit wird ohne Arbeitsmarktdaten stehen gelassen: Im September 2026 lag die Arbeitslosenquote
-      bei 10,3 Prozent (EU: 6,2 Prozent), laut INE im 3. Quartal 2026 bei 14,5 Prozent unter Ausländern
-      und 16,04 Prozent unter Nicht-EU-Ausländern. Laut Banco de España trugen Zuwanderer 2022 bis 2025
-      nur rund 0,5 Prozentpunkte zum Pro-Kopf-Wachstum bei.'
-    kurz: Arbeitslosigkeit fehlt beim Notwendigkeitsargument
-  - id: p4
-    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
-    zitat: Letztes Jahr kamen knapp 37'000 Menschen via Meer aus Afrika nach Spanien.
-    text: Laut Innenministerium waren es 2025 insgesamt 36'775 irreguläre Ankünfte auf allen Wegen, davon
-      32'925 über das Meer. Zudem war 2025 ein Tiefpunkt nach 64'019 Ankünften 2024, und bis 15.11.2026
-      stiegen die Ankünfte um 39,4 Prozent auf 44'238, auf den Kanaren um 65,9 Prozent.
-    kurz: Ankunftszahl falsch zugeordnet, Anstieg 2026 fehlt
-  - id: p5
-    grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
-    zitat: Entsprechende Gesetze würden vor Gericht nicht standhalten, sagt Andreo voraus
-    text: Die regionalen PP-Vox-Pakte in der Extremadura und in Aragón knüpfen die Priorität an eine nachweisbare
-      Wohnsitzdauer, die Juristen für zulässig halten, und ein Gerichtsurteil dazu gibt es nicht. Der
-      Beitrag erwähnt dies nicht und bietet keine zweite Fachstimme an.
-    kurz: Wohnsitzbasierte Regelungen der PP-Vox-Pakte fehlen
+    - id: p1
+      grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+      zitat: >-
+        Die rechte Opposition wirft der Regierung unter dem Sozialisten Pedro
+        Sánchez Tatenlosigkeit vor
+      text: >-
+        Der Beitrag fragt nach dem Modell der Regierung, nennt aber weder die
+        seit 20.5.2025 geltende Ausländerverordnung (Real Decreto 1155/2024,
+        laut Funcas 900'000 angestrebte Regularisierungen bis 2027) noch die
+        Sonderregularisierung 2026, für die statt der erwarteten rund 500'000
+        insgesamt 1'174'978 Anträge eingingen. Dadurch bleibt der Vorwurf der
+        Tatenlosigkeit ohne Einordnung, und ich erfahre nicht, über welche
+        konkrete Politik bei der Wahl entschieden wird.
+      kurz: Regularisierungen der Regierung werden nicht erwähnt
+    - id: p2
+      grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+      zitat: >-
+        In den vergangen drei Jahren sei Spanien das Land mit dem grössten
+        Wirtschaftswachstum der europäischen Union gewesen
+      text: >-
+        Laut Eurostat wuchs Spaniens reales BIP 2023 bis 2025 kumuliert um 8,9
+        Prozent, was Rang 5 in der EU hinter Zypern, Malta, Kroatien und Litauen
+        bedeutet. Pro Kopf waren es rund 5,5 Prozent und Rang 10.
+      kurz: Spanien war nicht EU-Spitzenreiter beim Wachstum
+    - id: p3
+      grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+      zitat: >-
+        Die wirtschaftliche Notwendigkeit der Zuwanderung werde auch eine
+        mögliche rechte Regierung nicht ignorieren können
+      text: >-
+        Die Notwendigkeit wird ohne Arbeitsmarktdaten stehen gelassen: Im
+        September 2026 lag die Arbeitslosenquote bei 10,3 Prozent (EU: 6,2
+        Prozent), laut INE im 3. Quartal 2026 bei 14,5 Prozent unter Ausländern
+        und 16,04 Prozent unter Nicht-EU-Ausländern. Laut Banco de España trugen
+        Zuwanderer 2022 bis 2025 nur rund 0,5 Prozentpunkte zum
+        Pro-Kopf-Wachstum bei.
+      kurz: Arbeitslosigkeit fehlt beim Notwendigkeitsargument
+    - id: p4
+      grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+      zitat: >-
+        Letztes Jahr kamen knapp 37'000 Menschen via Meer aus Afrika nach
+        Spanien.
+      text: >-
+        Laut Innenministerium waren es 2025 insgesamt 36'775 irreguläre Ankünfte
+        auf allen Wegen, davon 32'925 über das Meer. Zudem war 2025 ein
+        Tiefpunkt nach 64'019 Ankünften 2024, und bis 15.11.2026 stiegen die
+        Ankünfte um 39,4 Prozent auf 44'238, auf den Kanaren um 65,9 Prozent.
+      kurz: 'Ankunftszahl falsch zugeordnet, Anstieg 2026 fehlt'
+    - id: p5
+      grund: Sachgerechtigkeit (Art. 4 Abs. 2 RTVG)
+      zitat: >-
+        Entsprechende Gesetze würden vor Gericht nicht standhalten, sagt Andreo
+        voraus
+      text: >-
+        Die regionalen PP-Vox-Pakte in der Extremadura und in Aragón knüpfen die
+        Priorität an eine nachweisbare Wohnsitzdauer, die Juristen für zulässig
+        halten, und ein Gerichtsurteil dazu gibt es nicht. Der Beitrag erwähnt
+        dies nicht und bietet keine zweite Fachstimme an.
+      kurz: Wohnsitzbasierte Regelungen der PP-Vox-Pakte fehlen
+dossier: zuwanderung
 ---
 
 *Als der spanische Ministerrat im Januar 2026 eine Sonderregularisierung beschloss, rechnete die Regierung mit rund 500'000 Begünstigten; bis Ende Juni gingen 1'174'978 Anträge ein. SRF fragt im Titel, ob Pedro Sánchez' «migrationsfreundliches Modell» vor dem Aus steht, und beschreibt dieses Modell danach mit keinem Satz. Stattdessen erklärt ein einziger Professor, Migration hänge stärker von der Wirtschaft ab als von der Politik, und zwischen links und rechts liege vor allem ein Unterschied der Rhetorik. Drei Tage vor der Wahl erfährt der Hörer so nicht, dass die Spanier über eine konkrete und umkehrbare Regierungsentscheidung abstimmen und nicht über einen Tonfall.*

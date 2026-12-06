@@ -106,6 +106,7 @@ zusammenfassung: >-
   Redaktion der demokratischen Korrektur den Ort, an dem Verantwortung liegt.
 kritik_schwere: 3
 muster_id: M008
+dossier: keins
 ---
 
 *SRF schreibt in eigener Stimme, Armut sei «oft vererbbar», und formuliert das für ein Einkommensmass. Das Armutsmonitoring des Bundes findet ausgerechnet bei der Einkommensarmut in der Schweiz keinen statistisch signifikanten Zusammenhang mit dem Elternhaus, was nur auf wenige Länder zutrifft. Über die Infobox, die 1,45 Millionen «Armutsgefährdete» zählt, also Menschen unter 60 Prozent des Medians, setzt «10 vor 10» die Dachzeile «Armut in der Schweiz». Wie viele unter dem sozialen Existenzminimum leben, rund 708'000 im Jahr 2023, erfährt der Zuschauer nicht. Der Stimmbürger erhält so eine doppelt so grosse Zahl, eine Vererbungsthese ohne Beleg und das Wort «strukturell», während die einzige konkrete Struktur im Beitrag, die Rückzahlung der Sozialhilfe, kantonales Recht ist und namenlos bleibt.*

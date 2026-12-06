@@ -115,6 +115,7 @@ zusammenfassung: >-
   sondern Gegenstand direktdemokratischer Abstimmungen.
 kritik_schwere: 3
 muster_id: M005
+dossier: zuwanderung
 ---
 
 *Vier Wochen vor dieser Sendung verurteilte das Bezirksgericht Zürich zwei Exponenten der Jungen Tat, unter anderem wegen Aufrufs zu Hass; das Urteil ist nicht rechtskräftig. In der Infobox, mit der SRF die Gruppe erklärt, steht davon kein Wort. Dort steht eine Definition in Redaktionsstimme: Die Junge Tat verbreite die Verschwörungstheorie, die Schweizer Bevölkerung werde «gezielt durch Migration verdrängt». Wer da zielt, sagt SRF nicht, und eine Quelle für das «gezielt» nennt der Beitrag ebenso wenig. Damit verschwimmt die Grenze zwischen einer Verschwörungserzählung und Zahlen, die SRF selbst berichtet hat und über die der Stimmbürger seit dem Jahr 2000 mehrfach entschieden hat.*

@@ -73,6 +73,7 @@ quelle_sendung: ''
 quelle_redaktion: ''
 kritik_schwere: 3
 muster_id: M003
+dossier: geld-snb
 ---
 
 ## Der erste Zacken entfernt

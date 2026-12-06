@@ -117,6 +117,7 @@ zusammenfassung: >-
   genügt.
 kritik_schwere: 3
 muster_id: M005
+dossier: e-id-ueberwachung
 ---
 
 *Elf Tage Grok, nach einer Schätzung rund drei Millionen sexualisierte Fotos, und Brüssel schreibt ein Verbot «kurzfristig» in eine «laufende Revision», in der es «ursprünglich … gar nicht vorgesehen» war. SRF erzählt diese Gesetzgebung aus Empörung als Schutzgeschichte. Die Dachzeile lautet «EU verbietet «Nudifier»-Apps», der Lead spricht von einem Verbot, das «vollständig» gelte. Dass die Pflicht zu Sperren laut SRF selbst «ganz allgemein für KI-Anwendungen, die Bilder, Videos oder Töne erstellen können» gilt, steht in einer Klappbox und wird nirgends weiterverfolgt. Für den Stimmbürger steht zur Debatte, ob eine Haftungslogik, die beim Werkzeug statt beim Täter ansetzt, per Motion in die Schweiz kommt, bevor jemand geklärt hat, was das Schweizer Strafrecht heute schon erfasst.*

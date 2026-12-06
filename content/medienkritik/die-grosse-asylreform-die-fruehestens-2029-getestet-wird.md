@@ -113,6 +113,7 @@ zusammenfassung: >-
   Quellendarstellung kritisiert: Die Flüchtlingshilfe erhält Namen und Box, die
   SVP nur ein anonymes Zitat, FDP und Mitte fehlen.
 kritik_schwere: 3
+dossier: zuwanderung
 ---
 
 *Die Vernehmlassung läuft bis im März 2027. Danach folgen Botschaft, zwei Räte und Referendumsfrist, und frühestens 2029 beginnt der Test, den SRF zum Kernstück einer «grossen Asylreform» erklärt. Der Titel reiht «Verfahren, Sicherheit, Integration» als gleichrangige Säulen, das Startdatum steht nur in der Bildlegende. Weggelassen hat SRF, was am selben Tag in den Unterlagen des Bundes stand: dass die «bis zu 4000» pro Jahr gemeint sind, dass die Zielgruppe rund ein Fünftel aller Gesuche stellt und was das Paket kostet und spart. Ohne Ausgangsgrösse, Preis und Vollzugsstand kann der Steuerzahler und Stimmbürger eine Reform nicht von einer Ankündigung mit Testlauf unterscheiden.*

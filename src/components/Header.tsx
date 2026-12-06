@@ -15,6 +15,7 @@ function getCookie(name: string): string | null {
 const NAV_LINKS = [
   { href: '/medienkritik', label: 'Medienkritik' },
   { href: '/muster', label: 'Muster' },
+  { href: '/dossiers', label: 'Dossiers' },
   { href: '/essays', label: 'Essays' },
   { href: '/ueber', label: 'Über' },
 ]

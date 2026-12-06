@@ -73,6 +73,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF
 kritik_schwere: 3
 muster_id: M017
+dossier: gesundheit-bag
 ---
 
 ## Warum die Strafe für den Kleinen die Schuld des Grossen reinwäscht

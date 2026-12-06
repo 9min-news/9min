@@ -106,6 +106,7 @@ zusammenfassung: >-
   sie aber nicht zusammenführt.
 kritik_schwere: 3
 muster_id: M009
+dossier: keins
 ---
 
 *Drei Gestalten in dunklen Jacken, die Kapuze über dem Kopf, ein schwarzes Tuch bis unter die Augen: Das ist das einzige Bild, das SRF vom umstrittenen Einsatz der Zürcher Zivilpolizei zeigt. Die eigene Bildlegende hält fest: «Ob es sich bei den drei Personen tatsächlich um Zivilpolizei handelt, kann aufgrund der Vermummung und mangelnder Identifikation nicht bestätigt werden.» Wenige Absätze später beruhigt die hauseigene Gerichtskorrespondentin, ein grobes Fehlverhalten dieser Polizisten «dürfte kaum geheim bleiben». Der Titel macht nicht den Einsatz zum Gegenstand, sondern die «Kritik» daran. Entsprechend verfolgt der Beitrag den Vorwurf und nicht das Ergebnis: Die Bilanz der Stadtpolizei bleibt draussen, ebenso der Schlagstock und der tätliche Angriff, die im eigenen Link stehen. Für den Bürger geht es um eine Grundbedingung des Rechtsstaats. Er muss erkennen können, wer ihm gegenüber Staatsgewalt ausübt, sonst haftet niemand, und wer sich wehrt, riskiert ein Verfahren wegen Hinderung einer Amtshandlung, obwohl er das Amt nicht erkennen konnte.*

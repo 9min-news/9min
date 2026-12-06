@@ -76,6 +76,11 @@ export default async function MusterDetailPage(
     .sort((a, b) => b.date.localeCompare(a.date))
   const shown = linked.slice(0, MAX_EXAMPLES)
 
+  // Per month since 9min started: shows whether a pattern persists or was a one-off
+  const allMonths = [...new Set(loadMetadata().map(e => e.date.slice(0, 7)))].filter(Boolean).sort()
+  const perMonth = allMonths.map(m => ({ m, n: linked.filter(e => e.date.startsWith(m)).length }))
+  const maxMonth = Math.max(1, ...perMonth.map(x => x.n))
+
   return (
     <>
       <Header />
@@ -161,6 +166,20 @@ export default async function MusterDetailPage(
               margin: '0 0 24px',
             }}>
               Beispiele · {linked.length} {linked.length === 1 ? 'Beitrag' : 'Beiträge'}
+            </p>
+            <div aria-label="Beiträge pro Monat" style={{ display: 'flex', alignItems: 'flex-end', gap: '4px', height: '48px', margin: '0 0 6px' }}>
+              {perMonth.map(({ m, n }) => (
+                <span key={m} title={`${m}: ${n}`} style={{
+                  flex: 1,
+                  height: `${Math.max(n ? 8 : 2, (n / maxMonth) * 100)}%`,
+                  background: n ? 'var(--color-gold)' : 'var(--color-border)',
+                }} />
+              ))}
+            </div>
+            <p style={{ display: 'flex', justifyContent: 'space-between', fontFamily: 'var(--font-body)', fontSize: '10px', color: 'var(--color-textgrau-hell)', margin: '0 0 24px' }}>
+              <span>{allMonths[0]?.split('-').reverse().join('.')}</span>
+              <span>pro Monat</span>
+              <span>{allMonths[allMonths.length - 1]?.split('-').reverse().join('.')}</span>
             </p>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
               {shown.map((entry, i) => (

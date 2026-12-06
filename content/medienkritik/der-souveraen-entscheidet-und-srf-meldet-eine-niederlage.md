@@ -114,6 +114,7 @@ zusammenfassung: >-
   der direkten Demokratie ist.
 kritik_schwere: 3
 muster_id: M007
+dossier: srg-haushaltsabgabe
 ---
 
 *Die neue SRG-Umfrage stützt sich auf 13'527 Antworten. Davon stammen 510 aus Telefoninterviews. Die übrigen 13'017, nämlich 12'498 online und 519 via Social Media, kommen von Teilnehmern, die sich selbst gemeldet haben, rekrutiert «unter anderem über die Webportale der SRG». Aus diesem Material baut SRF einen Titel, in dem nicht das Stimmvolk entscheidet, sondern «dem Bund» Niederlagen drohen, und einen Zwischentitel, der beim Feuerwerk ein «klares Verdikt» verkündet. Dass gfs.bern die eigenen Befunde als Momentaufnahme bezeichnet, die «nicht als Prognose zu verstehen» sei, erfährt der Leser des Beitrags nicht. Elf Tage vor dem Urnengang erhält der Stimmbürger vom gebührenfinanzierten Sender, der die Umfrage bestellt und zum Teil selbst rekrutiert hat, ein Bild der Mehrheiten, dessen Präzision der Text behauptet, aber nicht erklärt.*

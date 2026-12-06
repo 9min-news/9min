@@ -109,6 +109,7 @@ zusammenfassung: >-
   Aussagen der eigenen Quellen hinaus.
 kritik_schwere: 3
 muster_id: M007
+dossier: klima-energie
 ---
 
 *Im Lagerraum des Naturhistorischen Museums Freiburg klebten im vergangenen Sommer plötzlich mehrere Dutzend Käfer an einer UV-Falle. Die Mitarbeiter suchten die Umgebung ab und fanden nichts. SRF macht daraus die Schlagzeile, der Klimawandel bedrohe «das kulturelle Gedächtnis der Schweiz», obwohl der zuständige Vizedirektor des Bundesamts für Kultur im selben Beitrag einräumt, es fehlten «breite, robuste Daten». Zwei Dinge erwähnt der Beitrag nicht: Das einzige Museum, dessen Problem gelöst ist, verdankt die Lösung einem Kredit, den das Freiburger Stimmvolk bewilligt hat. Und der Ruf nach Bundesgeld fällt in eine laufende Budgetdebatte. Für Steuerzahler und Stimmbürger geht es darum, ob eine neue Bundesaufgabe samt Mitfinanzierung als Klimanotwendigkeit eingeführt werden soll, bevor jemand ihren Umfang kennt.*

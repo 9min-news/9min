@@ -9,6 +9,8 @@ import { ComingSoonVideo } from '@/components/ComingSoonVideo'
 import { formatDate, getExcerpt } from '@/lib/utils'
 import { loadMetadata } from '@/lib/metadata'
 import { getAllMuster } from '@/lib/muster'
+import { getAllDossiers } from '@/lib/dossiers'
+import { getRegister, figures } from '@/lib/register'
 
 const TYPE_LABELS: Record<string, string> = {
   chronik: 'Chronik',
@@ -198,6 +200,8 @@ function MainPage() {
   )
   const [featured, ...feed] = recent
   const topMuster = recentMuster(30, 3)
+  const laufend = getAllDossiers().filter(d => d.status === 'offen' && d.beitraege.length > 0).slice(0, 3)
+  const rechenschaft = figures(getRegister())
 
   return (
     <>
@@ -342,6 +346,63 @@ function MainPage() {
               <Link href="/muster" style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '13px', color: '#1A2E1A', textUnderlineOffset: '3px' }}>
                 Alle Muster →
               </Link>
+            </p>
+          </section>
+        )}
+
+        {/* Laufende Dossiers + Rechenschaft: the time dimension */}
+        {laufend.length > 0 && (
+          <section style={{ marginBottom: '56px' }}>
+            <p style={{
+              fontFamily: "'GT Sectra', Georgia, serif",
+              fontSize: '11px',
+              letterSpacing: '0.2em',
+              textTransform: 'uppercase',
+              color: '#D4A847',
+              margin: '0 0 20px',
+            }}>
+              Laufende Dossiers
+            </p>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+              {laufend.map((d, i) => (
+                <li key={d.slug} style={{
+                  borderTop: i === 0 ? '1px solid #E8E4DC' : undefined,
+                  borderBottom: '1px solid #E8E4DC',
+                }}>
+                  <Link href={`/dossiers/${d.slug}`} style={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'baseline',
+                    gap: '16px',
+                    padding: '14px 0',
+                    textDecoration: 'none',
+                  }}>
+                    <span>
+                      <span style={{ display: 'block', fontFamily: "'GT Sectra Display', Georgia, serif", fontSize: '16px', color: '#1A2E1A', lineHeight: 1.3 }}>
+                        {d.title}
+                      </span>
+                      <span style={{ display: 'block', fontFamily: "'GT Sectra', Georgia, serif", fontStyle: 'italic', fontSize: '13px', color: '#5A6B5A', lineHeight: 1.4, marginTop: '3px' }}>
+                        {d.frage}
+                      </span>
+                    </span>
+                    <span style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '12px', color: '#8A9C8A', whiteSpace: 'nowrap', flexShrink: 0 }}>
+                      {d.beitraege.length}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p style={{ margin: '14px 0 0', fontFamily: "'GT Sectra', Georgia, serif", fontSize: '13px', color: '#5A6B5A', lineHeight: 1.6 }}>
+              <Link href="/dossiers" style={{ color: '#1A2E1A', textUnderlineOffset: '3px' }}>
+                Alle Dossiers →
+              </Link>
+              {rechenschaft.total > 0 && (
+                <>
+                  <br />
+                  <Link href="/rechenschaft" style={{ color: '#1A2E1A', textUnderlineOffset: '3px' }}>Rechenschaft</Link>
+                  : {rechenschaft.total} Fälle seit {rechenschaft.seit}, bei {rechenschaft.ohne} blieb es bei keiner oder einer internen Prüfung.
+                </>
+              )}
             </p>
           </section>
         )}

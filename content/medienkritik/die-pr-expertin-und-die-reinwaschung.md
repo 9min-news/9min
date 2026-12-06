@@ -62,6 +62,7 @@ quelle_sendung: SRF News Podcast
 quelle_redaktion: SRF News
 kritik_schwere: 3
 muster_id: M004
+dossier: keins
 ---
 
 Es ist tatsächlich bemerkenswert.

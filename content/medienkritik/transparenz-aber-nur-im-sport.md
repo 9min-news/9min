@@ -74,6 +74,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF Panorama
 kritik_schwere: 3
 muster_id: M017
+dossier: gesundheit-bag
 ---
 
 Der SRF-Folgeartikel heisst: «Nach Fall Fischer: Wenn Transparenz im Sport fehlt.»

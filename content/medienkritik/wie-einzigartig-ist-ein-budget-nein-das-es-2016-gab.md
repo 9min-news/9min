@@ -111,6 +111,7 @@ zusammenfassung: >-
   und rahmt die eingehaltene Schuldenbremse als Konfliktpartei.
 kritik_schwere: 3
 muster_id: M007
+dossier: bundesfinanzen
 ---
 
 *Am 1. Dezember 2016 lehnte der Nationalrat den Voranschlag 2017 in der Gesamtabstimmung ab. Die SP stimmte geschlossen Nein, die SVP bis auf ihren eigenen Kommissionssprecher, dazu eine Mehrheit der Grünen. Zehn Jahre später hält SRF eine «Budget-Blockade» im 21. Jahrhundert für «sicher einzigartig» und meldet im Titel ein gescheitertes Budget, obwohl bisher nur die Finanzkommission des Nationalrats die Ablehnung beantragt hat. Der Leser erfährt nicht, dass dieser Voranschlag die Schuldenbremse einhält und einen strukturellen Überschuss ausweist. Die Schuldenbremse erscheint stattdessen als Treiber einer «Verhärtung». Für den Stimmbürger, der Ende November über die Finanzierung der 13. AHV-Rente entscheidet, verschieben sich damit die Gewichte: Ein Volksentscheid wird zum Störfaktor, ein Zwischenschritt zum Endpunkt, und die Mehrwertsteuer, die er bezahlen soll, bleibt ohne Zahl.*

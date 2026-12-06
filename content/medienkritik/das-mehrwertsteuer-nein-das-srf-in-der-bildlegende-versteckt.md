@@ -111,6 +111,7 @@ zusammenfassung: >-
   Kosten der Steuer bleiben unsichtbar.
 kritik_schwere: 3
 muster_id: M010
+dossier: bundesfinanzen
 ---
 
 *Der wichtigste Satz dieses Beitrags steht unter einem Foto: «Zwei Tage nach dem Nein der Schweizer Bevölkerung zu einer Erhöhung der Mehrwertsteuer hat der Nationalrat bereits wieder für eine Erhöhung dieser Konsumsteuer für Rüstungsausgaben gestimmt.» Titel und Text erzählen stattdessen eine Wendung: «Linke will plötzlich mehr Geld fürs Militär». Dabei vermutet der eigene Text weiter unten, die Linke setze auf ein Nein an der Urne. Was das Volk am Sonntag abgelehnt hat und wie deutlich, erfährt der Leser nicht, ebenso wenig, was die neue Steuer den Konsumenten kostet. Für den Stimmbürger geht es darum, ob ein Volksentscheid vom Sonntag am Dienstag noch Kontext ist oder schon Fussnote. Für den Konsumenten geht es darum, wer die Rüstungsmilliarden bezahlt.*

@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
+import type { RegisterRow } from './metadata'
 
 const CONTENT_DIR = path.join(process.cwd(), 'content')
 
@@ -72,6 +73,8 @@ export interface ArticleFrontmatter {
   beanstandung?: Beanstandung
   verwandte_artikel?: string[]
   muster_id?: string
+  dossier?: string
+  register?: RegisterRow
 }
 
 export interface Article {

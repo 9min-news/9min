@@ -125,6 +125,7 @@ zusammenfassung: >-
   Chancen gibt, wird nur in einem aufklappbaren Kasten geparkt, während Titel
   und Zusammenfassung die Sprengkraft-Dramaturgie der Grünen übernehmen.
 kritik_schwere: 3
+dossier: keins
 ---
 
 *Ein Steckbrief mit Merkmalen, Vorwurf und Jahr des Vorfalls, aber ohne Foto: So erscheint das SVP-Ticket für den Bundesrat in diesem Beitrag. Fünf Etiketten hängt SRF ihm an, alle aus fremdem Mund: «Provokation», «Affront», «ihres harten Flügels», «handgreiflich», «Hardliner-Ticket». Der Titel übernimmt mit dem Wort «Sprengkandidatin» die Dramaturgie der Grünen, und die Zusammenfassung ordnet deren Kandidatur «als Reaktion darauf» ein. Die Namen der beiden Männer, gegen die sich das alles richtet, stehen an keiner Stelle im Text, während der Leser über die grüne Gegenkandidatin Alter, Ausbildung, Kommissionen und Verbandspräsidium erfährt. Am 9. Dezember wählt das Parlament, nicht das Volk. Gerade deshalb ist der Gebührenzahler darauf angewiesen, dass ein Sender mit gesetzlichem Sachgerechtigkeitsgebot ihm wenigstens sagt, wer zur Wahl steht.*

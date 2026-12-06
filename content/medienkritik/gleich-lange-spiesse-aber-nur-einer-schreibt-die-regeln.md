@@ -113,6 +113,7 @@ zusammenfassung: >-
   kämen ausschliesslich EU-Vertreter zu Wort, keine Schweizer Stimmen.
 kritik_schwere: 3
 muster_id: M005
+dossier: eu-vertragspaket
 ---
 
 *«Vom Versöhnungsfondue sind wir bis zum Fondue der Freundschaft gegangen», sagt EU-Handelskommissar Maros Sefcovic vor Schweizer Journalisten, die dafür nach Brüssel eingeladen worden waren. Serviert wird das Fondue, die Rechnung nicht. SRF setzt die «positive Story» der Kommission in Anführungszeichen und nennt den Anlass eine «Charmeoffensive», folgt dann aber Punkt für Punkt dem Programm des Gastgebers: Freunde, natürliche Partner, ein Paket, das ein Paket bleiben soll. Was der Beitrag verschweigt, sind die zwei Fragen, um die in der Schweiz seit dem Rahmenabkommen gestritten wird: was das Paket kostet und wer künftig die Regeln schreibt und auslegt. Darüber soll der Stimmbürger nach heutigem Fahrplan frühestens 2028 entscheiden, und aus diesem Beitrag erfährt er weder das eine noch das andere.*

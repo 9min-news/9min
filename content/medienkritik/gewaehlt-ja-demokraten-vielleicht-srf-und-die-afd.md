@@ -114,6 +114,7 @@ zusammenfassung: >-
   publizierter Position zur AfD.
 kritik_schwere: 3
 muster_id: M005
+dossier: keins
 ---
 
 *Das Wort «Machtübernahme» ist im Deutschen seit dem 30. Januar 1933 besetzt. SRF setzt es in den eigenen Lead, für eine Wahl im Landtag von Magdeburg, bei der dem Kandidaten laut Beitrag noch drei Stimmen fehlen. Der Gast ergänzt den Rahmen: Eine AfD-Regierung wäre «legitim», doch das sage nichts darüber aus, «ob das dann auch Demokraten sind», sie hätten «nur die demokratischen Spielregeln erfolgreich absolviert». Wie viele Wähler diese Regeln mit absolviert haben, nämlich 43,8 Prozent, und dass ein Gericht die bundesweite Verfassungsschutz-Einstufung der AfD vorläufig gestoppt hat, erfährt der Hörer nicht. Für Stimmbürger und Gebührenzahler geht es um die Frage, ob ein Wahlergebnis erst zählt, wenn die Gewinner eine zweite Prüfung bestehen, abgenommen von Journalisten und einem Amt der Exekutive. SRF lässt dazu genau eine Stimme sprechen.*

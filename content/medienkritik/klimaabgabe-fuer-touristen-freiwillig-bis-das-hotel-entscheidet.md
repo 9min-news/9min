@@ -113,6 +113,7 @@ zusammenfassung: >-
   CO₂-Mengen fehlen.
 kritik_schwere: 3
 muster_id: M009
+dossier: klima-energie
 ---
 
 *SRF erzählt die Klimaabgabe als Herzensprojekt einer Einheimischen, angeschoben wird sie aber von einem Verbund aus 28 Gemeinden, dem kantonalen Umweltamt und einer zur Hälfte öffentlich finanzierten Akademie. Ob die Abgabe freiwillig bleibt, entscheidet laut dem Beitrag selbst nicht der Gast, sondern sein Hotel. Der Text beginnt mit «Kim Räber hat genug», und die Bildlegende legt nach: «Sie will nicht untätig bleiben». Die Träger erscheinen erst nach Gemüsefeld und Projektidee. Kurtaxe und kantonaler Beherbergungsfranken, die Übernachtungsgäste bereits zahlen, erscheinen gar nicht. Für den Gast steht auf dem Spiel, ob «freiwillig» ein Versprechen ist oder ein Etikett, das jeder Anbieter abziehen kann. Für den Steuerzahler geht es darum, wer über einen Verein wacht, der mit öffentlicher Starthilfe Geld einsammelt und verteilt.*

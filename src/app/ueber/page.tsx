@@ -96,6 +96,13 @@ export default function UeberPage() {
             jeweils mit allen Beispielen.
           </p>
           <p>
+            <strong>Über die Zeit.</strong> Eine einzelne Kritik zeigt einen Fehler, erst die Reihe zeigt die Methode.
+            Die <a href="/dossiers">Dossiers</a> verfolgen laufende Geschichten über Monate und Jahre: was SRF berichtete,
+            und welche Entscheide danach fielen. Das Register <a href="/rechenschaft">Rechenschaft</a> hält fest, wo sich
+            Entscheide, Prognosen oder Projekte von Behörden und SRG als falsch oder zu teuer erwiesen haben,
+            und welche Folgen das für die Verantwortlichen hatte. Jeder Eintrag ist belegt.
+          </p>
+          <p>
             <strong>Essays.</strong> Längere Texte zu grundlegenden Themen — Geldordnung, Systemkritik,
             intellektuelle Genese der heutigen Verhältnisse, schweizerische Spezifika. Hier wird die Tradition
             explizit, hier werden die Werkzeuge benannt, hier werden Grundlagen gelegt, auf die die

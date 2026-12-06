@@ -110,6 +110,7 @@ zusammenfassung: >-
   Alt und verwischen, wer bestellt hat und wer bezahlt.
 kritik_schwere: 3
 muster_id: M004
+dossier: ahv-renten
 ---
 
 *Am 3. März 2024 sagten die Stimmbürger an derselben Urne Ja zur 13. AHV-Rente und Nein zu einem höheren Rentenalter. SRF zitiert am Abstimmungssonntag vom 29. November 2026 beide Entscheide, datiert sie aber so, dass ihr Zusammenhang verschwindet: den einen «am 3. März 2024», den anderen «Vor zweieinhalb Jahren». Das Ja gilt als Bestellung, die bezahlt werden muss, das Nein als Hindernis. Erst das dritte Votum, das Nein zur Mehrwertsteuer, gilt als Problem, für das nun «auch das bürgerliche Nein-Lager in der Pflicht» stehe. Dass sich auch die Bestellung überprüfen liesse, erwägt der Text nicht einmal, um es zu verwerfen. Auf dem Spiel steht, ob ein Volksentscheid über Leistungen unantastbar ist, während einer über Steuern als Störung gilt, und wer eine Umlage bezahlt, deren Ertrag andere beziehen.*

@@ -115,6 +115,7 @@ zusammenfassung: >-
   2020.
 kritik_schwere: 3
 muster_id: M010
+dossier: keins
 ---
 
 *Am Abstimmungssonntag des 29. November 2020 erhielt die Konzernverantwortungsinitiative 50,7 Prozent der Stimmen, scheiterte aber mit 8,5 von 23 Standesstimmen am Ständemehr. Weil sie scheiterte, trat am 1. Januar 2022 der indirekte Gegenvorschlag des Parlaments in Kraft. Fast auf den Tag sechs Jahre später erklärt das Echo der Zeit den nächsten Gegenvorschlag, ohne den geltenden zu erwähnen. Schon die Titelfrage «Wie weit will der Bundesrat bei der Konzernverantwortung gehen?» misst nur die Strecke nach vorn: Jede Reduktion erscheint als Rückzug, die Angleichung an die EU als Selbstverständlichkeit, obwohl Brüssel seine Messlatte eben erst selbst gesenkt hat. Wer über die 2025 eingereichte Initiative 2.0 und den Gegenvorschlag abstimmen wird, wählt so zwischen einem Versprechen und einer Befürchtung, nicht zwischen zwei Regeln, deren Wirkung und Kosten man kennt.*

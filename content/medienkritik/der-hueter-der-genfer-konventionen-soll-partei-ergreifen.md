@@ -108,6 +108,7 @@ zusammenfassung: >-
   erscheine Zurückhaltung als Defizit statt als politisches Prinzip.
 kritik_schwere: 3
 muster_id: M009
+dossier: neutralitaet
 ---
 
 *Ein ehemaliger Schweizer Botschafter verlangt, die Schweiz solle ausgerechnet als Hüterin der Genfer Konventionen Partei ergreifen. Der Beitrag, der ihm dafür Raum gibt, enthält das Wort «Neutralität» kein einziges Mal. Das Bild zeigt Regen über einem Flüchtlingslager ausserhalb von Gaza-Stadt. Der Text spricht von Völkermord und von der Sorge, der Aussenminister könnte vor dem Strafgerichtshof angezeigt werden. Die Antwort des Bundes besteht aus Diplomatenformeln und einer Kinderevakuation. Schon die Zusammenfassung setzt das Etikett: Die Schweiz verhalte sich «zu passiv». So erscheint Zurückhaltung als Defizit, nicht als Politik, deren Gegenkonzept einen Namen hat. Ob die Schweiz Sanktionen nach EU-Vorbild übernimmt, ist eine Grundsatzfrage, über die Stimmbürger offen streiten sollten. Ein gebührenfinanzierter Sender, der nur die Stimme für mehr Parteinahme sendet, nimmt diesen Streit vorweg.*

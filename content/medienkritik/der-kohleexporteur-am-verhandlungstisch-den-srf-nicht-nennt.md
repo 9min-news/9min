@@ -116,6 +116,7 @@ zusammenfassung: >-
   der Vorjahrestext ebenfalls keine fossilen Brennstoffe nannte.
 kritik_schwere: 3
 muster_id: M004
+dossier: klima-energie
 ---
 
 *SRF nennt die Bremser von Antalya beim Namen: die Ölförderstaaten am Golf, Russland, Saudi-Arabien. Dass die Verhandlungen von Australien geleitet werden, einem der grössten Kohle- und Flüssiggasexporteure der Welt, steht nirgends im Text. Stattdessen zählt der Beitrag Wörter. Er meldet als Bruch gegenüber dem Montag, was schon die Abschlusserklärung von Belém im Vorjahr so hielt, und spricht im Zwischentitel in eigener Stimme vom «Hauptverursacher der Klimakrise». Für den Schweizer Stimmbürger, der sich per Gesetz auf Netto-Null verpflichtet hat und diesen Weg bezahlt, ob die Welt mitgeht oder nicht, wäre gerade das Auseinanderdriften von nationaler Pflicht und globalem Text die Nachricht. Der Beitrag druckt beides ab und verbindet es nicht.*

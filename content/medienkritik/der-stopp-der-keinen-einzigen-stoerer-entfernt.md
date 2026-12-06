@@ -107,6 +107,7 @@ zusammenfassung: >-
   entscheide, und seine Eigenschätzung werde als Infobox übernommen.
 kritik_schwere: 3
 muster_id: M005
+dossier: zuwanderung
 ---
 
 *Das Projekt, das in Flumenthal gestoppt wurde, hätte keinen einzigen renitenten Asylbewerber in den Kanton Solothurn gebracht: Es hätte nur jene abgetrennt, die schon dort leben. SRF meldet den Stopp im Titel ohne Subjekt, als Vorgang, der «vorläufig gestoppt» wird, und erzählt ihn im Text als verschobenen Termin. Dass die Trennung dem Schutz von Frauen und Kindern im Zentrum dienen sollte, dass die Kantonsregierung sie mittrug und dass das Gesetz für erhebliche Störer besondere Zentren zwingend vorschreibt, erfährt der Leser nicht. Für Anwohner, Personal und die übrigen Bewohner der Zentren geht es um ihre Sicherheit, für den Stimmbürger um die Frage, wer einen gesetzlichen Auftrag erfüllt, wenn ihn vor Ort niemand will.*

@@ -112,6 +112,7 @@ zusammenfassung: >-
   Durchsatzproblem der Behörde gerahmt.
 kritik_schwere: 3
 muster_id: M010
+dossier: keins
 ---
 
 *Der Beitrag beginnt mit einem zerkratzten Briefkasten. Was in den Briefkästen der meisten Beschuldigten landet, erzählt er nicht: den Strafbefehl. Das ist ein Urteil, das die Staatsanwaltschaft selbst ausstellt und das ohne Einsprache nach zehn Tagen rechtskräftig wird. SRF streift ihn nur in einer Infobox. Dort berichtet ein Anwalt, der Kanton St. Gallen lasse Strafbefehle von Sachbearbeitern ohne juristische Ausbildung ausstellen, und der einzige Experte des Beitrags nennt diesen Mittelbau «grundsätzlich eine gute Sache». Titel und Dachzeile geben den Massstab vor: «Bagatellen verstopfen Gerichte». Gezählt wird der Stau, nicht der Bürger, der darin für einen Satz gegenüber einer Bekannten eine Vorstrafe riskiert.*

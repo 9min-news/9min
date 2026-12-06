@@ -105,6 +105,7 @@ zusammenfassung: >-
   Bildlegende, nicht als handelnde Akteure.
 kritik_schwere: 3
 muster_id: M009
+dossier: bundesfinanzen
 ---
 
 *SRF titelt, die Krise der Entwicklungszusammenarbeit treffe «besonders Frauen». Belegt wird das von zwei UNO-Organisationen, dem Bevölkerungsfonds UNFPA und UN Women, die sich aus genau jenen freiwilligen Staatsbeiträgen finanzieren, deren Kürzung der Beitrag beklagt. Einen Vergleich mit Männern, Kindern oder der Gesamtbevölkerung gibt es nicht, und die Täter der Gewalt tauchen nur in einer Bildlegende auf. Die Schweiz erscheint in einem einzigen Satz, als Land, das den USA «nachzog». Ihren ersten Sparentscheid fällte das Parlament aber im Dezember 2024, vor Trumps Dekret, und es nahm die humanitäre Hilfe ausdrücklich aus. Der Stimmbürger erfährt so weder, was in seinem Namen beschlossen wurde, noch was davon verschont blieb.*

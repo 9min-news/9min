@@ -112,6 +112,7 @@ zusammenfassung: >-
   G.s blieben ausgeblendet.
 kritik_schwere: 3
 muster_id: M008
+dossier: keins
 ---
 
 *SRF Investigativ hat rund ein Jahr lang nach Urteilen gesucht, in denen ein Mann eine Frau angriff, und meldet als Ergebnis 169 «versuchte Femizide». Das Wort stammt aus dem Aktivismus und enthält sein Ergebnis schon: Taten gegen Frauen «aufgrund ihres Geschlechts». Ausgewiesen ist im Beitrag nur das Suchkriterium, «weibliche(s) Opfer, männliche(r) Täter». Das Motiv, das den Titel erst trägt, wird an keinem Fall als geprüft dargelegt. Was die Suche ausschliesst, verschweigt der Beitrag: Laut Bundesamt für Statistik waren 2019 bis 2023 bei versuchten Tötungen in Partnerschaften 29 Prozent der Opfer Männer und 29 Prozent der Tatverdächtigen Frauen. Für den Stimmbürger geht es um Rechtsgleichheit: Ob Gewalt nach dem Geschlecht von Täter und Opfer gezählt und bewertet wird, entscheidet hier eine gebührenfinanzierte Recherche über ihre Methode vor. Und ausgerechnet ihr eindringlichster Fall zeigt keine Lücke im Vokabular, sondern ein Annäherungsverbot, das der Täter ignorierte, obwohl die Behörden informiert waren.*

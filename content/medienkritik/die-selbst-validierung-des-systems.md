@@ -82,6 +82,7 @@ quelle_sendung: ''
 quelle_redaktion: Ombudsstelle der SRG Deutschschweiz
 kritik_schwere: 3
 muster_id: M004
+dossier: srg-haushaltsabgabe
 ---
 
 Eine forensische Lektüre des Ombudsentscheids im Fall Fischer

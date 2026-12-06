@@ -113,6 +113,7 @@ zusammenfassung: >-
   Werbung behandelt werde.
 kritik_schwere: 3
 muster_id: M010
+dossier: keins
 ---
 
 *Auf dem Foto protestieren Kuriere von Just Eat «gegen die 370 Entlassungen und den Wechsel auf das Uber-Modell». Es ist der einzige Moment im SRF-Beitrag, in dem Kuriere handeln. Zu Wort kommt keiner von ihnen. Über sie sprechen ein Gewerkschaftsökonom, ein Professor, eine Firma und das Seco, und am Ende spricht SRF selbst das Urteil: Im Sachteil heisst es, die Statusfrage sei «nicht abschliessend geklärt», im Wertungsteil, die Mehrheit der Kantone erfülle «ihre Pflicht nicht». Ob die Kuriere angestellt sein wollen, was eine Anstellung kostet und was die gelobte EU-Regel tatsächlich vorschreibt, erfährt das Publikum nicht. Für den Bürger steht zweierlei auf dem Spiel: ob über einen Vertrag ein Gericht entscheidet oder eine Kontrollquote, die ein Gebührensender per Umfrage einfordert, und wer die Rechnung trägt, nämlich Kunden, Restaurants und jene Kuriere, deren Aufträge wegfallen.*

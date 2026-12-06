@@ -29,6 +29,24 @@ export interface MetadataEntry {
   // Editorial
   kritik_schwere: number
   muster_id: string
+  // Zeitachse
+  dossier: string
+  gesamt: number | null          // verfassung.gesamt, 0–4; null for articles rated before 2026-10-18
+  register: RegisterRow | null
+}
+
+/** One row of the Rechenschaft register: an institutional decision or failure and what followed. */
+export interface RegisterRow {
+  datum: string
+  wer: string
+  was: string
+  art: string
+  kosten_chf?: number
+  folge: string
+  folge_detail?: string
+  srf?: string
+  quelle: string
+  dossier?: string
 }
 
 export function loadMetadata(): MetadataEntry[] {

@@ -108,6 +108,7 @@ zusammenfassung: >-
   relevant sind.
 kritik_schwere: 3
 muster_id: M009
+dossier: keins
 ---
 
 *Das Bundesamt für Statistik kann rund 59 Prozent der Schweizer Lohnlücke mit Merkmalen wie Ausbildung, Dienstjahren, Führungsfunktion und Branche erklären. SRF macht aus der ganzen Lücke Wochen, in denen Frauen «symbolisch ‹gratis› gearbeitet» hätten. Die Rahmung steht schon im ersten Satz: «In der EU arbeiten seit heute, Freitag, Frauen symbolisch gratis.» Einziger Gast ist eine Ökonomin, die SRF als Direktorin eines Instituts vorstellt, das Lohngleichheitsanalysen und Schulungen zu unbewussten Vorurteilen verkauft, also genau die Abhilfen, die im Beitrag empfohlen werden; davon erfährt der Leser nichts. Für den Stimmbürger geht es um mehr als einen Aktionstag: Die Pflicht zur Lohnanalyse ist bis 2032 befristet, 2027 folgt die Evaluation, und über ihre Zukunft wird politisch entschieden.*

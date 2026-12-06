@@ -118,6 +118,7 @@ zusammenfassung: >-
   Hürde wählt.
 kritik_schwere: 3
 muster_id: M013
+dossier: eu-vertragspaket
 ---
 
 *Am 6. Dezember 1992 sagten 50,3 Prozent der Stimmenden Nein zum EWR, bei den Ständen stand es 18 zu 5. Beim Volk war es knapp, bei den Kantonen deutlich. So viel Unterschied kann eine Abstimmungsregel machen, und über genau diese Regel hat die Aussenpolitische Kommission des Nationalrats entschieden. SRF meldet, die Kommission «wehrt sich gegen das vom Ständerat verlangte Ständemehr», als ginge es um ein Gerangel zwischen zwei Kammern. Dass ein sicheres Ständemehr nach Schätzung von Politologen rund fünf Prozentpunkte mehr Zustimmung verlangt als das einfache Volksmehr, steht nirgends. Für den Stimmbürger in einem kleinen Kanton entscheidet sich hier, ob seine Stimme über das Ständemehr zusätzliches Gewicht behält. Für alle entscheidet sich, ob über das Paket überhaupt automatisch abgestimmt wird.*

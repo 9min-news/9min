@@ -65,6 +65,7 @@ quelle_sendung: ''
 quelle_redaktion: SRF News Wirtschaft
 kritik_schwere: 2
 muster_id: M017
+dossier: e-id-ueberwachung
 ---
 
 *Wie SRF die Diagnose stellt und die Therapie verweigert — und dabei beweist, was es bestreitet*

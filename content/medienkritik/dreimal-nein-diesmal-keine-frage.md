@@ -111,6 +111,7 @@ zusammenfassung: >-
   Pro-Stimmen und rahmt den Entscheid als Jubiläum statt als politische Wahl.
 kritik_schwere: 3
 muster_id: M010
+dossier: bundesfinanzen
 ---
 
 *Am 10. Juni 2018 lehnte das Wallis einen Kantonskredit von 100 Millionen Franken für «Sion 2026» mit 71'579 zu 61'019 Stimmen ab, und die Kandidatur war erledigt. Achteinhalb Jahre später stimmt der Ständerat dem Bundesbeitrag von 200 Millionen Franken für die Winterspiele 2038 mit 43 zu 0 zu, und auf Bundesebene wird niemand an die Urne gerufen. SRF erzählt den Tag als Jubiläum: Titel und Bildlegende setzen den Anker bei St. Moritz 1948, und der Zwischentitel «Alle sind dafür» meint den Ständerat, liest sich aber wie ein Befund über das Land. Verschwiegen werden die drei Nein, mit denen Stimmbürger in Graubünden und im Wallis seit 2013 Olympia-Vorlagen ablehnten, das Gesamtbudget und die Frage, wer ein Defizit trägt. Für den Steuerzahler geht es um mehrere hundert Millionen Franken öffentlicher Mittel, über die er national nicht abstimmen darf.*

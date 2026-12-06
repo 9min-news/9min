@@ -114,6 +114,7 @@ zusammenfassung: >-
   national (1,1%) gemessen.
 kritik_schwere: 3
 muster_id: M003
+dossier: klima-energie
 ---
 
 *Der neue Verein «Datenzentren? Nein danke!» fordert einen vorläufigen Baustopp, und SRF meldet diese Forderung, als stünde sie noch zur Wahl. Dabei hat der Schaffhauser Regierungsrat schon abgelehnt, auch nur vollständig eingereichte Baugesuche zurückzuhalten. Er antwortete damit auf eine Anfrage von Eva Neumann, die im Beitrag als Vorstandsmitglied des Vereins auftritt. Titel und Einstieg sprechen von «der Bevölkerung» und davon, die Skepsis sei «gross im Kanton Schaffhausen». Belegt wird das mit 40 Leuten an einem Abend im Gaswerkareal. Wer nach welchem Recht über die Zentren entschieden hat, erfährt der Hörer nicht. Auf dem Spiel stehen zwei Dinge: die Gewissheit jedes Grundeigentümers, dass eine Bewilligung nicht vom nächsten organisierten Unmut abhängt, und das Wissen des Stimmbürgers, wo seine Stimme tatsächlich zählt.*

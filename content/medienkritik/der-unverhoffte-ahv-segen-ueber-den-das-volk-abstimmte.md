@@ -105,6 +105,7 @@ zusammenfassung: >-
   Portemonnaie hinaus präsentiert.
 kritik_schwere: 3
 muster_id: M010
+dossier: ahv-renten
 ---
 
 *Am 29. November 2026 lehnten Volk und Stände die Mehrwertsteuererhöhung ab, die einen Teil der 13. AHV-Rente finanzieren sollte. Fünf Tage später steht ein SRF-Mikrofon am Bodenseeufer in Arbon und fragt Rentner, ob sie das Geld sparen, verreisen oder spenden. Der Titel nennt die Leistung einen «unverhofften Geldsegen», und der Beitrag kennt genau eine Zahl: die der Empfänger. Was die Rente kostet, wer sie bezahlt und dass ihre Finanzierung eben an der Urne gescheitert ist, erfährt das Publikum nicht. Für den Stimmbürger, der in den nächsten Jahren über die Lücke entscheiden wird, und für die Erwerbstätigen, die sie schliessen sollen, ist das die wichtigere Hälfte der Geschichte.*
