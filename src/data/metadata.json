@@ -1,5 +1,358 @@
 [
   {
+    "slug": "der-unverhoffte-ahv-segen-ueber-den-das-volk-abstimmte",
+    "title": "Der «unverhoffte» AHV-Segen, über den das Volk abstimmte",
+    "date": "2026-12-06",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/der-unverhoffte-ahv-segen-ueber-den-das-volk-abstimmte.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Abstimmungen",
+      "Wirtschaft"
+    ],
+    "themen": [
+      "13. AHV-Rente und Finanzierung",
+      "Mehrwertsteuerabstimmung 2026",
+      "Sozialpolitik und Umverteilung",
+      "Medienberichterstattung über staatliche Transfers"
+    ],
+    "tags": [
+      "AHV",
+      "13. Rente",
+      "Mehrwertsteuer",
+      "Finanzierungslücke",
+      "Umverteilung",
+      "Abstimmung",
+      "SRF",
+      "Rendez-vous"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "13. AHV: Was tun mit dem unverhofften Geldsegen?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Elisabeth Baume-Schneider",
+      "Jörg Odermatt",
+      "Karl Reichmuth"
+    ],
+    "institutionen": [
+      "SRF",
+      "BSV",
+      "AHV",
+      "Bund",
+      "Parlament",
+      "Fondation Chance 13",
+      "Pro Senectute",
+      "Pro Juventute",
+      "Blick"
+    ],
+    "gesetze_vorlagen": [
+      "13. AHV-Rente (Initiative)",
+      "Mehrwertsteuererhöhung zur AHV-Finanzierung"
+    ],
+    "these": "SRF rahmt die erste Auszahlung der 13. AHV-Rente als persönlichen Geldsegen für Rentner und blendet dabei die Finanzierung, die fünf Tage zuvor an der Urne gescheiterte Mehrwertsteuervorlage sowie die künftigen Zahler vollständig aus.",
+    "zusammenfassung": "Der SRF-Beitrag fragt Rentner in Arbon, was sie mit der 13. AHV-Rente machen, erwähnt aber weder die Kosten von über 4 Milliarden Franken noch das Nein zur Mehrwertsteuervorlage vom 29. November 2026. Die Leistung wird als «unverhoffter Geldsegen» gerahmt, obwohl Volk und Stände sie 2024 beschlossen und das Parlament die Auszahlung terminiert hat. Die Finanzierungsseite, das AHV-Defizit und der ungedeckte Bundesbeitrag von 800 Millionen Franken kommen nicht vor; einzig die Spendenoption wird als Handlung über das eigene Portemonnaie hinaus präsentiert.",
+    "quelle_datum": "2026-12-04",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M010"
+  },
+  {
+    "slug": "die-befristete-bahnsteuer-die-2030-nicht-enden-soll",
+    "title": "Die befristete Bahnsteuer, die 2030 nicht enden soll",
+    "date": "2026-12-06",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-befristete-bahnsteuer-die-2030-nicht-enden-soll.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "Abstimmungen",
+      "Wirtschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "Mehrwertsteuererhöhungen",
+      "Direkte Demokratie",
+      "Staatsfinanzen",
+      "Abstimmungsanalyse"
+    ],
+    "tags": [
+      "Mehrwertsteuer",
+      "Befristung",
+      "Volksabstimmung",
+      "Gotthard-Basistunnel",
+      "AHV",
+      "Rüstungsfonds",
+      "Ausgabenpolitik",
+      "Framing"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Mehrwertsteuererhöhung: Was braucht es, damit das Volk Ja sagt?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Einordnungsfehler"
+    ],
+    "personen": [
+      "Rudolf Strahm"
+    ],
+    "institutionen": [
+      "SRF",
+      "Nationalrat",
+      "Ständerat",
+      "Bundesrat",
+      "Swissvotes",
+      "SP",
+      "Parlament",
+      "Sicherheitspolitische Kommission"
+    ],
+    "gesetze_vorlagen": [
+      "FABI-Abstimmung",
+      "Artikel 130 Absatz 3bis BV",
+      "Rüstungsfonds",
+      "Entlastungspaket 2027",
+      "IV-Zusatzfinanzierung",
+      "13. AHV-Rente"
+    ],
+    "these": "SRF rahmt den Volksentscheid als Akzeptanzproblem statt als Souveränentscheid und verschweigt dabei die Entfristung des Bahn-Promilles sowie die Ausgabenalternativen, die das Parlament selbst diskutiert hat.",
+    "zusammenfassung": "9min.ch kritisiert den SRF-Beitrag, weil er die Befristung von Mehrwertsteuererhöhungen als Erfolgsrezept präsentiert, aber verschweigt, dass das Bahn-Promille von 1998 bereits entfristet wurde und unbefristet weiterläuft. Zudem fehle jede Erwähnung von Ausgabenalternativen, die im Parlament mit Kommissionsmehrheiten diskutiert wurden, und der Volksentscheid werde als Hürde gerahmt statt als Entscheidung des Souveräns ernst genommen.",
+    "quelle_datum": "2026-12-01",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M006"
+  },
+  {
+    "slug": "die-milei-bilanz-in-der-die-inflation-keine-zahl-hat",
+    "title": "Die Milei-Bilanz, in der die Inflation keine Zahl hat",
+    "date": "2026-12-06",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-milei-bilanz-in-der-die-inflation-keine-zahl-hat.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Inflationsberichterstattung ohne Massstab",
+      "Argentinien-Bilanz unter Milei",
+      "Auslassung des Ausgangszustands",
+      "Selektive Quellenwahl"
+    ],
+    "tags": [
+      "Inflation",
+      "Argentinien",
+      "Milei",
+      "Nullpunkt",
+      "Bilanz",
+      "Auslassung",
+      "SRF",
+      "Wirtschaftskritik"
+    ],
+    "kritisiertes_medium": "SRF Tagesschau",
+    "kritisierter_beitrag": "Drei Jahre Milei: Weniger Inflation – aber neue Sorgen",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Javier Milei",
+      "Karina Milei",
+      "Horacio Cajide",
+      "Alberto Fernández",
+      "Sergio Massa",
+      "Marcelo Martínez de Giorgi",
+      "Eduardo Taiano",
+      "Mauricio Novelli",
+      "Ángela Ledesma"
+    ],
+    "institutionen": [
+      "SRF",
+      "INDEC",
+      "UNICEF",
+      "UBA",
+      "Conicet",
+      "CEPA",
+      "SIPA",
+      "ARCA",
+      "UADE FinLab",
+      "EMAE",
+      "La Libertad Avanza"
+    ],
+    "gesetze_vorlagen": [],
+    "these": "SRF bilanziert Mileis Inflationsbekämpfung ohne den Ausgangswert von 211,4 Prozent Teuerung 2023 und stellt so jede Härte der Bereinigung als Schaden der Bereinigung dar, während die Vorgängerregierung aus dem Bild verschwindet.",
+    "zusammenfassung": "9min.ch kritisiert den SRF-Beitrag zur Dreijahresbilanz von Javier Milei, weil er die Inflation ohne Nullpunkt bilanziert: Weder der Ausgangswert von 211,4 Prozent (2023) noch der monatliche Preissprung von 25,5 Prozent im Dezember 2023 werden genannt, noch die aktuelle Jahresrate von 33,1 Prozent. Dadurch erscheinen die Kosten der Korrektur als Schaden der Korrektur, während die Vorgängerregierung unsichtbar bleibt. Zudem werden der Wahlsieg von 40,84 Prozent, der erste Bundesüberschuss seit 2010 und die Einstellung des Korruptionsverfahrens gegen Milei ausgelassen.",
+    "quelle_datum": "2026-12-05",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "Tagesschau",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M003"
+  },
+  {
+    "slug": "srf-satire-macht-aus-einer-online-umfrage-die-meisten-frauen",
+    "title": "SRF-Satire macht aus einer Online-Umfrage «die meisten Frauen»",
+    "date": "2026-12-06",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/srf-satire-macht-aus-einer-online-umfrage-die-meisten-frauen.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "Tränengas und Frauengesundheit",
+      "Methodik selbstselektiver Umfragen",
+      "Satire und Faktenprüfung",
+      "Gender Health Gap"
+    ],
+    "tags": [
+      "Tränengas",
+      "Online-Umfrage",
+      "Selbstselektion",
+      "Satire",
+      "Zytlupe",
+      "SRF",
+      "Methodenfrage",
+      "Frankreich-Proteste"
+    ],
+    "kritisiertes_medium": "SRF 1",
+    "kritisierter_beitrag": "Frauenleiden: Unerhört ungehört!",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Autoritätsargument"
+    ],
+    "personen": [
+      "Eva-Luna Tholance",
+      "Carolin Dylla",
+      "Jérôme Langrand",
+      "Laurent Nuñez",
+      "Torgrimson-Ojerio"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRF 1",
+      "Zytlupe",
+      "Lacrymos de sang",
+      "Pariser Giftnotruf",
+      "FDA",
+      "EU",
+      "NIH",
+      "ARD"
+    ],
+    "gesetze_vorlagen": [
+      "EU-Verordnung 536/2014"
+    ],
+    "these": "Die SRF-Satire Zytlupe rahmt eine selbstselektive Online-Umfrage als Befund und verspottet die methodische Rückfrage, statt die unveröffentlichten Regierungsstudien zum Tränengas einzufordern.",
+    "zusammenfassung": "Der Artikel kritisiert die SRF-Satire «Zytlupe», die aus einer selbstselektiven Online-Umfrage mit 10'358 Antworten eine Verallgemeinerung über «die meisten Frauen» konstruiert, ohne die methodischen Schwächen – fehlende Vergleichsgruppe, Selbstauskunft, Selektionseffekt – zu benennen. Die Satire nutzt den Link auf das eigene SRF-News-Ressort als Autoritätsgarantie, präsentiert eine unbelegte Abortstatistik und verspottet die Forderung nach sauberen Studien als Frauenverachtung. Anstatt die unveröffentlichten internen Studien des französischen Innenministeriums einzufordern, macht der Beitrag die methodische Rückfrage selbst zur Pointe.",
+    "quelle_datum": "2026-12-05",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Zytlupe",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M008"
+  },
+  {
+    "slug": "wer-entscheidet-ueber-schweizer-klimapolitik-stimmvolk-oder-strassburg",
+    "title": "Wer entscheidet über Schweizer Klimapolitik: Stimmvolk oder Strassburg?",
+    "date": "2026-12-06",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/wer-entscheidet-ueber-schweizer-klimapolitik-stimmvolk-oder-strassburg.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "Klima/Energie",
+      "Demokratie",
+      "SRF/SRG"
+    ],
+    "themen": [
+      "EGMR-Urteil und Schweizer Klimapolitik",
+      "Direkte Demokratie vs. völkerrechtliche Vorgaben",
+      "Einseitige Quellenwahl in der Klimaberichterstattung",
+      "Rahmung politischer Gremien als neutrale Instanzen"
+    ],
+    "tags": [
+      "EGMR-Urteil",
+      "Klimaseniorinnen",
+      "Ministerkomitee",
+      "direkte Demokratie",
+      "Greenpeace",
+      "einseitige Berichterstattung",
+      "Menschenrechtsrahmen",
+      "CO2-Gesetz"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Europarat fordert Schweiz zu mehr Einsatz beim Klimaschutz auf",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Selektion",
+      "Framing"
+    ],
+    "personen": [
+      "Rosmarie Wydler-Wälti",
+      "Georg Klingler",
+      "Albert Rösti",
+      "Tim Eicke",
+      "Urs Bolz",
+      "Walter Kälin",
+      "Monika Nuss"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRF 4 News",
+      "Europarat",
+      "Ministerkomitee",
+      "EGMR",
+      "Klimaseniorinnen",
+      "Greenpeace Schweiz",
+      "Bundesrat",
+      "BAFU",
+      "Bundesamt für Justiz",
+      "Ständerat",
+      "Nationalrat",
+      "Parlament",
+      "bolz+partner consulting",
+      "ProClim",
+      "UVEK",
+      "World Forum for Democracy"
+    ],
+    "gesetze_vorlagen": [
+      "CO2-Gesetz (revidiert 2021)",
+      "Klima- und Innovationsgesetz 2023",
+      "CO2-Gesetz 2025-2030",
+      "EMRK Art. 8",
+      "EMRK Art. 6",
+      "EMRK Art. 46"
+    ],
+    "these": "SRF rahmt eine politische Forderung des Ministerkomitees als unstrittige Menschenrechtspflicht, blendet die demokratischen Entscheide von Stimmvolk und Parlament aus und gibt allein der Klagepartei eine Stimme.",
+    "zusammenfassung": "Der Artikel kritisiert einen SRF-4-News-Beitrag, der eine Forderung des Europarat-Ministerkomitees nach zusätzlichen Klimamassnahmen als Menschenrechtspflicht rahmt, ohne die demokratischen Entscheide des Schweizer Stimmvolks und Parlaments zu erwähnen. Als einzige Quelle dient ein Communiqué der Klagepartei (Klimaseniorinnen/Greenpeace), während Bundesrat, Parlament und die juristischen Details des EGMR-Urteils fehlen. Die Analyse zeigt, dass SRF ein Gremium von Regierungsvertretern als neutrale Instanz darstellt und eine umstrittene Ausdehnung der EMRK als gesicherte Pflicht präsentiert.",
+    "quelle_datum": "2026-12-04",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M005"
+  },
+  {
     "slug": "aeschi-zu-stur-ohne-reue-zu-glatt-mit-reue",
     "title": "Aeschi: zu stur ohne Reue, zu glatt mit Reue",
     "date": "2026-12-05",
