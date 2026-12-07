@@ -1,5 +1,85 @@
 [
   {
+    "slug": "das-wichtigste-zum-eu-paket-ohne-den-eugh",
+    "title": "Das Wichtigste zum EU-Paket, ohne den EuGH",
+    "date": "2026-12-07",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/das-wichtigste-zum-eu-paket-ohne-den-eugh.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "EU/Aussenpolitik",
+      "Abstimmungen",
+      "SRF/SRG"
+    ],
+    "themen": [
+      "EU-Vertragspaket Schweiz und Streitbeilegung",
+      "Bindende EuGH-Auslegung und dynamische Rechtsübernahme",
+      "Kosten des Vertragspakets und Referendumstyp",
+      "Verfassungsbezug Art. 121a BV"
+    ],
+    "tags": [
+      "Bilaterale III",
+      "EuGH",
+      "Streitbeilegung",
+      "dynamische Rechtsübernahme",
+      "Ständemehr",
+      "Kohäsionsbeitrag",
+      "Art. 121a BV",
+      "Tagesschau"
+    ],
+    "kritisiertes_medium": "SRF Tagesschau",
+    "kritisierter_beitrag": "Bilaterale III: Das Wichtigste zum Vertragspaket Schweiz–EU",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Carl Baudenbacher",
+      "Astrid Epiney",
+      "Tobias Bruggmann",
+      "Fredy Gantner",
+      "Urs Wietlisbach",
+      "Marcel Erni"
+    ],
+    "institutionen": [
+      "SRF",
+      "EU",
+      "EuGH",
+      "Bundesrat",
+      "Nationalrat",
+      "Ständerat",
+      "EFTA-Gerichtshof",
+      "Staatspolitische Kommission des Ständerats",
+      "Aussenpolitische Kommission des Nationalrats",
+      "FDP",
+      "Schweizerischer Gewerkschaftsbund",
+      "Blick",
+      "SDA"
+    ],
+    "gesetze_vorlagen": [
+      "Art. 121a BV",
+      "Institutionelles Protokoll",
+      "Freizügigkeitsabkommen",
+      "Rahmenabkommen 2018",
+      "Kompass-Initiative",
+      "Stabilisierung und Weiterentwicklung der Beziehungen Schweiz–EU"
+    ],
+    "these": "Die SRF-Tagesschau erklärt das EU-Vertragspaket als Verfahrenschoreografie, lässt aber die drei entscheidenden Fragen für den Stimmbürger unbeantwortet: wer im Konfliktfall das Recht verbindlich auslegt, was das Paket kostet und welche Mehrheitsregel gilt.",
+    "zusammenfassung": "Der Artikel kritisiert die SRF-Tagesschau-Erklärung zum EU-Vertragspaket 'Bilaterale III' als unzureichend. SRF stelle die Frage nach der Streitbeilegung, beantworte sie aber nicht, erwähne nicht die bindende Rolle des EuGH bei der Auslegung von EU-Recht, setze die Milliardenkosten nur in eine Klammer und prüfe Schweizer Parlamentsentscheide am EU-Recht statt an der eigenen Verfassung. Die entscheidenden Fragen der Souveränität, der Kosten und des Föderalismus blieben dem Stimmbürger vorenthalten.",
+    "quelle_datum": "2026-12-06",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Tagesschau",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M010",
+    "dossier": "eu-vertragspaket",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "der-unverhoffte-ahv-segen-ueber-den-das-volk-abstimmte",
     "title": "Der «unverhoffte» AHV-Segen, über den das Volk abstimmte",
     "date": "2026-12-06",
