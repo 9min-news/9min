@@ -80,6 +80,326 @@
     "register": null
   },
   {
+    "slug": "der-bitcoin-darf-sterben-die-ubs-nicht",
+    "title": "Der Bitcoin darf sterben, die UBS nicht",
+    "date": "2026-12-07",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/der-bitcoin-darf-sterben-die-ubs-nicht.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Bitcoin und Finanzsystemstabilität",
+      "Too big to fail und Bankenrettung",
+      "Quantencomputing und Verschlüsselung",
+      "Asymmetrische Risikodarstellung",
+      "Krypto vs. konventionelles Bankensystem"
+    ],
+    "tags": [
+      "Bitcoin",
+      "UBS",
+      "Credit Suisse",
+      "Too big to fail",
+      "Quantencomputing",
+      "Verschlüsselung",
+      "FINMA",
+      "NSA"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "KI wirft Fragen zu Sicherheit des Finanzsystems auf",
+    "kritisierter_autor": "Baumann",
+    "kritik_typ": [
+      "Asymmetrie",
+      "Framing",
+      "Auslassung"
+    ],
+    "personen": [
+      "Baumann"
+    ],
+    "institutionen": [
+      "SRF",
+      "FINMA",
+      "NSA",
+      "CISA",
+      "NIST",
+      "UBS",
+      "Credit Suisse",
+      "Bundesrat",
+      "Nationalbank",
+      "Project Eleven",
+      "IWF",
+      "Ständerat",
+      "Nationalrat",
+      "Wirtschaftskommission des Nationalrats",
+      "Fed",
+      "Office of the National Cyber Director"
+    ],
+    "gesetze_vorlagen": [
+      "Too-big-to-fail-Gesetz",
+      "BIP-360",
+      "Vorlage zur Kapitalunterlegung ausländischer Töchter der UBS"
+    ],
+    "these": "Der SRF-Beitrag behandelt dieselbe quantencomputing-bedingte Verschlüsselungsschwäche bei Bitcoin als Vertrauensbruch und bei Banken als beherrschbare Aufgabe, und stellt die staatliche Rettungsgarantie als Stabilitätsbeweis dar, obwohl sie eine Kostenverlagerung auf die Steuerzahler bedeutet.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Beitrag, der einen Bitcoin-Kursabsturz als nicht systembedrohend einstuft und die Sicherheitspuffer der Banken sowie deren «too big to fail»-Status als Schutz anführt. 9min kritisiert, dass dieselbe Verschlüsselungsmathematik (ECDSA, RSA) beim Bitcoin als Vertrauensbruch, bei den Banken jedoch als Aufgabe behandelt wird, und dass die staatliche Rettungsgarantie als Stärke verbucht wird, obwohl sie eine Haftung der Allgemeinheit bedeutet. Zudem wird bemängelt, dass die zitierte NSA-Warnung Bitcoin gar nicht erwähnt und die Kursursachen unvollständig dargestellt werden.",
+    "quelle_datum": "2026-12-04",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "Rendezvous",
+    "quelle_redaktion": "SRF Wirtschaftsredaktion",
+    "kritik_schwere": 3,
+    "muster_id": "M017",
+    "dossier": "cs-ubs",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "gegen-die-partei-gewaehlt-was-die-bilanz-wirklich-zeigt",
+    "title": "Gegen die Partei gewählt: Was die Bilanz wirklich zeigt",
+    "date": "2026-12-07",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/gegen-die-partei-gewaehlt-was-die-bilanz-wirklich-zeigt.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Abstimmungen"
+    ],
+    "themen": [
+      "Bundesratswahl-Ticketpraxis",
+      "Konkordanzdemokratie",
+      "Parteienrecht",
+      "Wilde Wahlen historisch",
+      "SRG-Interessenkonflikt"
+    ],
+    "tags": [
+      "Bundesratswahl",
+      "Ticket",
+      "SVP",
+      "Konkordanz",
+      "Wilde Wahl",
+      "Parteiausschluss",
+      "Echo der Zeit",
+      "SRG-Gebühren"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Aus der Krise könnte eine Chance werden",
+    "kritisierter_autor": "Elmar Plozza",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Elmar Plozza",
+      "Eveline Widmer-Schlumpf",
+      "Christoph Blocher",
+      "Samuel Schmid",
+      "Rita Fuhrer",
+      "Roland Eberle",
+      "Otto Stich",
+      "Lilian Uchtenhagen",
+      "Francis Matthey",
+      "Pierre Alain Schneggs",
+      "Ueli Maurer",
+      "Hansjörg Walter",
+      "Marco Chiesa",
+      "Thomas Aeschi",
+      "Graber"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRG",
+      "SVP",
+      "SP",
+      "BDP",
+      "CVP",
+      "Die Mitte",
+      "Bundesversammlung",
+      "Bundesrat",
+      "Bundespolizei",
+      "Bundesanwaltschaft",
+      "Gewerbeverband",
+      "FDP"
+    ],
+    "gesetze_vorlagen": [
+      "Initiative «Volkswahl des Bundesrates» (2009/2013)",
+      "Initiative «200 Franken sind genug» (2026)",
+      "Art. 9 SVP-Statuten"
+    ],
+    "these": "Der SRF-Kommentar präsentiert eine unbelegte historische Regel als Argument für die Ticketpraxis und blendet dabei zentrale Fakten – Parteirecht, Vorgeschichte der Volkswahl-Initiative, Aeschis Beteiligung am Bundeshaus-Vorfall – sowie die Kosten für die betroffenen Parteien systematisch aus.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen Kommentar von Elmar Plozza in der SRF-Sendung «Echo der Zeit» zum SVP-Bundesratsticket 2026. Er zeigt, dass der Schlusssatz (gegen die Partei gewählte Bundesräte hätten «immer wieder Grosses geleistet … auch für ihre eigene Partei») historisch nicht belegt ist und die Fälle Schmid/Widmer-Schlumpf eher das Gegenteil belegen. Zudem kritisiert er das Ausblenden des SVP-Parteirechts (Art. 9 Statuten), der Vorgeschichte zur Volkswahl-Initiative 2013, von Aeschis Beteiligung am Bundeshaus-Vorfall 2024 sowie den Interessenkonflikt eines SRG-Kaders angesichts der kürzlich gescheiterten Gebühren-Initiative.",
+    "quelle_datum": "2026-12-06",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF Inland",
+    "kritik_schwere": 3,
+    "muster_id": "M017",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "mehr-polizeibefugnisse-keine-einzige-gegenstimme",
+    "title": "Mehr Polizeibefugnisse, keine einzige Gegenstimme",
+    "date": "2026-12-07",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/mehr-polizeibefugnisse-keine-einzige-gegenstimme.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "Sicherheitspolitik",
+      "Demokratie",
+      "Zensur/Meinungsfreiheit"
+    ],
+    "themen": [
+      "Polizeibefugnisse",
+      "Grundrechtsschutz",
+      "präventive Überwachung",
+      "organisierte Kriminalität",
+      "Behördenpropaganda"
+    ],
+    "tags": [
+      "Polizeikontrollen",
+      "Grundrechte",
+      "Überwachung ohne Mitteilungspflicht",
+      "Medienmitteilung",
+      "Aktionsplan OK",
+      "Siegelung",
+      "Meldepflicht",
+      "Drogenhandel"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Schweiz verschärft Kampf gegen organisierte Kriminalität",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Behördenpropaganda",
+      "Framing"
+    ],
+    "personen": [
+      "Stefan Blättler",
+      "Beat Jans"
+    ],
+    "institutionen": [
+      "SRF",
+      "Bundesrat",
+      "fedpol",
+      "Staatsanwaltschaft Zürich",
+      "MROS",
+      "Gesundheitskommission des Nationalrats",
+      "EJPD"
+    ],
+    "gesetze_vorlagen": [
+      "Aktionsplan gegen organisierte Kriminalität",
+      "Lebensmittelgesetz",
+      "Strafprozessordnung",
+      "Bundesverfassung",
+      "Cannabisproduktegesetz",
+      "PMT-Vorlage"
+    ],
+    "these": "SRF übernimmt den Aktionsplan gegen organisierte Kriminalität weitgehend als Regierungspropaganda und verschweigt die schwersten Grundrechtseingriffe, insbesondere die geplante präventive Überwachung ohne nachträgliche Mitteilungspflicht.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert, dass der SRF-Beitrag den Aktionsplan gegen organisierte Kriminalität fast unverändert aus der Medienmitteilung des Bundes übernimmt und wesentliche Einschränkungen weglässt. Die schwersten Punkte – präventive Überwachung ohne Mitteilungspflicht, zentral abrufbare Register inklusive Bankkonten, die Übertragung des PMT-Modells – werden verschwiegen, während Grundrechtsschutz als Vollzugslücke gerahmt wird. Einzige Stimme ist der Justizminister; Gegenstimmen von Strafverteidigern, Staatsrechtlern oder betroffenen Verbänden fehlen vollständig.",
+    "quelle_datum": "2026-12-07",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M005",
+    "dossier": "e-id-ueberwachung",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "waehlbar-ist-wen-die-anderen-fraktionen-mittragen",
+    "title": "Wählbar ist, wen die anderen Fraktionen mittragen",
+    "date": "2026-12-07",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/waehlbar-ist-wen-die-anderen-fraktionen-mittragen.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie"
+    ],
+    "themen": [
+      "Bundesratswahl und Wählbarkeitsbegriff",
+      "Konkordanz und Fraktionsrecht",
+      "Umfragequalität und Expertenrolle",
+      "Ticketregel und wilde Wahlen"
+    ],
+    "tags": [
+      "Bundesratswahl",
+      "Wählbarkeit",
+      "Sotomo",
+      "Michael Hermann",
+      "Ticketregel",
+      "wilde Wahl",
+      "Konkordanz",
+      "Umfrage"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Wählbar oder nicht – das zählt bei der Bundesratswahl",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Michael Hermann",
+      "Thomas Aeschi",
+      "Michael Graber",
+      "Samuel Schmid",
+      "Albert Rösti",
+      "Christoph Blocher",
+      "Eveline Widmer-Schlumpf",
+      "Otto Stich",
+      "Lilian Uchtenhagen",
+      "Francis Matthey",
+      "Christiane Brunner",
+      "Ueli Maurer",
+      "Marco Chiesa",
+      "Ruslan Stefantschuk"
+    ],
+    "institutionen": [
+      "SRF",
+      "Sotomo",
+      "Bundesversammlung",
+      "SVP",
+      "SP",
+      "Keystone-SDA",
+      "Blick",
+      "Leewas",
+      "20 Minuten",
+      "Tamedia",
+      "SRG",
+      "Bundespolizei",
+      "Rechtskommission des Ständerats",
+      "Parlamentsdienste",
+      "SonntagsBlick"
+    ],
+    "gesetze_vorlagen": [
+      "Art. 175 Abs. 4 BV",
+      "SVP-Statuten (automatischer Austritt bei Bundesratswahl ohne Fraktionsvorschlag)",
+      "Volksinitiative Volkswahl des Bundesrates (2013)"
+    ],
+    "these": "SRF rahmt die Wählbarkeit als Eigenschaft des Kandidaten, obwohl sie eine Machtfrage zwischen Fraktionen ist, und verschweigt dabei wesentliche Fakten wie Hermanns eigene Position, die SVP-Statuten, historische Belege und eine konkurrierende Umfrage.",
+    "zusammenfassung": "Der Artikel kritisiert einen SRF-Beitrag zur Bundesratswahl, der den Wählbarkeitsbegriff als persönliche Eigenschaft von Kandidaten darstellt, obwohl er eine politische Machtfrage zwischen Fraktionen ist. Er moniert mehrere Auslassungen: Hermanns frühere Aussage, das Parlament könne beide SVP-Kandidaten ablehnen, die SVP-Statuten zum automatischen Austritt, die Volksabstimmung von 2013 und eine konkurrierende Leewas-Umfrage. Zudem wird Hermanns Verbindung zur SRG als Sotomo-Leiter nicht offengelegt, und der Beitrag arbeitet mit einer einzigen Stimme.",
+    "quelle_datum": "2026-12-01",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "der-unverhoffte-ahv-segen-ueber-den-das-volk-abstimmte",
     "title": "Der «unverhoffte» AHV-Segen, über den das Volk abstimmte",
     "date": "2026-12-06",
