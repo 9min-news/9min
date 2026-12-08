@@ -25,6 +25,12 @@ ereignisse:
 - datum: '2026-11-16'
   was: Nationalratskommission SPK-N beantragt mit 14 zu 11 Stimmen ein obligatorisches Referendum
   quelle: https://www.parlament.ch/press-releases/Pages/mm-spk-n-2026-11-16.aspx
+- datum: '2026-12-07'
+  was: Nationalrat tritt mit 120 zu 70 Stimmen bei 5 Enthaltungen auf das Vertragspaket ein
+  quelle: https://ws.parlament.ch/odata.svc/Voting?$filter=Language%20eq%20'DE'%20and%20IdVote%20eq%2039178&$format=json
+- datum: '2026-12-07'
+  was: Ständerat lehnt das Stromabkommen in der Gesamtabstimmung mit 21 zu 19 Stimmen bei 5 Enthaltungen ab
+  quelle: https://www.cash.ch/news/standerat-lehnt-stromabkommen-mit-der-eu-ab-991051
 ---
 
 Das Paket mit der EU regelt, wie die Schweiz künftiges EU-Recht übernimmt und wer Streitfälle entscheidet. 9min verfolgt, wie SRF diese Fragen gewichtet: Marktzugang im Vordergrund, Souveränität und Kosten im Hintergrund.
