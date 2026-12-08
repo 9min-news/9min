@@ -437,6 +437,84 @@
     "register": null
   },
   {
+    "slug": "srf-laesst-eine-geplante-kuendigung-anschlag-nennen",
+    "title": "SRF lässt eine geplante Kündigung ‹Anschlag› nennen",
+    "date": "2026-12-08",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/srf-laesst-eine-geplante-kuendigung-anschlag-nennen.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Medienrecht"
+    ],
+    "themen": [
+      "Interessenkonflikt bei Berichterstattung über eigene Gattung",
+      "AfD-Wahl in Sachsen-Anhalt und Rundfunkvertrag",
+      "Neutralität öffentlich-rechtlicher Sender",
+      "Demokratische Legitimation von Minderheitsregierungen"
+    ],
+    "tags": [
+      "SRF",
+      "Echo der Zeit",
+      "AfD",
+      "Sachsen-Anhalt",
+      "Rundfunkvertrag",
+      "Interessenkonflikt",
+      "Wolfgang Schroeder",
+      "Neutralitätsgebot"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Politologe: «Das ist traurig und dramatisch für diese Republik»",
+    "kritisierter_autor": "Christina Scheidegger",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Selektion"
+    ],
+    "personen": [
+      "Ulrich Siegmund",
+      "Wolfgang Schroeder",
+      "Christina Scheidegger",
+      "Reiner Haseloff",
+      "Friedrich Merz",
+      "Thomas Kemmerich",
+      "Günter Baaske"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRG",
+      "AfD",
+      "SPD",
+      "CDU",
+      "BSW",
+      "MDR",
+      "Bundesverfassungsgericht",
+      "Verwaltungsgericht Köln",
+      "Landesverfassungsschutz",
+      "Grundwertekommission der SPD"
+    ],
+    "gesetze_vorlagen": [
+      "Medienstaatsvertrag",
+      "MDR-Staatsvertrag",
+      "Halbierungsinitiative",
+      "Landesverfassung Sachsen-Anhalt",
+      "Grundgesetz"
+    ],
+    "these": "SRF berichtet über einen Konflikt, der die eigene Gattung betrifft, überlässt das Urteil einem SPD-nahen Gast und verschweigt sowohl die eigene Betroffenheit als auch wesentliche Fakten zur Reichweite und Legitimität der geplanten Kündigung.",
+    "zusammenfassung": "9min.ch kritisiert einen SRF-Beitrag der Echo der Zeit vom 8.12.2026, in dem die bloss angekündigte Kündigung eines Rundfunkvertrags durch den ersten AfD-Ministerpräsidenten als «Anschlag» auf die Demokratie bezeichnet wird. Der Beitrag verschweigt, dass die Kündigung der Landtagszustimmung bedarf, frühestens 2028 wirkt und nur ein Land betrifft, und dass SRF selbst als öffentlich-rechtlicher Sender Partei ist. Der Gast Wolfgang Schroeder wird als Politologe vorgestellt, seine SPD-Bindung steht nur in der Personen-Box, und keine Gegenstimme wird gehört.",
+    "quelle_datum": "2026-12-08",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "srg-haushaltsabgabe",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "verbessern-was-der-nationalrat-nicht-aendern-kann",
     "title": "Verbessern, was der Nationalrat nicht ändern kann",
     "date": "2026-12-08",
