@@ -1,5 +1,80 @@
 [
   {
+    "slug": "das-bundesbudget-bei-dem-srf-nur-das-kleingeld-zaehlt",
+    "title": "Das Bundesbudget, bei dem SRF nur das Kleingeld zählt",
+    "date": "2026-12-08",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/das-bundesbudget-bei-dem-srf-nur-das-kleingeld-zaehlt.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "Bundesbudget 2027",
+      "Schuldenbremse",
+      "Haushaltsberichterstattung",
+      "Interessenkonflikt SRG",
+      "Asylkürzungen vs. Agrarsubventionen"
+    ],
+    "tags": [
+      "Budget",
+      "Schuldenbremse",
+      "Auslassung",
+      "Interessenkonflikt",
+      "Asymmetrie",
+      "Kassenzettel ohne Total",
+      "SRG-Eigenberichterstattung"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Ständerat sagt Ja zu Budget 2027 – Nationalrat wieder am Zug",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Asymmetrie",
+      "Interessenkonflikt"
+    ],
+    "personen": [
+      "Hurni",
+      "Mühlemann",
+      "Friedli",
+      "Juillard",
+      "Moser",
+      "Keller-Sutter"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRG",
+      "Bundesrat",
+      "Ständerat",
+      "Nationalrat",
+      "Finanzkommission",
+      "Verteidigungsdepartement",
+      "swissinfo.ch",
+      "UNFPA",
+      "SDA"
+    ],
+    "gesetze_vorlagen": [
+      "Bundesbudget 2027",
+      "Schuldenbremse",
+      "Entlastungspaket 27",
+      "Leistungsvereinbarung SRG 2027–2030"
+    ],
+    "these": "SRF meldet in vier Beiträgen zum Budget 2027 dutzende Einzelposten, lässt aber in keinem einzigen die Gesamtsumme, das Defizit und den Spielraum unter der Schuldenbremse weg und verzerrt so die Wahrnehmung des Haushalts massgeblich.",
+    "zusammenfassung": "9min.ch kritisiert, dass SRF in vier Online-Beiträgen zum Bundesbudget 2027 nie Einnahmen, Ausgaben, Defizit oder Spielraum unter der Schuldenbremse nennt, sondern nur Einzelposten auflistet. Zudem misst der Beitrag mit zweierlei Mass: Asylkürzungen werden beziffert, Agrarsubventionen erscheinen ohne Betrag und ohne Gegenstimme, die Pferdezucht bekommt eine Infobox. SRF übernimmt zudem einen Agenturtext über die Finanzierung des eigenen Unternehmens (SRG-Auslandsangebot), ohne den Interessenkonflikt offenzulegen.",
+    "quelle_datum": "2026-12-08",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M007",
+    "dossier": "bundesfinanzen",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "das-kinderverbot-das-von-allen-einen-altersnachweis-verlangt",
     "title": "Das Kinderverbot, das von allen einen Altersnachweis verlangt",
     "date": "2026-12-08",
@@ -245,6 +320,36 @@
     "register": null
   },
   {
+    "slug": "europakritisch-wie-die-schweiz-srfs-etikett-fuer-die-afd",
+    "title": "Europakritisch wie die Schweiz: SRFs Etikett für die AfD",
+    "date": "2026-12-08",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/europakritisch-wie-die-schweiz-srfs-etikett-fuer-die-afd.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [],
+    "themen": [],
+    "tags": [],
+    "kritisiertes_medium": "SRF 4 News",
+    "kritisierter_beitrag": "Die AfD, der Feueralarm und die Machtlosigkeit des Kanzlers",
+    "kritisierter_autor": "",
+    "kritik_typ": [],
+    "personen": [],
+    "institutionen": [],
+    "gesetze_vorlagen": [],
+    "these": "",
+    "zusammenfassung": "",
+    "quelle_datum": "2026-12-08",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 2,
+    "muster_id": "M017",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "koffer-glocken-ordnungsrufe-bei-srf-reicht-eine-bildlegende",
     "title": "Koffer, Glocken, Ordnungsrufe: Bei SRF reicht eine Bildlegende",
     "date": "2026-12-08",
@@ -322,7 +427,7 @@
     "these": "SRF rahmt die gestörte Ministerpräsidentenwahl in Sachsen-Anhalt als Kulisse und legt alle verfassungsrechtlichen Massstäbe nur an den AfD-Sieger an, während Ordnungswidrigkeiten der Gegenseite, die Hürden eines Verbotsverfahrens und das Gewissensmandat ausgeblendet werden.",
     "zusammenfassung": "Der Artikel analysiert die SRF-Berichterstattung zur Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt. Er kritisiert, dass SRF die Störung der geheimen Abstimmung durch Koffer-Lautsprecher und Glockengeläut auf eine Bildlegende reduziert, die Ordnungsrufe des Landtagspräsidenten verschweigt und die Koffer allein der Linkspartei zuschreibt, obwohl dpa beide Fraktionen nennt. Zudem wird bemängelt, dass SRF die Hürden eines Parteiverbotsverfahrens, die Geschichte gescheiterter NPD-Verfahren, die institutionelle Abhängigkeit des Verfassungsschutzes vom Innenministerium und den Druck auf das Gewissensmandat durch Fraktionsdisziplerwartungen nicht einordnet.",
     "quelle_datum": "2026-12-08",
-    "quelle_format": "Broadcast",
+    "quelle_format": "Online-Artikel",
     "quelle_sendung": "SRF 4 News",
     "quelle_redaktion": "SRF News",
     "kritik_schwere": 3,
