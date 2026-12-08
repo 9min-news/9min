@@ -22,6 +22,12 @@ ereignisse:
 - datum: '2026-11-29'
   was: Volk und Stände lehnen die Fairness-Initiative zur Ehepaarbesteuerung ab, 58,9 % Nein
   quelle: https://swissvotes.ch/vote/692.00
+- datum: '2026-12-03'
+  was: Nationalrat lehnt den Voranschlag 2027 mit 113 zu 65 Stimmen ab, SVP, SP und Grüne aus gegensätzlichen Gründen
+  quelle: https://www.srf.ch/news/schweiz/nein-zum-voranschlag-2027-nationalrat-kippt-bundesbudget-2027-staenderat-am-zug
+- datum: '2026-12-08'
+  was: Ständerat nimmt den Voranschlag 2027 mit 42 zu 0 Stimmen an, mit Mehrausgaben vor allem für Landwirtschaft und Armee
+  quelle: https://www.srf.ch/news/schweiz/ringen-ums-bundesbudget-2027-staenderat-sagt-ja-zu-budget-2027-nationalrat-wieder-am-zug
 ---
 
 Schuldenbremse, Entlastungspakete, Mehrwertsteuer und Individualbesteuerung: Wer zahlt, entscheidet selten mit. 9min verfolgt, wie SRF über Ausgaben, Steuern und Sparvorschläge berichtet.
