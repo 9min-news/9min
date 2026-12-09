@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import { getAllSlugs, getAllArticles } from '@/lib/content'
 import { getAllMuster } from '@/lib/muster'
 import { getAllDossiers } from '@/lib/dossiers'
+import { ausgabeIds } from '@/lib/tag'
 
 const BASE = 'https://9min.ch'
 
@@ -11,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: BASE, lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
+    { url: `${BASE}/tag`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
     { url: `${BASE}/medienkritik`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
     { url: `${BASE}/essays`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE}/muster`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
@@ -43,5 +45,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     }))
 
-  return [...staticRoutes, ...articleRoutes, ...musterRoutes, ...dossierRoutes]
+  const tagRoutes: MetadataRoute.Sitemap = ausgabeIds().map(datum => ({
+    url: `${BASE}/tag/${datum}`,
+    lastModified: new Date(`${datum}T12:00:00Z`),
+    changeFrequency: 'never',
+    priority: 0.6,
+  }))
+
+  return [...staticRoutes, ...articleRoutes, ...musterRoutes, ...dossierRoutes, ...tagRoutes]
 }

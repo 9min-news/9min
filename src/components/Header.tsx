@@ -13,6 +13,7 @@ function getCookie(name: string): string | null {
 }
 
 const NAV_LINKS = [
+  { href: '/tag', label: 'Der Tag' },
   { href: '/medienkritik', label: 'Medienkritik' },
   { href: '/muster', label: 'Muster' },
   { href: '/dossiers', label: 'Dossiers' },

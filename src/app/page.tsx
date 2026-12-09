@@ -11,6 +11,8 @@ import { loadMetadata } from '@/lib/metadata'
 import { getAllMuster } from '@/lib/muster'
 import { getAllDossiers } from '@/lib/dossiers'
 import { getRegister, figures } from '@/lib/register'
+import { latestAusgabe, ausgabeDatum } from '@/lib/tag'
+import { TagMeldung } from '@/components/TagMeldung'
 
 const TYPE_LABELS: Record<string, string> = {
   chronik: 'Chronik',
@@ -202,6 +204,8 @@ function MainPage() {
   const topMuster = recentMuster(30, 3)
   const laufend = getAllDossiers().filter(d => d.status === 'offen' && d.beitraege.length > 0).slice(0, 3)
   const rechenschaft = figures(getRegister())
+  const tag = latestAusgabe()
+  const tagTop = tag ? tag.rubriken.flatMap(r => r.meldungen).slice(0, 7) : []
 
   return (
     <>
@@ -248,6 +252,33 @@ function MainPage() {
             <span style={{ marginLeft: 'auto', fontSize: '11px', letterSpacing: '0.1em', opacity: 0.6 }}>⌘K</span>
           </Link>
         </div>
+
+        {/* Der Tag: the day's Swiss news, latest edition */}
+        {tag && tagTop.length > 0 && (
+          <section style={{ marginBottom: '56px' }}>
+            <p style={{
+              fontFamily: "'GT Sectra', Georgia, serif",
+              fontSize: '11px',
+              letterSpacing: '0.2em',
+              textTransform: 'uppercase',
+              color: '#D4A847',
+              margin: '0 0 6px',
+            }}>
+              Der Tag in der Schweiz
+            </p>
+            <p style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '13px', color: '#8A9C8A', margin: '0 0 8px' }}>
+              {ausgabeDatum(tag.datum)}
+            </p>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0, borderTop: '1px solid #E8E4DC' }}>
+              {tagTop.map(m => <TagMeldung key={m.link} m={m} kompakt />)}
+            </ul>
+            <p style={{ margin: '14px 0 0', fontFamily: "'GT Sectra', Georgia, serif", fontSize: '13px' }}>
+              <Link href={`/tag/${tag.datum}`} style={{ color: '#1A2E1A', textUnderlineOffset: '3px' }}>
+                Alle {tag.anzahl} Meldungen →
+              </Link>
+            </p>
+          </section>
+        )}
 
         {/* Featured latest */}
         {featured && (

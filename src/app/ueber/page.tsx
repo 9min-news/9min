@@ -215,6 +215,21 @@ export default function UeberPage() {
             einem Werkzeug eine Täuschung. Das ist nicht die Methode von 9min.
           </p>
 
+          <h2 id="der-tag">Der Tag</h2>
+          <p>
+            «Der Tag» fasst die wichtigsten Nachrichten der letzten 24 Stunden zusammen: zuerst die Schweiz, dazu
+            Wirtschaft und was international für die Schweiz zählt. Ausgewählt wird nach Gewicht: was viele Menschen
+            bindet, öffentliches Geld bewegt oder Recht setzt. Promis, Unfälle und Einzelkriminalität bleiben draussen.
+            Die Schlagzeilen und Zusammenfassungen sind eigene, sachlich formuliert und ohne Wertung; jede Meldung
+            verlinkt auf das Original. Ein Programm schlägt die Auswahl vor und prüft die Quellen, ein Mensch
+            entscheidet, was erscheint.
+          </p>
+          <p>
+            «bei SRF nicht gefunden» steht nur, wenn mindestens vier Medien eine Geschichte brachten, keine
+            Schlagzeile der SRF-Newsfeeds passte und eine Suche auf srf.ch über drei Tage nichts fand. Das ist ein
+            Hinweis, kein Befund: Radio- und TV-Beiträge sieht die Suche nicht.
+          </p>
+
           <h2>Kontakt</h2>
           <p>
             <a href="mailto:hello@9min.ch">hello@9min.ch</a>

@@ -84,8 +84,8 @@ export interface Article {
   content: string
 }
 
-// Muster have their own route (/muster/…); docs are internal notes. Neither is an article at /<slug>.
-const NON_ARTICLE_DIRS = ['muster', 'docs']
+// Muster have their own route (/muster/…), «Der Tag» too (/tag/…); docs are internal notes. None is an article at /<slug>.
+const NON_ARTICLE_DIRS = ['muster', 'docs', 'tag']
 
 function getAllMarkdownFiles(): Array<{ filePath: string; slug: string }> {
   if (!fs.existsSync(CONTENT_DIR)) return []
