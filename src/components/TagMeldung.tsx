@@ -3,7 +3,11 @@ import type { Meldung } from '@/lib/tag'
 
 const serif = "'GT Sectra', Georgia, serif"
 
-/** One story of «Der Tag»: headline (links to the outlet), 1–2 sentences, grey context line, other outlets. */
+function Abo() {
+  return <span title="Hinter einer Bezahlschranke" style={{ marginLeft: '5px', fontSize: '10px', letterSpacing: '0.05em', color: '#A8B4A8', textTransform: 'uppercase' }}>Abo</span>
+}
+
+/** One story of «Der Tag»: headline (links to the outlet), 1–2 sentences, grey context line, other outlets folded under «Weitere Quellen». */
 export function TagMeldung({ m, kompakt = false }: { m: Meldung; kompakt?: boolean }) {
   return (
     <li style={{ borderBottom: '1px solid #E8E4DC', padding: kompakt ? '14px 0' : '18px 0' }}>
@@ -33,12 +37,7 @@ export function TagMeldung({ m, kompakt = false }: { m: Meldung; kompakt?: boole
       )}
       <p style={{ fontFamily: serif, fontSize: '12px', color: '#8A9C8A', margin: '6px 0 0', lineHeight: 1.6 }}>
         <a href={m.link} target="_blank" rel="noopener noreferrer" style={{ color: '#5A6B5A' }}>{m.source}</a>
-        {!kompakt && (m.auch ?? []).map(a => (
-          <span key={a.link}>
-            {' · '}
-            <a href={a.link} target="_blank" rel="noopener noreferrer" style={{ color: '#8A9C8A' }}>{a.source}</a>
-          </span>
-        ))}
+        {m.abo && <Abo />}
         {kompakt && (m.auch?.length ?? 0) > 0 && <> · +{m.auch!.length} weitere</>}
         {m.srf_fehlt && (
           <>
@@ -47,6 +46,19 @@ export function TagMeldung({ m, kompakt = false }: { m: Meldung; kompakt?: boole
           </>
         )}
       </p>
+      {!kompakt && (m.auch?.length ?? 0) > 0 && (
+        <details style={{ fontFamily: serif, fontSize: '12px', color: '#8A9C8A', margin: '4px 0 0', lineHeight: 1.6 }}>
+          <summary style={{ cursor: 'pointer', color: '#5A6B5A' }}>Weitere Quellen ({m.auch!.length})</summary>
+          <ul style={{ listStyle: 'none', padding: 0, margin: '4px 0 0 14px' }}>
+            {m.auch!.map(a => (
+              <li key={a.link}>
+                <a href={a.link} target="_blank" rel="noopener noreferrer" style={{ color: '#5A6B5A' }}>{a.source}</a>
+                {a.abo && <Abo />}
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
     </li>
   )
 }

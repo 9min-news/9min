@@ -8,12 +8,14 @@ import matter from 'gray-matter'
 export interface Link {
   source: string
   link: string
+  abo?: boolean         // paywalled outlet (tag.yaml paywall)
 }
 
 export interface Meldung {
   headline: string
   link: string
   source: string
+  abo?: boolean
   text?: string
   text_source?: string
   kontext?: string

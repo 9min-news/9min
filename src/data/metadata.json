@@ -1,5 +1,153 @@
 [
   {
+    "slug": "132-stimmen-aber-bei-srf-nur-der-nicht-aeschi",
+    "title": "132 Stimmen, aber bei SRF nur der Nicht-Aeschi",
+    "date": "2026-12-10",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/132-stimmen-aber-bei-srf-nur-der-nicht-aeschi.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Abstimmungen"
+    ],
+    "themen": [
+      "Bundesratswahl 2026",
+      "Konkordanzprinzip in der Berichterstattung",
+      "Asymmetrische Parteienbehandlung",
+      "Stimmenzahlen und Wahlanalyse"
+    ],
+    "tags": [
+      "Bundesratswahl",
+      "Marco Chiesa",
+      "Thomas Aeschi",
+      "SRF-Analyse",
+      "Konkordanz",
+      "Stimmenzahlen",
+      "Parteienasymmetrie",
+      "Wahlberichterstattung"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Chiesa – gewählt, weil er nicht Thomas Aeschi heisst",
+    "kritisierter_autor": "Dominik Meier",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Thomas Aeschi",
+      "Marco Chiesa",
+      "Dominik Meier",
+      "Doris Kleck",
+      "Adrian Vatter",
+      "Tamara Funiciello",
+      "Manuel Imhasly",
+      "Marianne Binder",
+      "Romaine Morard",
+      "Daniel Jositsch",
+      "Markus Föhn",
+      "Amaudruz",
+      "Graber",
+      "Schnegg",
+      "Klopfenstein Broggini"
+    ],
+    "institutionen": [
+      "SRF",
+      "SVP",
+      "SP",
+      "Bundesversammlung",
+      "Aussenpolitische Kommission",
+      "Stadtregierung Lugano",
+      "CH-Media",
+      "Watson",
+      "blue News",
+      "Le Temps",
+      "Weltwoche"
+    ],
+    "gesetze_vorlagen": [],
+    "these": "SRF rahmt die ordentliche Wahl eines offiziellen SVP-Kandidaten mit 132 Stimmen als Zufall und Abstimmung gegen Aeschi, lässt zentrale Stimmenzahlen und Kontext weg und behandelt die SVP asymmetrisch gegenüber der SP.",
+    "zusammenfassung": "Die 9min-Analyse zeigt, dass die SRF-Analyse zur Bundesratswahl Chiesas keine der konkreten Stimmenzahlen nennt, seine Kandidatur seit Oktober ausblendet und einen unbelegten «Ruf» ohne Absender als Faktum präsentiert. Gleichzeitig wird die SVP-Wahl als «Drama» und «Chaos» erzählt, während eine vergleichbare SP-Wahl 2023 als «schöne Rede» und «fast ohne Zwischenfälle» beschrieben wurde. Das ordentliche Konkordanzverfahren wird als Betriebsunfall gerahmt statt als funktionierendes Verfahren dargestellt.",
+    "quelle_datum": "2026-12-09",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "weniger-wasser-mehr-gas-srf-findet-das-erstaunlich",
+    "title": "Weniger Wasser, mehr Gas: SRF findet das erstaunlich",
+    "date": "2026-12-10",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/weniger-wasser-mehr-gas-srf-findet-das-erstaunlich.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Klima/Energie"
+    ],
+    "themen": [
+      "Stromversorgung und CO2-Emissionen",
+      "Axpo-Bilanz und Wasserkraft",
+      "AKW-Neubauverbot-Abstimmung",
+      "Medien-Framing von Unternehmensbilanzen"
+    ],
+    "tags": [
+      "Axpo",
+      "CO2-Emissionen",
+      "Wasserkraft",
+      "Gaskraftwerke",
+      "Trockenheit",
+      "Kernkraft",
+      "Abstimmung 2027",
+      "doppelte Buchung"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Axpo verdient weniger und stösst mehr CO₂ aus",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Brand"
+    ],
+    "institutionen": [
+      "SRF",
+      "Axpo",
+      "Terna",
+      "MeteoSchweiz",
+      "Bundesamt für Energie",
+      "Keystone-SDA",
+      "Aargauer Zeitung",
+      "Watson",
+      "Europäische Umweltagentur",
+      "Urbasolar"
+    ],
+    "gesetze_vorlagen": [
+      "Gegenvorschlag zur Blackout-Initiative",
+      "AKW-Neubauverbot"
+    ],
+    "these": "SRF trennt eine einzige Ursache – ein trockenes Jahr – in Gewinnverlust und Emissionsanstieg und rahmt die Differenz als moralischen Widerspruch, während wesentliche Kostenfaktoren und der bevorstehende Abstimmungskontext verschwiegen werden.",
+    "zusammenfassung": "9min.ch analysiert einen SRF-Rendez-vous-Beitrag zur Axpo-Halbjahresbilanz und kritisiert eine «doppelte Buchung»: SRF buche Trockenheit einmal als Schaden für Axpo, einmal als Schuld von Axpo, und rahme die Differenz als Erstaunen. Wesentliche Posten wie Gösgen-Verzögerung (150 Mio.), Wertberichtigungen auf Beznau (213 Mio.) und Solar-Abschreibungen (89 Mio.) fehlen im Fliesstext. Der Kontext der Abstimmung vom 28. Februar 2027 über das AKW-Neubauverbot und die kantonale Eigentümerstruktur der Axpo werden ebenfalls ausgeblendet.",
+    "quelle_datum": "2026-12-09",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M006",
+    "dossier": "klima-energie",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "die-erste-afd-regierung-vorgestellt-nur-ueber-vorwuerfe",
     "title": "Die erste AfD-Regierung, vorgestellt nur über Vorwürfe",
     "date": "2026-12-09",
