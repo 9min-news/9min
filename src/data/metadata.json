@@ -80,6 +80,81 @@
     "register": null
   },
   {
+    "slug": "die-fanarbeit-zaehlt-ihre-gespraeche-die-sprayereien-zaehlt-niemand",
+    "title": "Die Fanarbeit zählt ihre Gespräche, die Sprayereien zählt niemand",
+    "date": "2026-12-10",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-fanarbeit-zaehlt-ihre-gespraeche-die-sprayereien-zaehlt-niemand.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "Statistische Manipulation in der Berichterstattung",
+      "Öffentliche Finanzierung der Fanarbeit",
+      "Gewaltprävention und Erfolgskontrolle",
+      "Interessenkonflikt in der Quellenwahl",
+      "Selektive Berichterstattung über Fanprobleme"
+    ],
+    "tags": [
+      "SRF",
+      "Fanarbeit",
+      "FCZ",
+      "Statistik",
+      "Beratungen",
+      "Gewaltprävention",
+      "Steuerfinanzierung",
+      "Interessenkonflikt"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Warum immer mehr Fans professionelle Unterstützung brauchen",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Interessenkonflikt"
+    ],
+    "personen": [
+      "Moritz Bögli",
+      "Raphael Golta",
+      "Ronny Siev"
+    ],
+    "institutionen": [
+      "SRF",
+      "FCZ",
+      "Stadt Zürich",
+      "Kanton Zürich",
+      "Gemeinderat Zürich",
+      "Stadtrat Zürich",
+      "Stadtpolizei Zürich",
+      "Verwaltungsgericht",
+      "Pro Juventute",
+      "Sucht Schweiz",
+      "NZZ",
+      "Nau.ch"
+    ],
+    "gesetze_vorlagen": [
+      "Postulat zur verursachergerechten Einforderung der Sprayereikosten",
+      "Folgepostulat zur Kostenerfassung",
+      "Beteiligung an den Sicherheitskosten",
+      "Erhöhung des städtischen Beitrags zur Fanarbeit"
+    ],
+    "these": "SRF präsentiert die Selbstzählung eines zu 72 Prozent öffentlich finanzierten Anbieters als wachsende Not der Fans, lässt die gleich grosse Gewaltkategorie und die Kosten der Allgemeinheit weg und verschweigt den Interessenkonflikt eines zitierten Gemeinderats.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Beitrag, der eine 50-Prozent-Steigerung von Fanberatungen als wachsenden Bedarf rahmt. Die Prüfung zeigt, dass die Zahl nur im Vergleich mit unstrukturierten Gesprächen stimmt, gegenüber allen Kontakten 5 Prozent beträgt, und dass die zweite Bilanz der Südkurve – Polizeikosten, Reinigungsrechnungen, drei Ratsentscheide – fehlt. Der Beitrag verschweigt, dass der zitierte Gemeinderat Bögli die Vorlage selbst vertreten hat, und zitiert Studien zu Altersgruppen, die in der Beratung kaum vorkommen.",
+    "quelle_datum": "2026-12-08",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "Regionaljournal Zürich Schaffhausen",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M008",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "weniger-wasser-mehr-gas-srf-findet-das-erstaunlich",
     "title": "Weniger Wasser, mehr Gas: SRF findet das erstaunlich",
     "date": "2026-12-10",
