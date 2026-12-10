@@ -155,6 +155,79 @@
     "register": null
   },
   {
+    "slug": "frederiksen-lehnt-den-austausch-ab-srf-hoert-ein-bekenntnis",
+    "title": "Frederiksen lehnt den ‹Austausch› ab, SRF hört ein Bekenntnis",
+    "date": "2026-12-10",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/frederiksen-lehnt-den-austausch-ab-srf-hoert-ein-bekenntnis.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Migration",
+      "Medienrecht"
+    ],
+    "themen": [
+      "Bevölkerungsaustausch-Begriff und Verschwörungstheorie-Definition",
+      "Dänische Migrationspolitik unter Frederiksen",
+      "SRF-Berichterstattung und RTVG-Vorgaben",
+      "Schweizer Migrationsrecht im Vergleich"
+    ],
+    "tags": [
+      "Bevölkerungsaustausch",
+      "Mette Frederiksen",
+      "Echo der Zeit",
+      "Framing",
+      "Verschwörungstheorie",
+      "Dänemark",
+      "Migrationspolitik",
+      "Ausschaffungsinitiative"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Premier Mette Frederiksen warnt vor ‹grossem Bevölkerungstausch›",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Fehlinformation"
+    ],
+    "personen": [
+      "Mette Frederiksen",
+      "Lars Løkke Rasmussen",
+      "Renaud Camus"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRG",
+      "DR",
+      "TV 2",
+      "Altinget",
+      "UNO",
+      "Bundeszentrale für politische Bildung",
+      "lex.dk",
+      "Alternativet",
+      "Bundesrat"
+    ],
+    "gesetze_vorlagen": [
+      "Radio- und Fernsehgesetz",
+      "Art. 66a StGB",
+      "Art. 58a Ausländergesetz",
+      "Ausschaffungsinitiative",
+      "Durchsetzungsinitiative"
+    ],
+    "these": "SRF rahmt Frederiksens Ablehnung eines Bevölkerungsaustauschs als Verschwörungstheorie-Bekenntnis, indem es eine enge Definition mit weiter Anwendung kombiniert, Zitate zuspitzt, Klarstellungen auslässt und einen Kommentar ohne Kennzeichnung in Nachrichtenstimme ausgibt.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert den SRF-Beitrag über Mette Frederiksen, weil er deren Ablehnung eines «Bevölkerungsaustauschs» als Warnung vor ebendiesem rahmt, eine enge Verschwörungsdefinition weit anwendet, das Wort «verwässert» erfährt, das im Original nicht steht, eine Klarstellung von Lars Løkke Rasmussen zur Rüge umdeutet, den Facebook-Post vom 24. November mit dem Satz «Viele Menschen sind dazugekommen. Und das ist gut.» auslässt und einen kommentierenden Schlusssatz ohne Kennzeichnung ausgibt. Der Schweizer Vergleich zur Ausschaffungsinitiative und Art. 66a StGB wird nicht gezogen.",
+    "quelle_datum": "2026-12-10",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M017",
+    "dossier": "zuwanderung",
+    "gesamt": 3,
+    "register": null
+  },
+  {
     "slug": "weniger-wasser-mehr-gas-srf-findet-das-erstaunlich",
     "title": "Weniger Wasser, mehr Gas: SRF findet das erstaunlich",
     "date": "2026-12-10",
