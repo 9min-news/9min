@@ -1,5 +1,156 @@
 [
   {
+    "slug": "bargeld-mit-obergrenze-der-digitale-euro-in-ezb-worten",
+    "title": "Bargeld mit Obergrenze: Der digitale Euro in EZB-Worten",
+    "date": "2026-12-11",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/bargeld-mit-obergrenze-der-digitale-euro-in-ezb-worten.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "Digitaler Euro",
+      "Bargelddefinition",
+      "EZB-Kommunikation",
+      "Zentralbankgeld",
+      "Zahlungsverkehr"
+    ],
+    "tags": [
+      "digitaler Euro",
+      "Bargeld",
+      "EZB",
+      "Obergrenze",
+      "Framing",
+      "Auslassung",
+      "Zentralbankgeld",
+      "Haltelimit"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Digitaler Euro rückt näher: Wie funktioniert die Idee?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Christine Lagarde",
+      "Piero Cipollone",
+      "Fernando Navarrete",
+      "Thomas Hirsch"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRF 3 Wirtschaft",
+      "SRF News",
+      "EZB",
+      "Europaparlament",
+      "SNB",
+      "EDPB",
+      "EDPS",
+      "PwC",
+      "EBF",
+      "EACB",
+      "ESBG",
+      "Sparkassenverband Rheinland-Pfalz",
+      "Süddeutsche Zeitung"
+    ],
+    "gesetze_vorlagen": [
+      "Verhandlungsmandat digitaler Euro",
+      "Bargeldversorgung (Gegenentwurf)",
+      "Bargeld ist Freiheit (Initiative)"
+    ],
+    "these": "SRF übernimmt das EZB-Etikett «digitale Form von Bargeld» unkritisch als Definition und lässt die Obergrenze, die Händlerpflicht und den Schweizer Vergleichskontext weg, obwohl die eigenen Fakten und die Agenturmeldung desselben Hauses das Etikett widerlegen.",
+    "zusammenfassung": "Der Artikel kritisiert ein SRF-Erklärstück zum digitalen Euro, das die Selbstbeschreibung der EZB als «digitale Form von Bargeld» übernimmt, ohne die wesentlichen Abweichungen zu prüfen: Kontopflicht, Bankeneinsicht und eine Haltelimit von rund 3000 Euro. Die Obergrenze fehlt im Erklärstück vollständig, obwohl die Agenturmeldung desselben Senders am selben Tag sie nennt. Zudem wird nur ein EZB-Direktor zitiert, der Schweizer Bezug zur SNB und zur Bargeld-Abstimmung vom 8. März 2026 fehlt, und die Kosten bei Banken und Händlern werden nicht thematisiert.",
+    "quelle_datum": "2026-12-10",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "",
+    "quelle_redaktion": "SRF 3 Wirtschaft",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "geld-snb",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "srf-rechnet-windraeder-hoch-und-laesst-die-rechnung-weg",
+    "title": "SRF rechnet Windräder hoch und lässt die Rechnung weg",
+    "date": "2026-12-11",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/srf-rechnet-windraeder-hoch-und-laesst-die-rechnung-weg.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Klima/Energie",
+      "Demokratie"
+    ],
+    "themen": [
+      "Windkraftpotenzial ohne Kostentransparenz",
+      "Volksinitiativen ohne Gegnerstimme",
+      "Netzzuschlag als verdeckte Finanzierung",
+      "ETH-Modellrechnung als Programm"
+    ],
+    "tags": [
+      "Windkraft",
+      "SRF Einstein",
+      "Netzzuschlag",
+      "Subventionen",
+      "Volksinitiativen",
+      "Winterstromlücke",
+      "Kostenverschweigung",
+      "ETH-Studie"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Albert Rösti, die Winterstromlücke – und der Wind",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Albert Rösti",
+      "Isabelle Stadelmann-Steffen",
+      "Giovanni Sansavini",
+      "Cédric Aubert",
+      "Marc Reusser"
+    ],
+    "institutionen": [
+      "SRF",
+      "ETH",
+      "Axpo",
+      "BKW",
+      "BFE",
+      "Pronovo",
+      "PSI",
+      "Bundesrat",
+      "E-Control",
+      "Nationalrat",
+      "Freie Landschaft Schweiz"
+    ],
+    "gesetze_vorlagen": [
+      "Energieverordnung",
+      "RTVG",
+      "Gemeindeschutz-Initiative"
+    ],
+    "these": "SRF behandelt Windkraft als Planungsaufgabe ohne Preis und ohne Gegner, indem es Potenzialzahlen ohne Kostentransparenz präsentiert und die Initiativgegner nicht zu Wort kommen lässt.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert den SRF-Einstein-Beitrag zur Windkraft, weil er das Potenzial in Terawattstunden darstelle, ohne Subventionen, Netzzuschlag und Vergütungszusagen zu erwähnen. Die Gegner zweier Volksinitiativen kämen im abgabefinanzierten Beitrag nicht zu Wort, obwohl ihre Anliegen zur Abstimmung stehen. Der Beitrag rahme die Lücke zur Wirklichkeit als Akzeptanzproblem statt als Preisfrage und präsentiere eine Bilanz ohne Aufwandseite.",
+    "quelle_datum": "2026-12-10",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Einstein",
+    "quelle_redaktion": "SRF Wissen",
+    "kritik_schwere": 3,
+    "muster_id": "M010",
+    "dossier": "klima-energie",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "132-stimmen-aber-bei-srf-nur-der-nicht-aeschi",
     "title": "132 Stimmen, aber bei SRF nur der Nicht-Aeschi",
     "date": "2026-12-10",
