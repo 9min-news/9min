@@ -28,26 +28,26 @@ export function TagMeldung({ m, kompakt = false }: { m: Meldung; kompakt?: boole
         </p>
       )}
       {!kompakt && m.kontext && (
-        <p style={{ fontFamily: serif, fontSize: '13px', lineHeight: 1.55, color: '#8A9C8A', margin: '6px 0 0' }}>
+        <p style={{ fontFamily: serif, fontSize: '14px', lineHeight: 1.55, color: '#5F6F5F', margin: '6px 0 0' }}>
           {m.kontext}
           {m.kontext_source && (
-            <> <a href={m.kontext_source} target="_blank" rel="noopener noreferrer" style={{ color: '#8A9C8A' }}>Quelle</a></>
+            <> <a href={m.kontext_source} target="_blank" rel="noopener noreferrer" style={{ color: '#5F6F5F' }}>Quelle</a></>
           )}
         </p>
       )}
-      <p style={{ fontFamily: serif, fontSize: '12px', color: '#8A9C8A', margin: '6px 0 0', lineHeight: 1.6 }}>
+      <p style={{ fontFamily: serif, fontSize: '13px', color: '#5F6F5F', margin: '6px 0 0', lineHeight: 1.6 }}>
         <a href={m.link} target="_blank" rel="noopener noreferrer" style={{ color: '#5A6B5A' }}>{m.source}</a>
         {m.abo && <Abo />}
         {kompakt && (m.auch?.length ?? 0) > 0 && <> · +{m.auch!.length} weitere</>}
         {m.srf_fehlt && (
           <>
             {' · '}
-            <Link href="/ueber#der-tag" style={{ color: '#8A9C8A', fontStyle: 'italic' }}>bei SRF nicht gefunden</Link>
+            <Link href="/ueber#der-tag" style={{ color: '#5F6F5F', fontStyle: 'italic' }}>bei SRF nicht gefunden</Link>
           </>
         )}
       </p>
       {!kompakt && (m.auch?.length ?? 0) > 0 && (
-        <details style={{ fontFamily: serif, fontSize: '12px', color: '#8A9C8A', margin: '4px 0 0', lineHeight: 1.6 }}>
+        <details style={{ fontFamily: serif, fontSize: '13px', color: '#5F6F5F', margin: '4px 0 0', lineHeight: 1.6 }}>
           <summary style={{ cursor: 'pointer', color: '#5A6B5A' }}>Weitere Quellen ({m.auch!.length})</summary>
           <ul style={{ listStyle: 'none', padding: 0, margin: '4px 0 0 14px' }}>
             {m.auch!.map(a => (

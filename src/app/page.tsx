@@ -211,68 +211,28 @@ function MainPage() {
     <>
       <Header />
 
-      <main style={{ maxWidth: '680px', margin: '0 auto', padding: '0 20px' }}>
-
-        {/* Hero tagline + search */}
-        <div style={{ padding: '56px 0 48px', textAlign: 'center' }}>
-          <p style={{
-            fontFamily: "'GT Sectra', Georgia, serif",
-            fontStyle: 'italic',
-            fontSize: 'clamp(17px, 3vw, 21px)',
-            color: '#4A5C4A',
-            margin: '0 0 36px',
-            lineHeight: 1.5,
-          }}>
-            Die Abwesenheit ist die Nachricht.
-          </p>
-          <Link
-            href="/suche"
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '10px',
-              padding: '11px 20px',
-              border: '1px solid #D4D0C8',
-              borderRadius: '2px',
-              fontFamily: "'GT Sectra', Georgia, serif",
-              fontSize: '14px',
-              color: '#8A9C8A',
-              textDecoration: 'none',
-              transition: 'border-color 150ms ease',
-              minWidth: '260px',
-              justifyContent: 'flex-start',
-            }}
-            className="search-trigger"
-          >
-            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <circle cx="6.5" cy="6.5" r="5" stroke="currentColor" strokeWidth="1.5"/>
-              <path d="M10.5 10.5L14 14" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
-            </svg>
-            Suchen…
-            <span style={{ marginLeft: 'auto', fontSize: '11px', letterSpacing: '0.1em', opacity: 0.6 }}>⌘K</span>
-          </Link>
-        </div>
+      <main style={{ maxWidth: '680px', margin: '0 auto', padding: '48px 20px 0' }}>
 
         {/* Der Tag: the day's Swiss news, latest edition */}
         {tag && tagTop.length > 0 && (
           <section style={{ marginBottom: '56px' }}>
             <p style={{
               fontFamily: "'GT Sectra', Georgia, serif",
-              fontSize: '11px',
+              fontSize: '12px',
               letterSpacing: '0.2em',
               textTransform: 'uppercase',
-              color: '#D4A847',
+              color: '#8C6D1F',
               margin: '0 0 6px',
             }}>
               Der Tag in der Schweiz
             </p>
-            <p style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '13px', color: '#8A9C8A', margin: '0 0 8px' }}>
+            <p style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '14px', color: '#5F6F5F', margin: '0 0 8px' }}>
               {ausgabeDatum(tag.datum)}
             </p>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0, borderTop: '1px solid #E8E4DC' }}>
               {tagTop.map(m => <TagMeldung key={m.link} m={m} kompakt />)}
             </ul>
-            <p style={{ margin: '14px 0 0', fontFamily: "'GT Sectra', Georgia, serif", fontSize: '13px' }}>
+            <p style={{ margin: '14px 0 0', fontFamily: "'GT Sectra', Georgia, serif", fontSize: '14px' }}>
               <Link href={`/tag/${tag.datum}`} style={{ color: '#1A2E1A', textUnderlineOffset: '3px' }}>
                 Alle {tag.anzahl} Meldungen →
               </Link>
@@ -288,10 +248,10 @@ function MainPage() {
                 <span style={{
                   display: 'block',
                   fontFamily: "'GT Sectra', Georgia, serif",
-                  fontSize: '11px',
+                  fontSize: '12px',
                   letterSpacing: '0.2em',
                   textTransform: 'uppercase',
-                  color: featured.type === 'medienkritik' ? '#4A5C4A' : '#D4A847',
+                  color: featured.type === 'medienkritik' ? '#4A5C4A' : '#8C6D1F',
                   marginBottom: '10px',
                 }}>
                   {TYPE_LABELS[featured.type] ?? featured.type}
@@ -308,8 +268,8 @@ function MainPage() {
                 </h1>
                 <time dateTime={featured.frontmatter.date} style={{
                   fontFamily: "'GT Sectra', Georgia, serif",
-                  fontSize: '13px',
-                  color: '#8A9C8A',
+                  fontSize: '14px',
+                  color: '#5F6F5F',
                   display: 'block',
                   marginBottom: '16px',
                 }}>
@@ -336,10 +296,10 @@ function MainPage() {
           <section style={{ marginBottom: '56px' }}>
             <p style={{
               fontFamily: "'GT Sectra', Georgia, serif",
-              fontSize: '11px',
+              fontSize: '12px',
               letterSpacing: '0.2em',
               textTransform: 'uppercase',
-              color: '#D4A847',
+              color: '#8C6D1F',
               margin: '0 0 20px',
             }}>
               Häufigste Muster, letzte 30 Tage
@@ -362,11 +322,11 @@ function MainPage() {
                       <span style={{ display: 'block', fontFamily: "'GT Sectra Display', Georgia, serif", fontSize: '16px', color: '#1A2E1A', lineHeight: 1.3 }}>
                         {muster.title}
                       </span>
-                      <span style={{ display: 'block', fontFamily: "'GT Sectra', Georgia, serif", fontStyle: 'italic', fontSize: '13px', color: '#5A6B5A', lineHeight: 1.4, marginTop: '3px' }}>
+                      <span style={{ display: 'block', fontFamily: "'GT Sectra', Georgia, serif", fontStyle: 'italic', fontSize: '14px', color: '#5A6B5A', lineHeight: 1.4, marginTop: '3px' }}>
                         {muster.subtitle}
                       </span>
                     </span>
-                    <span style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '12px', color: '#8A9C8A', whiteSpace: 'nowrap', flexShrink: 0 }}>
+                    <span style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '13px', color: '#5F6F5F', whiteSpace: 'nowrap', flexShrink: 0 }}>
                       {count}×
                     </span>
                   </Link>
@@ -374,7 +334,7 @@ function MainPage() {
               ))}
             </ul>
             <p style={{ margin: '14px 0 0' }}>
-              <Link href="/muster" style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '13px', color: '#1A2E1A', textUnderlineOffset: '3px' }}>
+              <Link href="/muster" style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '14px', color: '#1A2E1A', textUnderlineOffset: '3px' }}>
                 Alle Muster →
               </Link>
             </p>
@@ -386,10 +346,10 @@ function MainPage() {
           <section style={{ marginBottom: '56px' }}>
             <p style={{
               fontFamily: "'GT Sectra', Georgia, serif",
-              fontSize: '11px',
+              fontSize: '12px',
               letterSpacing: '0.2em',
               textTransform: 'uppercase',
-              color: '#D4A847',
+              color: '#8C6D1F',
               margin: '0 0 20px',
             }}>
               Laufende Dossiers
@@ -412,18 +372,18 @@ function MainPage() {
                       <span style={{ display: 'block', fontFamily: "'GT Sectra Display', Georgia, serif", fontSize: '16px', color: '#1A2E1A', lineHeight: 1.3 }}>
                         {d.title}
                       </span>
-                      <span style={{ display: 'block', fontFamily: "'GT Sectra', Georgia, serif", fontStyle: 'italic', fontSize: '13px', color: '#5A6B5A', lineHeight: 1.4, marginTop: '3px' }}>
+                      <span style={{ display: 'block', fontFamily: "'GT Sectra', Georgia, serif", fontStyle: 'italic', fontSize: '14px', color: '#5A6B5A', lineHeight: 1.4, marginTop: '3px' }}>
                         {d.frage}
                       </span>
                     </span>
-                    <span style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '12px', color: '#8A9C8A', whiteSpace: 'nowrap', flexShrink: 0 }}>
+                    <span style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '13px', color: '#5F6F5F', whiteSpace: 'nowrap', flexShrink: 0 }}>
                       {d.beitraege.length}
                     </span>
                   </Link>
                 </li>
               ))}
             </ul>
-            <p style={{ margin: '14px 0 0', fontFamily: "'GT Sectra', Georgia, serif", fontSize: '13px', color: '#5A6B5A', lineHeight: 1.6 }}>
+            <p style={{ margin: '14px 0 0', fontFamily: "'GT Sectra', Georgia, serif", fontSize: '14px', color: '#5A6B5A', lineHeight: 1.6 }}>
               <Link href="/dossiers" style={{ color: '#1A2E1A', textUnderlineOffset: '3px' }}>
                 Alle Dossiers →
               </Link>
@@ -443,10 +403,10 @@ function MainPage() {
           <section style={{ marginBottom: '56px' }}>
             <p style={{
               fontFamily: "'GT Sectra', Georgia, serif",
-              fontSize: '11px',
+              fontSize: '12px',
               letterSpacing: '0.2em',
               textTransform: 'uppercase',
-              color: '#D4A847',
+              color: '#8C6D1F',
               margin: '0 0 20px',
             }}>
               Zum Einstieg
@@ -473,7 +433,7 @@ function MainPage() {
                     }}>
                       {a.frontmatter.title}
                     </span>
-                    <time style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '12px', color: '#8A9C8A', whiteSpace: 'nowrap', flexShrink: 0 }}>
+                    <time style={{ fontFamily: "'GT Sectra', Georgia, serif", fontSize: '13px', color: '#5F6F5F', whiteSpace: 'nowrap', flexShrink: 0 }}>
                       {formatDate(a.frontmatter.date)}
                     </time>
                   </Link>
@@ -488,10 +448,10 @@ function MainPage() {
           <section style={{ marginBottom: '80px' }}>
             <p style={{
               fontFamily: "'GT Sectra', Georgia, serif",
-              fontSize: '11px',
+              fontSize: '12px',
               letterSpacing: '0.2em',
               textTransform: 'uppercase',
-              color: '#8A9C8A',
+              color: '#5F6F5F',
               margin: '0 0 20px',
             }}>
               Zuletzt erschienen
@@ -506,8 +466,8 @@ function MainPage() {
             <div style={{ marginTop: '36px', textAlign: 'center' }}>
               <Link href="/medienkritik" style={{
                 fontFamily: "'GT Sectra', Georgia, serif",
-                fontSize: '13px',
-                color: '#8A9C8A',
+                fontSize: '14px',
+                color: '#5F6F5F',
                 textDecoration: 'none',
                 letterSpacing: '0.05em',
               }}>
