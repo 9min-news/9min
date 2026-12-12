@@ -1,5 +1,223 @@
 [
   {
+    "slug": "die-rentenluecke-die-in-der-ahv-nicht-auftaucht",
+    "title": "Die Rentenlücke, die in der AHV nicht auftaucht",
+    "date": "2026-12-12",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-rentenluecke-die-in-der-ahv-nicht-auftaucht.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Rentenlücke zwischen Geschlechtern",
+      "AHV vs. berufliche Vorsorge",
+      "Interessenkonflikt in der Berichterstattung",
+      "Geschlechtergleichstellung im Vorsorgesystem"
+    ],
+    "tags": [
+      "Rentenlücke",
+      "AHV",
+      "berufliche Vorsorge",
+      "Interessenkonflikt",
+      "Offenlegung",
+      "Patrizia Laeri",
+      "ellexx",
+      "Teilzeit"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Patrizia Laeri: ‹Geld ist Männersache – das ist tief verwurzelt›",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Interessenkonflikt"
+    ],
+    "personen": [
+      "Patrizia Laeri",
+      "Brad Barber",
+      "Terrance Odean"
+    ],
+    "institutionen": [
+      "SRF",
+      "Radio SRF 3",
+      "Bundesamt für Statistik",
+      "Bundesamt für Sozialversicherungen",
+      "ellexx",
+      "Bank Vontobel",
+      "Migros Bank",
+      "Europäischer Gerichtshof für Menschenrechte",
+      "finanzen.ch"
+    ],
+    "gesetze_vorlagen": [
+      "Eherecht 1988",
+      "AHV",
+      "Berufliche Vorsorge",
+      "Koordinationsabzug"
+    ],
+    "these": "SRF präsentiert eine Rentenlücke als Erbe einer Männerwelt, verschweigt aber dass die Lücke in der beruflichen Vorsorge liegt und die AHV weitgehend ausgleicht, während die einzige Kausalerklärung von einer Unternehmerin stammt deren kommerzielles Interesse deklariert aber nicht kritisch geprüft wird.",
+    "zusammenfassung": "Der Artikel kritisiert einen SRF-Focus-Beitrag mit Patrizia Laeri, der eine 30-Prozent-Rentenlücke zwischen Frauen und Männern zeigt, aber verschweigt, dass laut BFS die AHV-Renten sich nicht signifikant zwischen den Geschlechtern unterscheiden und die Lücke in der zweiten Säule entsteht. Die einzige Kausalerklärung des Beitrags – eine Finanzindustrie «von Männern für Männer» – stammt von Laeri selbst, die als CEO von ellexx genau das Gegenmittel anbietet; die Redaktion deklariert diese Rolle, liest ihre These aber nie gegen das Interesse. Zudem fehlen Kontexte wie AHV-Splitting, Erziehungsgutschriften, freiwillige vs. erzwungene Teilzeit und eine bestehende gesetzliche Benachteiligung von Witwern.",
+    "quelle_datum": "2026-12-07",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Focus",
+    "quelle_redaktion": "Radio SRF 3",
+    "kritik_schwere": 3,
+    "muster_id": "M010",
+    "dossier": "ahv-renten",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "srf-zaehlt-245-svp-fragen-aber-nicht-was-gefragt-wurde",
+    "title": "SRF zählt 245 SVP-Fragen, aber nicht, was gefragt wurde",
+    "date": "2026-12-12",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/srf-zaehlt-245-svp-fragen-aber-nicht-was-gefragt-wurde.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "EU-Paket-Debatte im Nationalrat",
+      "Zwischenfragen als parlamentarisches Instrument",
+      "Referendumsfrage zum Vertragspaket",
+      "Berichterstattung über parlamentarische Debatten",
+      "Debattenformat und Redezeitordnung"
+    ],
+    "tags": [
+      "Zwischenfragen",
+      "EU-Paket",
+      "Nationalrat",
+      "Fahrplan als Massstab",
+      "Referendumsfrage",
+      "Fraktionsdebatte",
+      "Auszaehlung",
+      "Asymmetrie"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Zwischenfragen lähmen EU-Debatte, nun gibt es zwei Nachtschichten",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Guy Parmelin",
+      "Magdalena Martullo-Blocher",
+      "Cédric Wermuth",
+      "Christian Imark",
+      "Ignazio Cassis",
+      "Thomas Matter",
+      "Fabian Molina",
+      "Barbara Steinemann",
+      "Bürgi",
+      "Giezendanner",
+      "Heimgartner",
+      "Roland Büchel",
+      "Simon Michel"
+    ],
+    "institutionen": [
+      "SRF",
+      "Nationalrat",
+      "Bundesrat",
+      "Aussenpolitische Kommission",
+      "Staatspolitische Kommission",
+      "SDA",
+      "Blick",
+      "Büro des Nationalrats"
+    ],
+    "gesetze_vorlagen": [
+      "EU-Vertragspaket",
+      "Geschäftsreglement Nationalrat",
+      "Obligatorisches Referendum",
+      "Ständemehr"
+    ],
+    "these": "SRF zählt die 245 SVP-Zwischenfragen und rahmt sie als Lähmung der EU-Debatte, lässt aber deren Inhalt, das Debattenformat und die Referendumsfrage weg, sodass der Stimmbürger die demokratische Prüfung des EU-Pakets nicht nachvollziehen kann.",
+    "zusammenfassung": "Der Artikel kritisiert einen SRF-Rendez-vous-Beitrag vom 11.12.2026, der 245 SVP-Zwischenfragen gezählt, aber keine einzige inhaltlich wiedergegeben hat. SRF rahmt die Fragen als Lähmung der Debatte, ohne das Fraktionsdebattenformat, die Redezeitasymmetrie zwischen Bundesrat und Ratsmitgliedern, die Referendumsfrage und den Umfang des Vertragspakets zu erklären. Die Auslassung des Frageninhalts verwehrt dem Stimmbürger die Nachvollziehbarkeit der parlamentarischen Prüfung.",
+    "quelle_datum": "2026-12-11",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M002",
+    "dossier": "eu-vertragspaket",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "wenn-amerika-schrumpft-sind-es-nicht-die-babyboomer",
+    "title": "Wenn Amerika schrumpft, sind es nicht die Babyboomer",
+    "date": "2026-12-12",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/wenn-amerika-schrumpft-sind-es-nicht-die-babyboomer.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "Migration",
+      "Gesellschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "Bevölkerungsentwicklung USA",
+      "Migrationspolitik als Ursache",
+      "Demografisches Framing",
+      "Vergleich Schweiz-USA"
+    ],
+    "tags": [
+      "Bevölkerungsschrumpfung",
+      "Migration",
+      "Geburtenüberschuss",
+      "Babyboomer",
+      "SRF",
+      "Framing",
+      "Demografie",
+      "USA"
+    ],
+    "kritisiertes_medium": "SRF 4 News",
+    "kritisierter_beitrag": "Bevölkerungsmässig schrumpfen die USA – gemäss Schätzungen",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Fehlinformation",
+      "Auslassung"
+    ],
+    "personen": [
+      "Frank Swiaczny",
+      "Edelberg",
+      "Veuger",
+      "Watson"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRF 4 News",
+      "Brookings Institution",
+      "American Enterprise Institute",
+      "Congressional Budget Office",
+      "Bundesamt für Statistik",
+      "Financial Times",
+      "Census Bureau"
+    ],
+    "gesetze_vorlagen": [],
+    "these": "SRF rahmt einen migrationspolitisch verursachten Bevölkerungsrückgang der USA als demografisches Altersphänomen und verschweigt damit die politische Ursache sowie die Rolle der Regierung.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert einen SRF-4-News-Beitrag, der die Bevölkerungsschrumpfung der USA auf Babyboomer und Alterung zurückführt, obwohl die verlinkte Studie den Rückgang primär auf den Einbruch der Einwanderung durch politische Massnahmen zurückführt. Zudem stellt SRF fälschlich einen Schweizer Geburtenüberschuss in Abrede, den das BFS und SRF selbst im Juni 2026 bestätigt hatten, und verzerrt eine Financial-Times-Aussage von «mehr als einem Jahrhundert» zu «seit der Gründung». Die Kritik zeigt ein systematisches Muster: Migration als politische Ursache verschwindet in beide Richtungen – beim US-Rückgang ebenso wie beim Schweizer Wachstum.",
+    "quelle_datum": "2026-12-12",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M006",
+    "dossier": "zuwanderung",
+    "gesamt": 3,
+    "register": null
+  },
+  {
     "slug": "bargeld-mit-obergrenze-der-digitale-euro-in-ezb-worten",
     "title": "Bargeld mit Obergrenze: Der digitale Euro in EZB-Worten",
     "date": "2026-12-11",
