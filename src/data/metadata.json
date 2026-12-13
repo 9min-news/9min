@@ -1,5 +1,86 @@
 [
   {
+    "slug": "die-steuersparer-die-15-prozent-der-gewinnsteuern-zahlen",
+    "title": "Die Steuersparer, die 15 Prozent der Gewinnsteuern zahlen",
+    "date": "2026-12-13",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-steuersparer-die-15-prozent-der-gewinnsteuern-zahlen.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "Steuerwettbewerb Schweiz-USA",
+      "Framing von Steuerberichterstattung",
+      "OECD-Mindeststeuer und Volksentscheide",
+      "US-Konzerne in der Schweiz"
+    ],
+    "tags": [
+      "geliehener Massstab",
+      "Steuersparen",
+      "Lex Bonny",
+      "STAF",
+      "Mindeststeuer",
+      "Fact Coalition",
+      "OECD",
+      "Quellenasymmetrie"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "So viele Milliarden Steuern zahlen US-Konzerne in der Schweiz",
+    "kritisierter_autor": "Antoine Harari",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Selektion"
+    ],
+    "personen": [
+      "Thomas Georges",
+      "Pascal Saint-Amans",
+      "Antoine Harari",
+      "Dino Tamagni",
+      "Michel Roulet"
+    ],
+    "institutionen": [
+      "SRF",
+      "RTS",
+      "OECD",
+      "Fact Coalition",
+      "AFL-CIO",
+      "SEIU",
+      "Oxfam America",
+      "Tax Justice Network USA",
+      "Ford Foundation",
+      "Open Society Foundations",
+      "Bundesrat",
+      "Kanton Schaffhausen",
+      "Gemeinde Etoy",
+      "MSD",
+      "Aptiv",
+      "Parker"
+    ],
+    "gesetze_vorlagen": [
+      "STAF (Abstimmung 19.05.2019)",
+      "Mindeststeuer (Abstimmung 18.06.2023)",
+      "Lex Bonny",
+      "Bundesgesetz über Regionalpolitik (2008)",
+      "OECD-Mindeststeuer-Leitlinie (Januar 2025)"
+    ],
+    "these": "SRF misst Schweizer Steuersätze an einem US-Massstab und macht so aus jedem tieferen Satz ein «Sparen» und aus jedem Standort ein «Paradies», während Schweizer Stimmen und Volksentscheide unsichtbar bleiben.",
+    "zusammenfassung": "9min.ch kritisiert den SRF-Beitrag über US-Konzerne in der Schweiz als systematisches Framing: Der Lead eröffnet mit dem «Sparen» der Konzerne, obwohl acht Firmen 15 Prozent aller Schweizer Gewinnsteuern zahlen. Die «Ersparnis» wird am US-Steuersatz von 21 Prozent gemessen, nicht an einer Schweizer Norm. In der deutschen SRF-Fassung wurden Stimmen aus dem RTS-Original gestrichen, die zeigen, was in Kantons- und Gemeindesteuern ankommt. Zwei Volksentscheide (STAF 2019, Mindeststeuer 2023), mit denen der Souverän die Sonderregimes selbst beendete, fehlen ebenso wie die korrekte Einordnung der OECD als Gremium, an dem die Schweiz sitzt. Die Fact Coalition wird als «regierungsunabhängige US-Organisation» vorgestellt, ohne ihre Zusammensetzung aus Gewerkschaften und Kampagnenallianzen zu benennen.",
+    "quelle_datum": "2026-12-07",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "RTS basik",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M014",
+    "dossier": "bundesfinanzen",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "die-rentenluecke-die-in-der-ahv-nicht-auftaucht",
     "title": "Die Rentenlücke, die in der AHV nicht auftaucht",
     "date": "2026-12-12",
