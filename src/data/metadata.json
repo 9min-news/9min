@@ -1,5 +1,71 @@
 [
   {
+    "slug": "ist-jede-ermordete-frau-in-suedafrika-ein-femizid",
+    "title": "Ist jede ermordete Frau in Südafrika ein «Femizid»?",
+    "date": "2026-12-14",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/ist-jede-ermordete-frau-in-suedafrika-ein-femizid.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "Femizid-Begriff und Definition",
+      "Kriminalstatistik Südafrika",
+      "Geschlechterspezifische Gewaltdarstellung",
+      "Medien-Framing"
+    ],
+    "tags": [
+      "Femizid",
+      "Framing",
+      "Kriminalstatistik",
+      "Südafrika",
+      "Opferverteilung",
+      "Kontextmangel",
+      "Aufklärungsquote",
+      "Rechtsgleichheit"
+    ],
+    "kritisiertes_medium": "SRF Tagesschau",
+    "kritisierter_beitrag": "Der alltägliche Femizid Südafrikas",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Einordnungsfehler"
+    ],
+    "personen": [
+      "Gaby Ndaba",
+      "Cheryl Hlabana",
+      "Ramaphosa"
+    ],
+    "institutionen": [
+      "SRF",
+      "Südafrikanische Polizei",
+      "South African Medical Research Council",
+      "UN Women",
+      "UNO-Büro für Drogen und Verbrechensbekämpfung",
+      "Daily Maverick",
+      "Mail & Guardian"
+    ],
+    "gesetze_vorlagen": [
+      "Criminal Law Amendment Act 1997"
+    ],
+    "these": "Der SRF-Beitrag rahmt die allgemeine Gewalt in Südafrika als geschlechtsspezifische Gewalt, indem er jede getötete Frau als «Femizid» bezeichnet, ohne Motiv oder Täterbeziehung zu belegen, und die Gesamtmordbilanz mit über 80 Prozent männlichen Opfern sowie den rückläufigen Trend weglässt.",
+    "zusammenfassung": "Der 9min-Artikel analysiert den SRF-Beitrag «Der alltägliche Femizid Südafrikas» und kritisiert, dass der Beitrag jede getötete Frau als «Femizid» etikettiert, ohne das Motiv zu prüfen, während die Gesamtmordrate (über 80 Prozent männliche Opfer) und der statistische Rückgang fehlen. Die Fakten zur Polizeiarbeit seien korrekt, das Framing jedoch verzehre das Bild: Aus dem allgemeinen Versagen von Polizei und Justiz werde ein Frauenproblem konstruiert.",
+    "quelle_datum": "2026-12-05",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "Tagesschau",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M012",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "die-steuersparer-die-15-prozent-der-gewinnsteuern-zahlen",
     "title": "Die Steuersparer, die 15 Prozent der Gewinnsteuern zahlen",
     "date": "2026-12-13",
