@@ -66,6 +66,78 @@
     "register": null
   },
   {
+    "slug": "srf-wirft-trump-ausblenden-vor-und-blendet-selbst-aus",
+    "title": "SRF wirft Trump Ausblenden vor und blendet selbst aus",
+    "date": "2026-12-14",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/srf-wirft-trump-ausblenden-vor-und-blendet-selbst-aus.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Medienrecht"
+    ],
+    "themen": [
+      "G20-Gipfel-Berichterstattung",
+      "Analysestandards im öffentlich-rechtlichen Rundfunk",
+      "Auslandsberichterstattung USA",
+      "Interessenkonflikt bei Trump",
+      "Klima- vs. Wirtschaftsagenda"
+    ],
+    "tags": [
+      "G20",
+      "Trump",
+      "SRF",
+      "Analyse",
+      "Auslassung",
+      "Framing",
+      "Afrikanische Union",
+      "Interessenkonflikt"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Spitzentreffen mit einem ungeeigneten Gastgeber",
+    "kritisierter_autor": "Fredy Gsteiger",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Fredy Gsteiger",
+      "Donald Trump",
+      "Wladimir Putin",
+      "Wolodymyr Selenski",
+      "Emmanuel Macron",
+      "Sergej Lawrow",
+      "Friedrich Merz",
+      "Jamie Raskin"
+    ],
+    "institutionen": [
+      "SRF",
+      "G20",
+      "Afrikanische Union",
+      "Europäische Union",
+      "Weisses Haus",
+      "US-State Department",
+      "CREW",
+      "Politico",
+      "Al Jazeera"
+    ],
+    "gesetze_vorlagen": [],
+    "these": "SRF wirft Trump vor, Informationen auszublenden, blendet dabei selbst wesentliche Fakten und Gegenargumente aus und liefert so eine unvollständige Analyse, die dem Hörer die Bildung eines eigenen Urteils erschwert.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Beitrag von Fredy Gsteiger zum G20-Gipfel in Miami und zeigt mehrere sachliche Fehler und Auslassungen auf: Die Afrikanische Union wird als G20-Mitglied ignoriert, Trumps Begründung für den Ausschluss Südafrikas wird weggelassen, Putins angekündigte Zuschaltung verschwiegen und die US-Wirtschaftsagenda verzerrt dargestellt. Der Beitrag identifiziert ein Muster der doppelten Buchhaltung, bei dem dem Kritisierten Auslassungen angelastet werden, während der Autor selbst wesentliche Fakten ausblendet.",
+    "quelle_datum": "2026-12-14",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "die-steuersparer-die-15-prozent-der-gewinnsteuern-zahlen",
     "title": "Die Steuersparer, die 15 Prozent der Gewinnsteuern zahlen",
     "date": "2026-12-13",
