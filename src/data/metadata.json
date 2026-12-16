@@ -1,5 +1,166 @@
 [
   {
+    "slug": "die-svp-anliegen-die-meist-von-anderen-stammen",
+    "title": "Die SVP-Anliegen, die meist von anderen stammen",
+    "date": "2026-12-16",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-svp-anliegen-die-meist-von-anderen-stammen.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Migration",
+      "Demokratie"
+    ],
+    "themen": [
+      "Asylpolitik",
+      "Parlamentarische Berichterstattung",
+      "Direkte Demokratie",
+      "Medienframing"
+    ],
+    "tags": [
+      "Asylkurs",
+      "Vorstossflut",
+      "Salonfähig",
+      "Motionen",
+      "SRF",
+      "Regionaljournal Zürich",
+      "Stimmbürger"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Parlament verschärft Asylkurs",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Marco Chiesa",
+      "Tiana Angelina Moser",
+      "Heidi Z'graggen",
+      "Thomas Minder",
+      "Mathias Zopfi",
+      "Riner",
+      "Schwander",
+      "Fässler",
+      "Bundesrat Jans"
+    ],
+    "institutionen": [
+      "SRF",
+      "SVP",
+      "FDP",
+      "Mitte",
+      "Grünliberale",
+      "SP",
+      "Parlament",
+      "Nationalrat",
+      "Ständerat",
+      "Bundesrat",
+      "Staatspolitische Kommission des Nationalrats",
+      "Parlamentsdienste",
+      "gfs.bern",
+      "SDA",
+      "Finanzkommission",
+      "nationale Asylkonferenz"
+    ],
+    "gesetze_vorlagen": [
+      "Asylstrategie 2027",
+      "parlamentarische Initiative Zopfi"
+    ],
+    "these": "SRF rahmt einen parlamentarischen Mehrheitswechsel aus vier Fraktionen als SVP-Vorstossflut, lässt die sachlichen Gründe (Asylgesuche, Kosten, Rückgang) weg und verzerrt so das demokratische Urteil des Stimmbürgers.",
+    "zusammenfassung": "Der Artikel kritisiert den SRF-Beitrag «Parlament verschärft Asylkurs», weil er 35 überwiesene Motionen einer Mehrheit aus vier Fraktionen als «Vorstossflut» der SVP einrahmt, obwohl rund zwei Drittel nicht von der SVP stammen. Wesentliche Zahlen fehlen: der Asylgesuch-Höchststand 2023, Kosten von fast vier Milliarden Franken und der seitherige Rückgang der Gesuche. Der Beitrag erweckt den Eindruck einer überredeten statt reagierenden Mehrheit und verkennt, dass Motionen Aufträge, keine Gesetze sind.",
+    "quelle_datum": "2026-12-08",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "Regionaljournal Zürich",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M016",
+    "dossier": "zuwanderung",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "grundrechte-im-netz-aber-kein-wort-zur-meinungsfreiheit",
+    "title": "Grundrechte im Netz, aber kein Wort zur Meinungsfreiheit",
+    "date": "2026-12-16",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/grundrechte-im-netz-aber-kein-wort-zur-meinungsfreiheit.webp",
+    "tweetId": "",
+    "readingTime": 8,
+    "categories": [
+      "SRF/SRG",
+      "Abstimmungen",
+      "Zensur/Meinungsfreiheit"
+    ],
+    "themen": [
+      "Volksinitiative zur Plattformregulierung",
+      "Meinungsfreiheit in der Verfassung",
+      "Definition von Desinformation",
+      "Bundesratsvorlage vs. Initiative",
+      "Digital Services Act als Vorbild"
+    ],
+    "tags": [
+      "Meinungsfreiheit",
+      "Desinformation",
+      "Plattformregulierung",
+      "Verfassungsartikel",
+      "Bundesratsvorlage",
+      "DSA",
+      "Zensur",
+      "Grundrechte"
+    ],
+    "kritisiertes_medium": "Rendez-vous",
+    "kritisierter_beitrag": "Wie die Internet-Initiative die Tech-Plattformen anpacken will",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Guido Fluri",
+      "Céline Amaudruz",
+      "Nina Fehr Düsel",
+      "Franz Grüter",
+      "Thierry Breton",
+      "Johann Schneider-Ammann"
+    ],
+    "institutionen": [
+      "SRF",
+      "Bundesrat",
+      "Universität Zürich",
+      "BAKOM",
+      "Swico",
+      "economiesuisse",
+      "EU-Kommission",
+      "US-Aussenministerium",
+      "SVP",
+      "FDP",
+      "EDU",
+      "Piratenpartei",
+      "Kanton Schwyz",
+      "Kanton Thurgau"
+    ],
+    "gesetze_vorlagen": [
+      "Internet-Initiative",
+      "Bundesratsvorlage zur Plattformregulierung",
+      "Digital Services Act",
+      "Bundesverfassung"
+    ],
+    "these": "SRF erklärt eine Verfassungsinitiative gegen Desinformation, ohne das Wort Meinungsfreiheit zu erwähnen, obwohl der Bundesrat genau deren Schutz als Grund für seinen Verzicht auf Inhaltsvorgaben nennt.",
+    "zusammenfassung": "Der SRF-Beitrag zur Internet-Initiative rahmt einen umstrittenen Verfassungsartikel als technische Plattformregulierung gegen Hass und Desinformation, lässt aber die Meinungsfreiheit als zentrales Grundrecht vollständig weg. Der Bundesrat hat in seinem Entwurf bewusst auf Inhaltsvorgaben verzichtet, um die Meinungsfreiheit zu schützen – dieser Grund wird nicht genannt. Kritiker werden nicht direkt zitiert, die einzige Kritik als «von rechts» etikettiert, obwohl auch FDP, EDU, Piratenpartei und Kantone kritisieren.",
+    "quelle_datum": "2026-12-16",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004",
+    "dossier": "e-id-ueberwachung",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "die-trump-fusion-die-srf-bewertet-statt-belegt",
     "title": "Die Trump-Fusion, die SRF bewertet statt belegt",
     "date": "2026-12-15",
