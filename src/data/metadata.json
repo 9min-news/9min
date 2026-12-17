@@ -1,5 +1,156 @@
 [
   {
+    "slug": "die-psychedelika-studie-die-keinen-nutzen-gemessen-hat",
+    "title": "Die Psychedelika-Studie, die keinen Nutzen gemessen hat",
+    "date": "2026-12-17",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-psychedelika-studie-die-keinen-nutzen-gemessen-hat.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG"
+    ],
+    "themen": [
+      "Psychedelika-Studie als Wirksamkeitsbeleg",
+      "Qualitative Forschung vs. quantitative Evidenz",
+      "Interessenkonflikt durch Patientenverein",
+      "Fehlende gegenläufige Evidenz",
+      "Kosten und Zugang zu Therapien"
+    ],
+    "tags": [
+      "Psychedelika",
+      "Psilocybin",
+      "MDMA",
+      "qualitative Studie",
+      "Interessenkonflikt",
+      "Evidenzbasierung",
+      "Heilungsbehauptung",
+      "SRF"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Studie belegt Nutzen von Therapien mit psychedelischen Substanzen",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Interessenkonflikt"
+    ],
+    "personen": [
+      "Jonathan Crespo",
+      "Xavier Mabire"
+    ],
+    "institutionen": [
+      "SRF",
+      "RTS",
+      "Universität Lausanne",
+      "Psychédelos",
+      "FDA",
+      "BAG",
+      "Lykos",
+      "Compass",
+      "Schweizerische Gesellschaft für Suchtmedizin",
+      "Uniscope"
+    ],
+    "gesetze_vorlagen": [
+      "Betäubungsmittelgesetz Art. 8 Abs. 5"
+    ],
+    "these": "SRF rahmt eine qualitative Interviewstudie ohne Symptommessung und ohne Kontrollgruppe als Wirksamkeitsbeleg für psychedelische Therapien und verschweigt dabei die Mitautorschaft und Interessenbindung des Hauptzeugen sowie die gegenläufige Evidenz.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert, dass ein SRF-Beitrag eine qualitative Interviewstudie der Universität Lausanne mit 14 rückblickenden Gesprächen als «Beleg» für den Nutzen psychedelischer Therapien darstellt, obwohl keine Symptome gemessen und keine Kontrollgruppe verwendet wurden. Der Hauptzeuge Jonathan Crespo wird als Betroffener eingeführt, obwohl er Co-Präsident des Vereins Psychédelos ist und die Interviews selbst mitführte; der Fachartikel ist zudem noch nicht publiziert. Wichtige gegenläufige Evidenz wie die FDA-Ablehnung der MDMA-Therapie, eine JAMA-Metaanalyse und der BAG-Expertenbericht fehlen im Beitrag vollständig.",
+    "quelle_datum": "2026-12-14",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "gesundheit-bag",
+    "gesamt": 3,
+    "register": null
+  },
+  {
+    "slug": "washington-verbietet-aus-souveraenitaet-was-bruessel-aus",
+    "title": "Washington verbietet aus Souveränität, was Brüssel aus Souveränität baut",
+    "date": "2026-12-17",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/washington-verbietet-aus-souveraenitaet-was-bruessel-aus.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "Digitaler Euro",
+      "Zentralbankgeld und Souveränität",
+      "Zahlungsinfrastruktur",
+      "Privatsphäre und Finanzstabilität",
+      "Medienframeing"
+    ],
+    "tags": [
+      "digitaler Euro",
+      "SRF",
+      "Echo der Zeit",
+      "Souveränität",
+      "Zentralbankgeld",
+      "Framing",
+      "Auslassung",
+      "EZB"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Macht das neue Zahlungsmittel Europa unabhängiger von den USA?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Martin Schlegel",
+      "Nicolas Guillou",
+      "Christine Lagarde",
+      "Hans Gersbach",
+      "Fernando Navarrete",
+      "Piero Cipollone",
+      "Peter Bofinger",
+      "Volker Wieland",
+      "Marcel Fratzscher",
+      "Roger Wattenhofer",
+      "Netanjahu",
+      "Gallant"
+    ],
+    "institutionen": [
+      "SRF",
+      "EZB",
+      "SNB",
+      "EU-Parlament",
+      "EU-Rat",
+      "US-Aussenministerium",
+      "Federal Reserve",
+      "Weisses Haus",
+      "ETH Zürich",
+      "KOF",
+      "AFP",
+      "Reuters",
+      "Wirtschaftskammer Österreich",
+      "Strafgerichtshof"
+    ],
+    "gesetze_vorlagen": [
+      "Public Law 119-101",
+      "EU-Rahmen für digitalen Euro"
+    ],
+    "these": "SRF rahmt den digitalen Euro als Souveränitätsgewinn für Europa, lässt aber Haltelimite, Annahmepflicht, Milliardenkosten, private Alternativen und Gegenstimmen weg und liefert dem Schweizer Stimmbürger für die Debatte über den digitalen Franken nur Argumente einer Seite.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Beitrag zum digitalen Euro, der die Souveränitätsfrage einseitig als Tatsache beantworte und wesentliche Fakten wie Haltelimite, Annahmepflicht, Milliardenkosten, private europäische Alternativen (Wero) und Gegenstimmen von Ökonomen auslasse. Die USA würden nur als Macht dargestellt, deren eigene Argumente (Privatsphäre, Finanzstabilität) verschwänden. Der Beitrag liefere dem Schweizer Stimmbürger für die anstehende Debatte über den digitalen Franken nur eine halbe Wahrheit.",
+    "quelle_datum": "2026-12-16",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M010",
+    "dossier": "geld-snb",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "die-svp-anliegen-die-meist-von-anderen-stammen",
     "title": "Die SVP-Anliegen, die meist von anderen stammen",
     "date": "2026-12-16",
