@@ -67,6 +67,74 @@
     "register": null
   },
   {
+    "slug": "richterpaare-am-bundesgericht-seit-2007-gesetz-fuer-srf-zeitgeist",
+    "title": "Richterpaare am Bundesgericht: seit 2007 Gesetz, für SRF «Zeitgeist»",
+    "date": "2026-12-17",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/richterpaare-am-bundesgericht-seit-2007-gesetz-fuer-srf-zeitgeist.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Medienrecht"
+    ],
+    "themen": [
+      "Framing demokratischer Gesetzgebung als Zeitgeist",
+      "Abwahl von Bundesrichterin van de Graaf",
+      "Unvereinbarkeitsvorschriften an Gerichten",
+      "Ausstandsrecht im Einzelfall"
+    ],
+    "tags": [
+      "Bundesgericht",
+      "Zeitgeist-Framing",
+      "Abwahl",
+      "Unvereinbarkeit",
+      "Ausstand",
+      "Gesetz vs. interne Regel",
+      "Norm als Mode"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Wenn ein Richter mit der Gerichtsschreiberin ins Bett geht",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Beatrice van de Graaf",
+      "Lorenz Langer",
+      "Manfred Bühler",
+      "Leo Müller",
+      "Manuela Weichelt",
+      "Donzallaz"
+    ],
+    "institutionen": [
+      "Bundesgericht",
+      "Bundesversammlung",
+      "Gerichtskommission",
+      "Parlament"
+    ],
+    "gesetze_vorlagen": [
+      "Art. 8 BGG",
+      "Art. 34 BGG",
+      "Zivilprozessordnung",
+      "Strafprozessordnung"
+    ],
+    "these": "Der SRF-Beitrag rahmt ein demokratisch beschlossenes Gesetz von 2005 als 'rigiden Zeitgeist' und blendet dabei Urheber, Datum und zentrale Fakten der Abwahl aus.",
+    "zusammenfassung": "Der Artikel kritisiert den SRF-Rendez-vous-Beitrag, weil er ein Gesetz von 2005, eine interne Gepflogenheit des Bundesgerichts und eine parlamentarische Abwahl als einen einzigen 'Zeitgeist' zusammenfasst. Dabei lässt er weg, dass die Abwahl auf einer nicht gemeldeten Beziehung beruhte und die Gerichtskommission die Wiederwahl beantragt hatte. Das Muster 'Norm als Mode' macht aus einer demokratischen Regel eine Stimmung ohne Absender und entzieht dem Stimmbürger die Adressierbarkeit von Verantwortung.",
+    "quelle_datum": "2026-12-17",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M006",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "washington-verbietet-aus-souveraenitaet-was-bruessel-aus",
     "title": "Washington verbietet aus Souveränität, was Brüssel aus Souveränität baut",
     "date": "2026-12-17",
