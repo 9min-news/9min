@@ -1,5 +1,154 @@
 [
   {
+    "slug": "das-auf-null-das-nicht-den-frauenhaeusern-galt",
+    "title": "Das «Auf null», das nicht den Frauenhäusern galt",
+    "date": "2026-12-18",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/das-auf-null-das-nicht-den-frauenhaeusern-galt.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "Medienrecht"
+    ],
+    "themen": [
+      "Frauenhäuser Sachsen-Anhalt",
+      "AfD-Regierungspolitik",
+      "Haushaltssperre und Gewalthilfegesetz",
+      "Medienframing bei Warnung und Lage"
+    ],
+    "tags": [
+      "Frauenhäuser",
+      "AfD",
+      "Sachsen-Anhalt",
+      "Haushaltssperre",
+      "Gewalthilfegesetz",
+      "Framing",
+      "Interessenmarkierung",
+      "Warnung vs. Beschluss"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "AfD-Sparkurs in Magdeburg: Droht den Frauenhäusern in Sachsen-Anhalt das Aus?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Selektion"
+    ],
+    "personen": [
+      "Ulrich Siegmund",
+      "Karin Prien",
+      "Gordon Köhler",
+      "Peter Kurth"
+    ],
+    "institutionen": [
+      "SRF",
+      "AfD",
+      "CDU",
+      "Landesarbeitsgemeinschaft der Frauenhäuser",
+      "Frauenhauskoordinierung",
+      "Miteinander e.V.",
+      "Bundesfamilienministerium",
+      "Magdeburger Landtag"
+    ],
+    "gesetze_vorlagen": [
+      "Gewalthilfegesetz"
+    ],
+    "these": "SRF übernimmt die Warnung einer Interessengruppe als Lagebeschreibung, titelt mit der schlimmsten Lesart als Frage und lässt wesentliche Fakten weg, die den Titel widerlegen, wodurch eine nicht beschlossene Streichung als faktisches Aus dargestellt wird.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Beitrag über Frauenhäuser in Sachsen-Anhalt und kritisiert, dass SRF eine Warnung der Landesarbeitsgemeinschaft als Lagebeschreibung übernimmt, den Titel mit der schlimmsten Lesart formuliert und wesentliche Fakten weglässt – namentlich die Anerkennung der Zahlungspflicht durch AfD-Sozialminister Köhler und den Kontext des zitierten «Auf null»-Satzes, der sich auf einen Demokratieverein bezog. Die Kritik richtet sich gegen die Vermischung von Warnung, Absicht und Beschluss sowie gegen die fehlende Interessenmarkierung der zitierten Quelle.",
+    "quelle_datum": "2026-12-16",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "keins",
+    "gesamt": 3,
+    "register": null
+  },
+  {
+    "slug": "ukraine-korruption-die-schweiz-als-opfer-nicht-als-geldgeber",
+    "title": "Ukraine-Korruption: Die Schweiz als Opfer, nicht als Geldgeber",
+    "date": "2026-12-18",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/ukraine-korruption-die-schweiz-als-opfer-nicht-als-geldgeber.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "EU/Aussenpolitik",
+      "Wirtschaft"
+    ],
+    "themen": [
+      "Ukraine-Korruption und Schweizer Geldgeberrolle",
+      "Kontrolldefizite bei DEZA und SECO",
+      "Personalisierung im SRF-Titel",
+      "Unschärfe der EU-Kritik-Quelle"
+    ],
+    "tags": [
+      "Echo der Zeit",
+      "Selenski",
+      "Ukraine-Hilfe",
+      "Korruption",
+      "Finanzkontrolle",
+      "Personalisierung",
+      "Geldgeberrolle",
+      "Kontrollfrage"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Selenski blockiert Reformen – EU kritisiert Ukraine scharf",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Wolodymyr Selenski",
+      "Valeriia Radchenko",
+      "Gert Jan Koopman",
+      "Ruslan Krawtschenko",
+      "Serhij Kropywa"
+    ],
+    "institutionen": [
+      "SRF",
+      "Echo der Zeit",
+      "DEZA",
+      "SECO",
+      "Eidgenössische Finanzkontrolle",
+      "EU-Kommission",
+      "NABU",
+      "SBU",
+      "Weltbank",
+      "EBRD",
+      "Bundesrat",
+      "Parlament",
+      "Rada",
+      "Präsidialverwaltung",
+      "Disziplinarkommission der Staatsanwälte",
+      "Kyiv Independent",
+      "Deutsche Presse-Agentur",
+      "Handelsblatt"
+    ],
+    "gesetze_vorlagen": [
+      "Wiederaufbau-Abkommen Ukraine",
+      "Länderprogramm Ukraine 2025–2028",
+      "Jahresprogramm 2026 der EFK"
+    ],
+    "these": "Der SRF-Beitrag personalisiert ein ukrainisches Systemversagen auf Selenski und blendet die Rolle der Schweiz als Geldgeber ohne operative Kontrollziele gegen Grosskorruption vollständig aus.",
+    "zusammenfassung": "Die Analyse kritisiert, dass der SRF-Beitrag zur Ukraine-Korruption die Schweiz nur als Opfer von Callcenter-Betrug darstellt, nicht aber als Geldgeber von bis zu fünf Milliarden Franken, deren Kontrolle laut Eidgenössischer Finanzkontrolle ohne operative Ziele gegen Grosskorruption auskommt. Der Titel personalisiert ein Systemproblem aus Parlament, Geheimdienst, Staatsanwaltschaft und Kriegsrecht auf Selenski, obwohl die einzige zitierte Quelle (Radchenko) von «Zögern» spricht, nicht von «Blockade». Die EU-Kritik wird ohne Absender, Datum oder konkrete Fristen wiedergegeben, und die Chronologie der Rücktritte bleibt unscharf.",
+    "quelle_datum": "2026-12-17",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M014",
+    "dossier": "neutralitaet",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "die-psychedelika-studie-die-keinen-nutzen-gemessen-hat",
     "title": "Die Psychedelika-Studie, die keinen Nutzen gemessen hat",
     "date": "2026-12-17",
