@@ -68,6 +68,83 @@
     "register": null
   },
   {
+    "slug": "die-blockade-die-srf-nur-bei-der-svp-sieht",
+    "title": "Die Blockade, die SRF nur bei der SVP sieht",
+    "date": "2026-12-18",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-blockade-die-srf-nur-bei-der-svp-sieht.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "Einseitige Parteizuschreibung bei Budgetablehnung",
+      "Parlamentarische Oppositionsrechte als Blockade gerahmt",
+      "Asymmetrische Polarisierungsdarstellung",
+      "Rüstungsfonds-Finanzierungskontext unterschlagen"
+    ],
+    "tags": [
+      "Blockade-Framing",
+      "Unheilige Allianz",
+      "Budgetablehnung",
+      "Rüstungsfonds",
+      "Zwischenfragen",
+      "EU-Abkommen",
+      "Rechtsgleichheit",
+      "Oppositionsrecht"
+    ],
+    "kritisiertes_medium": "Tagesschau",
+    "kritisierter_beitrag": "Zwischen Maximalforderung und Blockade: Die SVP dreht auf",
+    "kritisierter_autor": "Christa Gall",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Christa Gall",
+      "Sarah Wyss",
+      "Gaillard",
+      "Marco Chiesa",
+      "Dettling",
+      "Pfister"
+    ],
+    "institutionen": [
+      "SRF",
+      "Nationalrat",
+      "Bundesrat",
+      "SVP",
+      "SP",
+      "Grüne",
+      "FDP",
+      "Mitte",
+      "GLP",
+      "EU"
+    ],
+    "gesetze_vorlagen": [
+      "Bundesbudget 2027",
+      "Rüstungsfonds",
+      "EU-Abkommen",
+      "Mehrwertsteuer",
+      "Geschäftsreglement Nationalrat",
+      "Radio- und Fernsehgesetz"
+    ],
+    "these": "SRF rahmt eine Session voller Allianzen und Mehrheitsbildungen als Alleintat der SVP und schreibt Handlungen, die nur durch Zusammenwirken mehrerer Fraktionen zustande kamen, einer einzigen Partei zu.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Tagesschau-Beitrag von Christa Gall vom 15.12.2026, der die Wintersession als SVP-Blockade darstellt. Die Kritik zeigt, dass die erste Budgetablehnung vom 3. Dezember mit Stimmen von SVP, SP und Grünen im Beitrag fehlt, Zugeständnisse fälschlich der SVP zugeordnet werden, parlamentarische Rechte als Regelbruch gerahmt werden und die Polarisierung nur bei der SVP thematisiert wird, obwohl auch die SP davon profitiert.",
+    "quelle_datum": "2026-12-15",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "Tagesschau",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004",
+    "dossier": "bundesfinanzen",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "ukraine-korruption-die-schweiz-als-opfer-nicht-als-geldgeber",
     "title": "Ukraine-Korruption: Die Schweiz als Opfer, nicht als Geldgeber",
     "date": "2026-12-18",
