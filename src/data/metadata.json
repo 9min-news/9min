@@ -1,5 +1,72 @@
 [
   {
+    "slug": "bitcoin-sorgen-berechtigt-gefahr-im-moment-eher-nicht",
+    "title": "Bitcoin: Sorgen berechtigt, Gefahr «im Moment eher nicht»",
+    "date": "2026-12-19",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/bitcoin-sorgen-berechtigt-gefahr-im-moment-eher-nicht.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft"
+    ],
+    "themen": [
+      "Bitcoin-Kryptografie",
+      "Quantencomputer-Bedrohung",
+      "Kursberichterstattung",
+      "Expertenwiedergabe"
+    ],
+    "tags": [
+      "Bitcoin",
+      "Kryptografie",
+      "NSA",
+      "Quantencomputer",
+      "Framing",
+      "Kurssturz",
+      "Entwarnung",
+      "Asymmetrie"
+    ],
+    "kritisiertes_medium": "SRF Tagesschau",
+    "kritisierter_beitrag": "ETH-Professor: ‹Die Sorgen um den Bitcoin sind berechtigt›",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Florian Tramèr",
+      "Martin Shkreli"
+    ],
+    "institutionen": [
+      "SRF",
+      "NSA",
+      "CISA",
+      "Office of the National Cyber Director",
+      "Anthropic",
+      "OpenAI",
+      "Google",
+      "Deloitte",
+      "Arkham",
+      "Fed"
+    ],
+    "gesetze_vorlagen": [
+      "BIP-360"
+    ],
+    "these": "SRF rahmt eine allgemeine kryptografische Migrationsaufgabe als Bitcoin-Krise, übernimmt nur den alarmierenden Teil der Expertenmeinung und lässt die Entwarnung derselben Behörden sowie Handlungsmöglichkeiten der Besitzer weg.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert einen SRF-Tagesschau-Beitrag, der ETH-Professor Florian Tramèr zitiert, aber Titel und Lead nur die alarmierende Hälfte seiner Aussagen übernehmen, während seine Entwarnung («im Moment eher nicht») weggelassen wird. Zudem wird die NSA-Empfehlung, die Bitcoin gar nicht erwähnt und die eine allgemeine Migrationsaufgabe für Sicherheitssysteme betrifft, als Warnung vor einer Kryptowährung gerahmt, während die gemeinsame Entwarnung von NSA, CISA und ONCD fehlt. Die Kritik bemängelt ferner, dass der Kurssturz auf eine einzige Ursache reduziert, die gleiche kryptografische Verfahrensfamilie bei Web-Zertifikaten ignoriert und Handlungsmöglichkeiten der Besitzer verschwiegen werden.",
+    "quelle_datum": "2026-12-16",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "Tagesschau",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M005",
+    "dossier": "geld-snb",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "das-auf-null-das-nicht-den-frauenhaeusern-galt",
     "title": "Das «Auf null», das nicht den Frauenhäusern galt",
     "date": "2026-12-18",
