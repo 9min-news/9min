@@ -67,6 +67,94 @@
     "register": null
   },
   {
+    "slug": "die-sieben-prozent-die-vor-allem-asylkosten-sind",
+    "title": "Die sieben Prozent, die vor allem Asylkosten sind",
+    "date": "2026-12-19",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-sieben-prozent-die-vor-allem-asylkosten-sind.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "Entwicklungshilfe-Statistik",
+      "Asylkosten in der ODA-Quote",
+      "Parlamentarische Budgetentscheide",
+      "Interessenkonflikte bei Quellen",
+      "US-Hilfskürzungen"
+    ],
+    "tags": [
+      "Entwicklungshilfe",
+      "Asylkosten",
+      "ODA-Quote",
+      "Echo der Zeit",
+      "Deza",
+      "Alliance Sud",
+      "USAID",
+      "Budget 2027"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Schweiz stärkt die Nothilfe auf Kosten der Entwicklungshilfe",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Andreas Missbach",
+      "Marco Rubio",
+      "Elon Musk",
+      "Mike Benz",
+      "Drew Sullivan"
+    ],
+    "institutionen": [
+      "SRF",
+      "EDA",
+      "Deza",
+      "Alliance Sud",
+      "Helvetas",
+      "Swissaid",
+      "Fastenaktion",
+      "Caritas",
+      "HEKS",
+      "Solidar",
+      "Terre des hommes",
+      "USAID",
+      "Council on Foreign Relations",
+      "Norwegischer Flüchtlingsrat",
+      "Drop Site",
+      "Mediapart",
+      "OCCRP",
+      "Globaler Fonds",
+      "Parlamentarische Verwaltungskontrolle",
+      "Finanzkontrolle",
+      "Seco",
+      "Nationalrat",
+      "Ständerat",
+      "Bundesrat"
+    ],
+    "gesetze_vorlagen": [
+      "Budget 2025",
+      "Budget 2027",
+      "Finanzplan 2026 bis 2028"
+    ],
+    "these": "SRF belegt eine behauptete Kürzung der Entwicklungshilfe mit einer Statistik, die hauptsächlich sinkende Asylkosten misst, und verschweigt die kurz zuvor beschlossene parlamentarische Aufstockung der bilateralen Zusammenarbeit.",
+    "zusammenfassung": "Der 9min-Artikel analysiert den SRF-Beitrag 'Echo der Zeit' vom 19.12.2026, der eine siebenprozentige Kürzung der Schweizer Entwicklungshilfe behauptet. Diese Zahl misst jedoch primär sinkende Asylkosten, nicht tatsächliche politische Kürzungen. Zudem fehlt der Hinweis, dass das Parlament vier Tage vor der Sendung die bilaterale Entwicklungszusammenarbeit für 2027 aufgestockt hat. Kritisiert werden auch die unmarkierte Interessenlage der Gegenstimme Alliance Sud, die fehlende Begründung der US-Kürzungen und die unkritische Übernahme von Wirkungsbehauptungen, die eigene Prüfbehörden nicht bestätigen.",
+    "quelle_datum": "2026-12-19",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "bundesfinanzen",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "das-auf-null-das-nicht-den-frauenhaeusern-galt",
     "title": "Das «Auf null», das nicht den Frauenhäusern galt",
     "date": "2026-12-18",
