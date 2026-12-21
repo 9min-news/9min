@@ -1,5 +1,156 @@
 [
   {
+    "slug": "russland-hatte-ein-motiv-bei-nord-stream-auch",
+    "title": "Russland hatte ein Motiv. Bei Nord Stream auch",
+    "date": "2026-12-21",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/russland-hatte-ein-motiv-bei-nord-stream-auch.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "EU/Aussenpolitik",
+      "Sicherheitspolitik"
+    ],
+    "themen": [
+      "Russland-Sabotage-These Serbien",
+      "Unschuldsvermutung bei unbeliebten Staaten",
+      "Motiv als Beweisersatz",
+      "Quellenkritik anonymer Geheimdienstangaben"
+    ],
+    "tags": [
+      "Nord Stream",
+      "Barič",
+      "Sprengstofffabrik",
+      "Sabotage-These",
+      "Unschuldsvermutung",
+      "Motiv vs. Beweis",
+      "anonyme Quellen",
+      "Asymmetrie"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Steckt Russland hinter Explosionen in Serbien?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Roderich Kiesewetter",
+      "Marie-Agnes Strack-Zimmermann",
+      "Mychajlo Podoljak",
+      "Serhii K.",
+      "Nenad Nešović",
+      "Stanoje Biočanin",
+      "Bocan-Harčenko",
+      "Jelić",
+      "Marko Tešić",
+      "Vučić",
+      "Macut"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRF 4 News",
+      "Bloomberg",
+      "New York Times",
+      "Radio Free Europe",
+      "VBA",
+      "GRU",
+      "Oberlandesgericht Hamburg",
+      "Prva Iskra",
+      "Krušik",
+      "Sloboda",
+      "SNS",
+      "Washington Post",
+      "Reuters",
+      "Euronews"
+    ],
+    "gesetze_vorlagen": [],
+    "these": "SRF rahmt eine vorläufige anonyme US-Geheimdienst-Einschätzung und ein russisches Motiv als wachsende Gewissheit für Sabotage, während die dokumentierte Fahrlässigkeitsspur zur Nebensache wird und die Unschuldsvermutung asymmetrisch angewendet wird.",
+    "zusammenfassung": "9min.ch kritisiert den SRF-Beitrag zu Explosionen in einer serbischen Sprengstofffabrik, weil er eine vorläufige («preliminary») US-Geheimdienst-Einschätzung und ein russisches Motiv als wachsende Plausibilität der Sabotage-These rahmt, während die dokumentierte Überlagerung mit Sprengstoff und jahrelange Warnungen zur Nebenspur werden. Die Unschuldsvermutung wird asymmetrisch angewendet: Gegen Moskau genügte das Motiv, gegen Kiew wurde bei der Nord-Stream-Spur eine Täuschung erwogen. Die USA als Kriegspartei werden nicht als solche markiert, und die namentliche Aussage des serbischen Geheimdienstchefs fehlt ebenso wie belegte Präzedenzfälle.",
+    "quelle_datum": "2026-12-21",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M005",
+    "dossier": "neutralitaet",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "die-postwachstums-studie-die-srf-nur-international-nennt",
+    "title": "Die Postwachstums-Studie, die SRF nur «international» nennt",
+    "date": "2026-12-20",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-postwachstums-studie-die-srf-nur-international-nennt.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Postwachstumsökonomie in Medien",
+      "Wissenschaftskommunikation und Framing",
+      "Asymmetrische Etikettierung von Quellen",
+      "Wirtschaftswachstum und Lebensqualität"
+    ],
+    "tags": [
+      "Postwachstum",
+      "Degrowth",
+      "Framing",
+      "Etikettierung",
+      "Lancet-Studie",
+      "Wirtschaftswachstum",
+      "SRG",
+      "Wissenschaftskommunikation"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Sind Nachhaltigkeit und eine hohe Lebensqualität unvereinbar?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Asymmetrie",
+      "Auslassung"
+    ],
+    "personen": [
+      "Karen Horn",
+      "Tamberg",
+      "Julia Steinberger",
+      "Naomi Oreskes",
+      "Jason Hickel",
+      "Giorgos Kallis",
+      "Richard Easterlin"
+    ],
+    "institutionen": [
+      "SRF",
+      "Universität Lausanne",
+      "Harvard",
+      "Europäischer Forschungsrat",
+      "Swissinfo",
+      "Club of Rome",
+      "Renovate Switzerland",
+      "Lancet",
+      "Gallup",
+      "Weltklimarat"
+    ],
+    "gesetze_vorlagen": [],
+    "these": "SRF rahmt eine vorsichtige Postwachstumsstudie als Befund, dass reiche Länder schrumpfen und zufriedener werden könnten, während es die postwachstums-ideologische Verankerung der Autoren verschweigt und nur die Kritikerin weltanschaulich etikettiert.",
+    "zusammenfassung": "Der Artikel kritisiert, dass SRF eine Lancet-Studie zur Postwachstumsökonomie in drei Stufen von vorsichtigen Wahrscheinlichkeitsaussagen zu definitiven Feststellungen eskaliert. Die Kritikerin Karen Horn wird als «wirtschaftsliberal» etikettiert, während die Autoren aus einem EU-finanzierten Postwachstumsprogramm ohne vergleichbare Markierung bleiben. Die wesentliche Einschränkung der Studie, dass ihre Szenarien nur für nicht-wachstumsorientierte Gesellschaften gelten, fehlt im Beitrag.",
+    "quelle_datum": "2026-12-15",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "klima-energie",
+    "gesamt": 1,
+    "register": null
+  },
+  {
     "slug": "bitcoin-sorgen-berechtigt-gefahr-im-moment-eher-nicht",
     "title": "Bitcoin: Sorgen berechtigt, Gefahr «im Moment eher nicht»",
     "date": "2026-12-19",
