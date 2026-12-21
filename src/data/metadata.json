@@ -1,5 +1,71 @@
 [
   {
+    "slug": "daten-statt-politik-fuer-srf-ein-verdachtsfall",
+    "title": "Daten statt Politik: Für SRF ein Verdachtsfall",
+    "date": "2026-12-21",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/daten-statt-politik-fuer-srf-ein-verdachtsfall.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Klima/Energie",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "WMO-Mandat und US-Einfluss",
+      "Trennung von Messen und Entscheiden",
+      "Framing von Mitgliedstaaten-Partizipation",
+      "Klimapolitik-Kompetenz internationaler Gremien"
+    ],
+    "tags": [
+      "WMO",
+      "Klimawandel",
+      "SRF",
+      "Framing",
+      "Mandat",
+      "Daten vs Politik",
+      "USA",
+      "Weltwetterorganisation"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Klimawandel: Reden die USA der Weltwetterorganisation drein?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Mike Schäfer",
+      "Celeste Saulo",
+      "António Guterres",
+      "Nicholas Lewis",
+      "Judith Curry"
+    ],
+    "institutionen": [
+      "SRF",
+      "WMO",
+      "IPCC",
+      "UNO",
+      "US-Aussenministerium",
+      "Weltmeteorologiekongress",
+      "Exekutivrat WMO"
+    ],
+    "gesetze_vorlagen": [],
+    "these": "SRF rahmt den legitimen Wunsch eines WMO-Mitgliedstaats nach datenbasierter Berichterstattung als Einmischung, obwohl dies dem Beobachtungsauftrag der Organisation entspricht und über den dafür vorgesehenen Kanal geäussert wurde.",
+    "zusammenfassung": "Der 9min.ch-Artikel kritisiert, dass SRF die Äusserung eines US-Wunschs in einem regulären WMO-Gremium als «Dreinreden» rahmt, obwohl die USA Mitgliedstaat sind und der Kanal genau für solche Anliegen geschaffen wurde. Der Beitrag misst die WMO an Worthäufigkeit statt am Mandat, lässt die Frage nach der Zuständigkeit für Politikempfehlungen unbeantwortet und behandelt die Nähe der WMO zum UNO-Climate Action Team unkritisch als Unabhängigkeit, während der US-Wunsch als Einmischung gilt.",
+    "quelle_datum": "2026-12-16",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004",
+    "dossier": "klima-energie",
+    "gesamt": 1,
+    "register": null
+  },
+  {
     "slug": "russland-hatte-ein-motiv-bei-nord-stream-auch",
     "title": "Russland hatte ein Motiv. Bei Nord Stream auch",
     "date": "2026-12-21",
