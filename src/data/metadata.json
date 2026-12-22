@@ -70,6 +70,78 @@
     "register": null
   },
   {
+    "slug": "bei-srf-fall-pelicot-ja-grooming-gangs-nein",
+    "title": "Bei SRF: Fall Pelicot ja, Grooming Gangs nein",
+    "date": "2026-12-22",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/bei-srf-fall-pelicot-ja-grooming-gangs-nein.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Medienrecht",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Selektive Berichterstattung bei Missbrauchsfällen",
+      "Faktencheck als Schlussstrich",
+      "Grooming Gangs und Behördenversagen",
+      "Opfergerechtigkeit im Service-public-Auftrag"
+    ],
+    "tags": [
+      "SRF",
+      "Grooming Gangs",
+      "Pelicot-Fall",
+      "Faktencheck",
+      "Rochdale",
+      "Auslassung",
+      "Asymmetrie",
+      "Service-public"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Ein britischer ‹Fall Pelicot› erschüttert das Land",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Asymmetrie",
+      "Framing"
+    ],
+    "personen": [
+      "Joanne Young",
+      "Baroness Anne Longfield",
+      "Shabana Mahmood",
+      "Lord Pearson of Rannoch",
+      "Casey",
+      "Jay"
+    ],
+    "institutionen": [
+      "SRF",
+      "BBC",
+      "National Crime Agency",
+      "Justizministerium",
+      "Rotherham Metropolitan Borough Council",
+      "Europol"
+    ],
+    "gesetze_vorlagen": [
+      "Casey-Audit",
+      "Jay-Bericht",
+      "Nationale Untersuchung zu Grooming Gangs",
+      "Neue Straftatbestände Sex mit Kindern unter 16",
+      "Operation Beaconport"
+    ],
+    "these": "SRF berichtet selektiv über britische Missbrauchsfälle nach dem vertrauten Pelicot-Raster, während es den Komplex der Grooming Gangs und das untersuchte Behördenversagen mit einem fehlerhaften Faktencheck ablegt und nicht weiter verfolgt.",
+    "zusammenfassung": "9min.ch kritisiert, dass SRF im Dezember 2026 einen britischen Missbrauchsfall nach dem Pelicot-Muster meldete, aber die Rochdale-Grooming-Gang-Verurteilungen und die nationale Untersuchung zu Behördenversagen ignorierte. Ein SRF-Faktencheck vom Juli 2026 habe falsche Auftraggeber genannt, zentrale Befunde aus dem Casey-Audit und Jay-Bericht weggelassen und das Thema als ausreichend behandelt abgelegt. Die Kritik richtet sich gegen die Programmebene-Auswahl, nicht gegen die einzelne Meldung.",
+    "quelle_datum": "2026-12-22",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004",
+    "dossier": "keins",
+    "gesamt": 1,
+    "register": null
+  },
+  {
     "slug": "die-akw-kostenexplosion-die-schon-im-preis-steckt",
     "title": "Die AKW-Kostenexplosion, die schon im Preis steckt",
     "date": "2026-12-22",
