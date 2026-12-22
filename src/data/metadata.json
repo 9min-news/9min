@@ -1,5 +1,148 @@
 [
   {
+    "slug": "amnesty-klagt-washington-an-srf-fragt-niemanden-sonst",
+    "title": "Amnesty klagt Washington an, SRF fragt niemanden sonst",
+    "date": "2026-12-22",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/amnesty-klagt-washington-an-srf-fragt-niemanden-sonst.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Sicherheitspolitik",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "SRF-Berichterstattung über Völkerrechtsvorwürfe",
+      "Einseitige Quellenwahl bei Kriegsberichterstattung",
+      "Umgang mit NGO-Berichten",
+      "Völkerrechtliche Einordnung militärischer Präsenz"
+    ],
+    "tags": [
+      "SRF",
+      "Echo der Zeit",
+      "Amnesty International",
+      "Völkerrecht",
+      "US-Militär",
+      "Golfkrieg",
+      "Quellenkritik",
+      "Einseitigkeit"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "US-Soldaten in Golf-Hotels: Amnesty erhebt schwere Vorwürfe",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Selektion",
+      "Framing"
+    ],
+    "personen": [
+      "Brian Castner",
+      "Michael Schmitt",
+      "Kevin Jon Heller",
+      "Tim Hawkins",
+      "Oksana Pokaltschuk"
+    ],
+    "institutionen": [
+      "SRF",
+      "Amnesty International",
+      "US-Militär",
+      "CENTCOM",
+      "Pentagon",
+      "Human Rights Watch",
+      "Amnesty Ukraine",
+      "Washington Post",
+      "New York Times"
+    ],
+    "gesetze_vorlagen": [
+      "Zusatzprotokoll I der Genfer Konventionen"
+    ],
+    "these": "SRF präsentiert Amnestys Anklageschrift gegen das US-Militär als Gutachten, ohne Gegenstimmen oder die eigenen Einschränkungen des Berichts zu erwähnen, und behandelt dieselbe Organisation ungleich gegenüber früheren Berichten.",
+    "zusammenfassung": "9min.ch kritisiert, dass SRF in Echo der Zeit und online Amnestys Vorwurf gegen das US-Militär ohne Gegenexperten darstellte, während bei ähnlichen Vorwürfen gegen Israel noch zwei Fachleute befragt wurden. Die Redaktion übernahm Amnestys Rechtsauffassung in die Redaktionsstimme und liess weg, was der Bericht selbst an Einschränkungen enthält, darunter rechtmässige Verlegungen und fehlende Belege für menschliche Schutzschilde. Zudem gab SRF die Zahl der Augenzeugen falsch wieder und verschwieg Amnestys frühere Fehlleistungen im selben Rechtsgebiet.",
+    "quelle_datum": "2026-12-17",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M005",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "die-akw-kostenexplosion-die-schon-im-preis-steckt",
+    "title": "Die AKW-Kostenexplosion, die schon im Preis steckt",
+    "date": "2026-12-22",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-akw-kostenexplosion-die-schon-im-preis-steckt.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Abstimmungen",
+      "Wirtschaft"
+    ],
+    "themen": [
+      "AKW-Kostenschätzungen",
+      "Abstimmungsberichterstattung",
+      "Quellentransparenz",
+      "Szenarien vs. Prognosen"
+    ],
+    "tags": [
+      "AKW-Neubau",
+      "Kostenexplosion",
+      "Tagesschau",
+      "Szenarien-Framing",
+      "Quellenverschweigung",
+      "Abstimmung 28. Februar",
+      "Akademien der Wissenschaften",
+      "Mindestpreis"
+    ],
+    "kritisiertes_medium": "SRF Tagesschau",
+    "kritisierter_beitrag": "AKW-Neubau: Studie warnt vor Kostenexplosionen",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Annalisa Manera",
+      "Andreas Pautz",
+      "Alexander Budzier",
+      "Selim Egloff",
+      "Sassano"
+    ],
+    "institutionen": [
+      "SRF",
+      "Akademien der Wissenschaften Schweiz",
+      "ETH Zürich",
+      "PSI",
+      "EPFL",
+      "Oxford Global Projects",
+      "Energiestiftung SES",
+      "NZZ am Sonntag",
+      "Economiesuisse",
+      "Axpo",
+      "BAK Economics",
+      "Bundesrat"
+    ],
+    "gesetze_vorlagen": [
+      "Bewilligungsverbot für neue AKW (Abstimmung 28. Februar 2027)"
+    ],
+    "these": "SRF präsentiert eine Zielgrösse und eine illustrative Annahme als Prognosespanne, verschweigt die Distanzierung der Urheber und liefert so eine unprüfbare Zahl in den Abstimmungskampf, die exakt mit dem Slogan der Nein-Kampagne übereinstimmt.",
+    "zusammenfassung": "Der Artikel kritisiert, dass die SRF Tagesschau Szenariowerte (8–43 Milliarden Franken) als «Schätzungen» und Bandbreite darstellt, obwohl die Urheber bei Akademien und ETH/PSI diese ausdrücklich nicht als Prognosen oder Grenzwerte bezeichnen und vier Tage vor der Sendung gemeinsam davor warnten. Die Studie wird nur als aus dem «Lager der AKW-Gegner» stammend eingeführt, ohne Name, Titel, Datum oder Fundstelle zu nennen, während eine auffindbare Studie desselben Senders vom 16. Dezember sehr wohl Autor und Auftraggeber nannte. Die Kritik bemängelt zudem, dass Maneras Serienbau-Behauptungen ebenso wenig geprüft werden wie der Mindestpreis-Mechanismus, der Verluste nicht verhindert, sondern auf Steuerzahler verlagert.",
+    "quelle_datum": "2026-12-21",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Tagesschau",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M007",
+    "dossier": "klima-energie",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "daten-statt-politik-fuer-srf-ein-verdachtsfall",
     "title": "Daten statt Politik: Für SRF ein Verdachtsfall",
     "date": "2026-12-21",
