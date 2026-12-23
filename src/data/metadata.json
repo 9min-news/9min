@@ -1,5 +1,90 @@
 [
   {
+    "slug": "guterres-bilanz-bei-srf-viel-temperament-keine-streitfaelle",
+    "title": "Guterres' Bilanz bei SRF: viel Temperament, keine Streitfälle",
+    "date": "2026-12-23",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/guterres-bilanz-bei-srf-viel-temperament-keine-streitfaelle.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "EU/Aussenpolitik",
+      "Wirtschaft"
+    ],
+    "themen": [
+      "UNO-Bilanz Guterres",
+      "Israel-UNO-Konflikt",
+      "Schweiz als Gaststaat",
+      "UNO-Finanzierung und Reformen",
+      "Ukraine-Diplomatie"
+    ],
+    "tags": [
+      "Guterres",
+      "UNO-Bilanz",
+      "Echo der Zeit",
+      "Temperament-Framing",
+      "Israel Kontaktabbruch",
+      "Artikel 99",
+      "UNRWA",
+      "UNO 80"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Ein Mann, der Angst hat vor dem eigenen Mut",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "António Guterres",
+      "Danny Danon",
+      "Gilad Erdan",
+      "Israel Katz",
+      "Christian Wenaweser",
+      "Richard Gowan",
+      "Dan Negrea",
+      "Thant Myint-U",
+      "Wladimir Putin",
+      "Noel Castree",
+      "Bjørn Lomborg",
+      "Bob Ward",
+      "Rebeca Grynspan",
+      "Catherine Pollard",
+      "Guy Ryder"
+    ],
+    "institutionen": [
+      "UNO",
+      "SRF",
+      "International Crisis Group",
+      "UNRWA",
+      "OIOS",
+      "UNO-Sicherheitsrat",
+      "UNO-Generalversammlung",
+      "EDA",
+      "Bundesrat",
+      "University of Technology Sydney",
+      "LSE",
+      "Keystone-SDA"
+    ],
+    "gesetze_vorlagen": [
+      "Artikel 99 UNO-Charta",
+      "UNO 80 Reformprogramm"
+    ],
+    "these": "Die SRF-Bilanz misst Guterres' zehnjährige Amtszeit am Temperament statt an Ergebnissen, Kosten und Konflikten und lässt die prüfbaren Episoden weg, die das eigene Urteil widerlegen würden.",
+    "zusammenfassung": "Der SRF-Beitrag 'Echo der Zeit' zeichnet Guterres als Mann, der 'Angst hat vor dem eigenen Mut', und misst seine Amtszeit am Temperament statt an Sachergebnissen. Zentrale Konflikte und Erfolge fehlen: der Kontaktabbruch Israels, Artikel 99-Einsatz, Getreideabkommen, Kasan-Reise, Schweizer Gaststaatsrolle und Beitragszahlerperspektive. Die Quellenauswahl beschränkt sich auf UNO-Insider, kritische Stimmen wie die USA fehlen.",
+    "quelle_datum": "2026-12-22",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "amnesty-klagt-washington-an-srf-fragt-niemanden-sonst",
     "title": "Amnesty klagt Washington an, SRF fragt niemanden sonst",
     "date": "2026-12-22",
