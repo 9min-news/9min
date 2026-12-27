@@ -1,5 +1,156 @@
 [
   {
+    "slug": "die-bodenkarte-die-alles-zeigt-ausser-ihrem-preis",
+    "title": "Die Bodenkarte, die alles zeigt ausser ihrem Preis",
+    "date": "2026-12-24",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-bodenkarte-die-alles-zeigt-ausser-ihrem-preis.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Gesellschaft"
+    ],
+    "themen": [
+      "Bodenkartierung Schweiz",
+      "Bodenschutz und Finanzierung",
+      "Föderale Datenverantwortung",
+      "Eigentumsrechte und Planung"
+    ],
+    "tags": [
+      "Bodenkartierung",
+      "Bodenschutz",
+      "Kostentransparenz",
+      "Framing",
+      "Auslassung",
+      "Bauernverband",
+      "Bafu",
+      "Bundeshaushalt"
+    ],
+    "kritisiertes_medium": "SRF 4 News",
+    "kritisierter_beitrag": "Streit um Schweizer Böden: Bund bremst beim Bodenschutz",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Müller-Altermatt",
+      "Bisig",
+      "Stadelmann",
+      "Michael Graber",
+      "Benjamin Giezendanner",
+      "Christian Wasserfallen"
+    ],
+    "institutionen": [
+      "SRF",
+      "Bafu",
+      "BLW",
+      "Agroscope",
+      "Bauernverband",
+      "Bundesrat",
+      "ARE",
+      "nationalrätliche Umweltkommission",
+      "Kantone"
+    ],
+    "gesetze_vorlagen": [
+      "Bodenstrategie 2020",
+      "Entlastungspaket 2027",
+      "Kommissionsmotion Fruchtfolgeflächen kartieren bis 2031"
+    ],
+    "these": "SRF rahmt eine offene Finanzierungsfrage als Bremsmanöver des Bundes, lässt die Kosten von rund 430 Millionen Franken, die Bereitschaft der Kantone zur hälftigen Finanzierung und die Eigentümerperspektive weg und macht so eine politische Abwägung zur Gesinnungsfrage.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Beitrag zur Schweizer Bodenkartierung und zeigt, dass wesentliche Fakten fehlen: die Gesamtkosten von rund 430 Millionen Franken über 20 Jahre, die Bereitschaft der Kantone zur hälftigen Finanzierung, die Stellungnahme des Bauernverbands und der historische Kontext der Schliessung des Kartierungsdienstes 1996. Zudem wird eine falsche Kennzahl (13 Prozent statt 8,41 Prozent der Gesamtfläche) kritisiert und bemängelt, dass nur Pro-Kartierungs-Stimmen zu Wort kommen, während die Kostenseite und die Eigentümerperspektive fehlen.",
+    "quelle_datum": "2026-12-22",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF Investigativ",
+    "kritik_schwere": 3,
+    "muster_id": "M004",
+    "dossier": "bundesfinanzen",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "srf-verschreibt-thailands-jungen-den-staat-dem-sie-misstrauen",
+    "title": "SRF verschreibt Thailands Jungen den Staat, dem sie misstrauen",
+    "date": "2026-12-24",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/srf-verschreibt-thailands-jungen-den-staat-dem-sie-misstrauen.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "Wirtschaft"
+    ],
+    "themen": [
+      "Demografie und Geburtenrückgang in Thailand",
+      "Framing von Kinderlosigkeit als Staatsversagen",
+      "Wirksamkeit staatlicher Familienpolitik",
+      "Quellenauswahl in der Demografie-Berichterstattung"
+    ],
+    "tags": [
+      "Demografie",
+      "Geburtenrate",
+      "Thailand",
+      "Framing",
+      "Versorgungslücke",
+      "Familienpolitik",
+      "Rendez-vous",
+      "Gegenprobe"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Thailand altert, bevor es reich wird",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Selektion"
+    ],
+    "personen": [
+      "Nok",
+      "Amporn Benjapolpitak",
+      "Bergsvik",
+      "Fauske",
+      "Hart",
+      "Kearney",
+      "Levine"
+    ],
+    "institutionen": [
+      "SRF",
+      "Institut für Bevölkerungs- und Sozialforschung",
+      "Weltbank",
+      "UN-Bevölkerungsfonds",
+      "OECD",
+      "Bank of Thailand",
+      "ISEAS",
+      "Foreign Policy",
+      "Asia Economy",
+      "NIDA",
+      "OSW",
+      "Rechnungshof Südkorea",
+      "Gesundheitsdepartement Thailand"
+    ],
+    "gesetze_vorlagen": [
+      "Every Birth Matters Kampagne",
+      "Mutterschaftsurlaub Thailand",
+      "Vaterschaftsurlaub Thailand"
+    ],
+    "these": "Der SRF-Beitrag rahmt die freie Entscheidung über Kinder als Versorgungslücke des Staates, ohne Gegenbeispiele zu prüfen, in denen staatliche Angebote existieren, der Geburtenrückgang aber trotzdem eintritt.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert einen SRF-Rendez-vous-Beitrag zur Demografiekrise Thailands, weil er den Geburtenrückgang als staatliche Versorgungslücke rahmt und systematisch Gegenbeispiele auslässt: Südkorea, Finnland, Schweden und Ungarn zeigen, dass ausgebauter Staatseinsatz die Geburtenrate nicht zuverlässig hebt. Der Beitrag befragt Kinderwünsche der 1970er, aber nicht jene von heute, und zeigt Nutzen staatlicher Programme, ohne deren Kosten oder Finanzierbarkeit zu problematisieren.",
+    "quelle_datum": "2026-12-21",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 2,
+    "muster_id": "M004",
+    "dossier": "keins",
+    "gesamt": 1,
+    "register": null
+  },
+  {
     "slug": "guterres-bilanz-bei-srf-viel-temperament-keine-streitfaelle",
     "title": "Guterres' Bilanz bei SRF: viel Temperament, keine Streitfälle",
     "date": "2026-12-23",
