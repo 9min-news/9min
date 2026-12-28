@@ -1,5 +1,158 @@
 [
   {
+    "slug": "mehr-staatsgeld-als-spenden-helvetas-beklagt-berns-eigennutz",
+    "title": "Mehr Staatsgeld als Spenden: Helvetas beklagt Berns Eigennutz",
+    "date": "2026-12-28",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/mehr-staatsgeld-als-spenden-helvetas-beklagt-berns-eigennutz.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "Entwicklungshilfe und Bundeshaushalt",
+      "Interessenkonflikt bei Quellenwahl",
+      "Wirkungskontrolle der Auslandshilfe",
+      "Parlamentsentscheid vs. Medienrahmung"
+    ],
+    "tags": [
+      "Helvetas",
+      "DEZA",
+      "Eigeninteresse",
+      "Solidarität",
+      "Echo der Zeit",
+      "Virginie Mangin",
+      "Parlamentsentscheid",
+      "Wirkungsmessung"
+    ],
+    "kritisiertes_medium": "SRF Echo der Zeit",
+    "kritisierter_beitrag": "Wenn helfen aus Eigennutz statt aus Solidarität zur Norm wird",
+    "kritisierter_autor": "Virginie Mangin",
+    "kritik_typ": [
+      "Selektion",
+      "Interessenkonflikt",
+      "Auslassung"
+    ],
+    "personen": [
+      "Melchior Lengsfeld",
+      "Virginie Mangin",
+      "Dambisa Moyo",
+      "Angus Deaton",
+      "Jeffrey Sachs",
+      "Michael Clemens",
+      "Doucouliagos",
+      "Paldam"
+    ],
+    "institutionen": [
+      "SRF",
+      "Echo der Zeit",
+      "SWI swissinfo.ch",
+      "Helvetas",
+      "DEZA",
+      "SECO",
+      "Sida",
+      "EU",
+      "Bundesrat",
+      "Parlament",
+      "ETH-Zentrum NADEL",
+      "Eidgenössische Finanzkontrolle",
+      "Militärakademie",
+      "CSS der ETH",
+      "DAC"
+    ],
+    "gesetze_vorlagen": [
+      "IZA-Rahmen 2025–2028",
+      "Entlastungspaket 27",
+      "Botschaft Strategie 2025–28",
+      "Strategie 2021–24"
+    ],
+    "these": "Der SRF-Beitrag rahmt einen parlamentarischen Haushaltsentscheid als moralischen Niedergang, überlässt das Wort dem Hauptbegünstigten Helvetas und lässt wesentliche Fakten zu Parlamentsbeschluss, erklärter Bundesstrategie und Wirkungsmessung weg.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert, dass SRF Echo der Zeit die Kürzung des Entwicklungshilfebudgets ausschliesslich durch den Geschäftsleiter von Helvetas kommentieren lässt, dessen Organisation zu 46 Prozent vom Bund finanziert wird, ohne einen Parlamentarier, Ökonomen oder die Eidgenössische Finanzkontrolle zu Wort kommen zu lassen. Der Beitrag verschweigt, dass Eigeninteresse seit Jahren erklärtes Prinzip der Bundesstrategie ist, dass das Parlament die Kürzungen beschlossen hat und dass die Forschung zur Wirksamkeit der Hilfe gespalten ist. Der Titel suggeriert einen moralischen Verfall, wo ein ordentlicher Haushaltsentscheid stattfand.",
+    "quelle_datum": "2026-12-19",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News / Dialog",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "bundesfinanzen",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "wie-lange-bleibt-das-co2-der-hydrokohle-im-berg",
+    "title": "Wie lange bleibt das CO₂ der Hydrokohle im Berg?",
+    "date": "2026-12-28",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/wie-lange-bleibt-das-co2-der-hydrokohle-im-berg.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Klima/Energie",
+      "Wirtschaft"
+    ],
+    "themen": [
+      "Hydrokohle CO₂-Speicherung",
+      "Medienberichterstattung Klimaziele",
+      "Negativemissionen Finanzierung",
+      "Forschung vs. Lösungsframing"
+    ],
+    "tags": [
+      "Hydrokohle",
+      "CO₂-Speicherung",
+      "SRF",
+      "Negativemissionen",
+      "Recoal",
+      "Empa",
+      "Innosuisse",
+      "Zertifikate"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Mit Hydrokohle CO₂ im Berg einlagern: So könnte es gehen",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Jan Wurzbacher"
+    ],
+    "institutionen": [
+      "SRF",
+      "Empa",
+      "Innosuisse",
+      "Recoal",
+      "Fachhochschule OST",
+      "Bundesrat",
+      "Puro.earth",
+      "Hydrochar Network",
+      "TA-SWISS",
+      "Öko-Institut",
+      "Climeworks",
+      "EU"
+    ],
+    "gesetze_vorlagen": [
+      "Klima- und Innovationsgesetz",
+      "CO₂-Gesetz",
+      "CO₂-Abgabe auf Brennstoffe"
+    ],
+    "these": "SRF rahmt einen offenen Forschungsversuch als Klimasolution, während die entscheidenden Fragen nach Permanenz, Preis pro Tonne und Zahler unbeantwortet bleiben.",
+    "zusammenfassung": "Der Artikel kritisiert, dass der SRF-Beitrag über Hydrokohle-Speicherung im Berg einen laufenden Versuch als Lösung darstellt, obwohl die Kernfrage der Dauerhaftigkeit erst bis 2028 geprüft wird. Kosten, Zahler und bekannte Forschungsergebnisse zur Stabilität von Hydrokohle fehlen, ebenso wie der skeptische Bundesrats-Bericht zu pflanzenbasierter Speicherung. Der Staat tritt als Zielsetzer, Forscher, Förderer und Finanzierer in einer Rolle auf, ohne dass unabhängige Stimmen gehört werden.",
+    "quelle_datum": "2026-12-24",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "SRF4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "klima-energie",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "die-glosse-die-srfs-eigene-nachrichten-widerlegen",
     "title": "Die Glosse, die SRFs eigene Nachrichten widerlegen",
     "date": "2026-12-27",
