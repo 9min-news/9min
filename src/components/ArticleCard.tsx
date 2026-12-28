@@ -4,6 +4,7 @@ import { formatDate } from '@/lib/utils'
 
 interface ArticleCardProps {
   article: Article
+  event?: string   // Umami event name for clicks on this card
 }
 
 const TYPE_LABELS: Record<Article['type'], string> = {
@@ -14,13 +15,14 @@ const TYPE_LABELS: Record<Article['type'], string> = {
   bericht: 'Bericht',
 }
 
-export function ArticleCard({ article }: ArticleCardProps) {
+export function ArticleCard({ article, event }: ArticleCardProps) {
   const isGold = article.type === 'analyse' || article.type === 'grundlage'
 
   return (
     <article>
       <Link
         href={`/${article.slug}`}
+        data-umami-event={event}
         style={{ display: 'block', textDecoration: 'none', color: 'inherit' }}
       >
         <span

@@ -80,7 +80,7 @@ export default function BerichtePage() {
             margin: '0',
             lineHeight: 1.5,
           }}>
-            Vollständige Kennzahlen nach Quartal: Fehlertypen, Schweregrade, Medien, Themen.
+            Vollständige Kennzahlen nach Quartal, neu mit Q4 2026: Fehlertypen, Muster, Dossiers, Medien, Themen.
           </p>
         </div>
 

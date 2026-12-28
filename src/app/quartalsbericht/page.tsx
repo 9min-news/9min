@@ -2,20 +2,33 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Header } from '@/components/Header'
 import { Footer } from '@/components/Footer'
+import fs from 'fs'
+import path from 'path'
 import rawMetadata from '@/data/metadata.json'
+import { getAllMuster } from '@/lib/muster'
+import { dossierIndex } from '@/lib/dossiers'
+
+// One entry per quarter, oldest first. The newest is the default view; add the next one here.
+const QUARTERS = [
+  { key: 'q2', name: 'Q2 2026', months: 'März–Juni', range: 'März bis Juni 2026', ordinal: 'zweiten', from: '2026-03-01', to: '2026-06-30' },
+  { key: 'q3', name: 'Q3 2026', months: 'Juli–September', range: 'Juli bis September 2026', ordinal: 'dritten', from: '2026-07-01', to: '2026-09-30' },
+  { key: 'q4', name: 'Q4 2026', months: 'Oktober–Dezember', range: 'Oktober bis Dezember 2026', ordinal: 'vierten', from: '2026-10-01', to: '2026-12-31' },
+] as const
+
+// SRF programmes that are sometimes entered as the medium itself
+const SRF_SENDUNGEN = new Set(['Rendez-vous', 'Tagesschau', 'Echo der Zeit', 'Radio SRF 4 News', 'Schweiz Aktuell', 'Club', '10vor10'])
+
+function pickQuarter(q?: string) {
+  return QUARTERS.find(x => x.key === q) ?? QUARTERS[QUARTERS.length - 1]
+}
 
 export async function generateMetadata(
   { searchParams }: { searchParams: Promise<{ q?: string }> }
 ): Promise<Metadata> {
-  const { q } = await searchParams
-  const isQ2 = q === 'q2'
+  const quarter = pickQuarter((await searchParams).q)
   return {
-    title: isQ2
-      ? 'Quartalsbericht Q2 · März–Juni 2026 — 9min'
-      : 'Quartalsbericht Q3 · Juli–September 2026 — 9min',
-    description: isQ2
-      ? 'Systematische Auswertung der 9min-Medienkritik: Fehlertypen, Themen und Strukturmuster im zweiten Quartal 2026 (März–Juni).'
-      : 'Systematische Auswertung der 9min-Medienkritik: Fehlertypen, Themen und Strukturmuster im dritten Quartal 2026 (Juli–September).',
+    title: `Quartalsbericht ${quarter.name.slice(0, 2)} · ${quarter.months} 2026`,
+    description: `Systematische Auswertung der 9min-Medienkritik: Fehlertypen, Themen und Strukturmuster im ${quarter.ordinal} Quartal 2026 (${quarter.months}).`,
   }
 }
 
@@ -44,6 +57,8 @@ type Article = {
   quelle_redaktion: string
   kritik_schwere: number
   muster_id: string
+  dossier?: string
+  gesamt?: number | null
 }
 
 const KRITIK_TYP_DEFINITIONS: Record<string, string> = {
@@ -141,22 +156,17 @@ function SectionHeading({ children }: { children: React.ReactNode }) {
 export default async function QuartalPage(
   { searchParams }: { searchParams: Promise<{ q?: string }> }
 ) {
-  const { q } = await searchParams
-  const isQ2 = q === 'q2'
+  const quarter = pickQuarter((await searchParams).q)
   const all = rawMetadata as Article[]
-  const articles = all.filter(a =>
-    isQ2
-      ? a.date >= '2026-03-01' && a.date <= '2026-06-30'
-      : a.date >= '2026-07-01' && a.date <= '2026-09-30'
-  )
-  const quarterLabel = isQ2 ? 'Q2 · März–Juni 2026' : 'Q3 · Juli–September 2026'
-  const quarterSlug = isQ2 ? 'quartalsbericht-q2-2026' : 'quartalsbericht-q3-2026'
-  const quarterDateRange = isQ2 ? 'März bis Juni 2026' : 'Juli bis September 2026'
+  const articles = all.filter(a => a.type === 'medienkritik' && a.date >= quarter.from && a.date <= quarter.to)
+  const quarterSlug = `quartalsbericht-${quarter.key}-2026`
+  const hasBericht = fs.existsSync(path.join(process.cwd(), 'content', 'berichte', `${quarterSlug}.md`))
+  const quarterDateRange = quarter.range
 
   // ── Normalize medium names for display ───────────────────────────────────
   function normalizeMedium(m: string): string {
     if (!m) return ''
-    if (m.startsWith('SRF')) return 'SRF'
+    if (m.startsWith('SRF') || SRF_SENDUNGEN.has(m)) return 'SRF'
     if (m === 'Tagesanzeiger') return 'Tages-Anzeiger'
     if (m === 'NZZ am Sonntag') return 'NZZ am Sonntag'  // keep distinct from NZZ
     return m
@@ -169,6 +179,26 @@ export default async function QuartalPage(
   ).size
   const avgSchwere = (articles.reduce((s, a) => s + (a.kritik_schwere ?? 2), 0) / totalCount).toFixed(1)
   const pctSchwere3 = Math.round(articles.filter(a => a.kritik_schwere === 3).length / totalCount * 100)
+
+  // ── Verfassungs-Rating, Dossiers, Muster (in the data since Q4 2026) ─────
+  const rated = articles.filter(a => typeof a.gesamt === 'number')
+  const hasRating = rated.length > 0
+  const ratingCount = (n: number) => rated.filter(a => a.gesamt === n).length
+
+  const dossierTitles = dossierIndex()
+  const dossierCounts: Record<string, number> = {}
+  for (const a of articles) {
+    if (a.dossier && a.dossier !== 'keins') dossierCounts[a.dossier] = (dossierCounts[a.dossier] ?? 0) + 1
+  }
+  const dossierRanking = Object.entries(dossierCounts).sort((a, b) => b[1] - a[1])
+  const inDossier = dossierRanking.reduce((s, [, n]) => s + n, 0)
+
+  const musterById = Object.fromEntries(getAllMuster().map(m => [m.id, m]))
+  const musterCounts: Record<string, number> = {}
+  for (const a of articles) {
+    if (a.muster_id && musterById[a.muster_id]) musterCounts[a.muster_id] = (musterCounts[a.muster_id] ?? 0) + 1
+  }
+  const musterRanking = Object.entries(musterCounts).sort((a, b) => b[1] - a[1]).slice(0, 10)
 
   // ── Kritik-Typ ranking ────────────────────────────────────────────────────
   const typMap: Record<string, Article[]> = {}
@@ -203,7 +233,7 @@ export default async function QuartalPage(
 
   // ── Top severity 3 cases ──────────────────────────────────────────────────
   const topCases = articles
-    .filter(a => a.kritik_schwere === 3 && a.these)
+    .filter(a => (hasRating ? a.gesamt === 3 : a.kritik_schwere === 3) && a.these)
     .sort((a, b) => b.date.localeCompare(a.date))
     .slice(0, 10)
 
@@ -280,7 +310,7 @@ export default async function QuartalPage(
           letterSpacing: '-0.02em',
           lineHeight: 1.15,
         }}>
-          {isQ2 ? 'Q2 2026' : 'Q3 2026'}
+          {quarter.name}
         </h1>
         <p style={{
           fontFamily: 'var(--font-body)',
@@ -290,7 +320,7 @@ export default async function QuartalPage(
           margin: '0 0 32px',
           lineHeight: 1.65,
         }}>
-          {quarterDateRange} — {totalCount} Analysen, {distinctMedien} Medien erfasst.{' '}
+          {quarterDateRange} — {totalCount} Analysen, {hasRating ? `${inDossier} davon in Dossiers` : `${distinctMedien} Medien erfasst`}.{' '}
           Eine systematische Auswertung: welche Fehlertypen dominieren, welche Themen
           dahinter stehen, wie 9min arbeitet.
         </p>
@@ -304,10 +334,11 @@ export default async function QuartalPage(
           borderRadius: '2px',
           overflow: 'hidden',
         }}>
-          {[
-            { label: '← Q2 · März–Juni', href: '?q=q2', active: isQ2 },
-            { label: 'Q3 · Juli–September →', href: '/quartalsbericht', active: !isQ2 },
-          ].map(({ label, href, active }) => (
+          {QUARTERS.map((x, i) => ({
+            label: `${x.name.slice(0, 2)} · ${x.months}`,
+            href: i === QUARTERS.length - 1 ? '/quartalsbericht' : `/quartalsbericht?q=${x.key}`,
+            active: x.key === quarter.key,
+          })).map(({ label, href, active }) => (
             <Link
               key={label}
               href={href}
@@ -330,7 +361,7 @@ export default async function QuartalPage(
         </div>
 
         {/* Link to long-form article */}
-        <div style={{ marginBottom: '40px' }}>
+        {hasBericht && <div style={{ marginBottom: '40px' }}>
           <Link
             href={`/${quarterSlug}`}
             style={{
@@ -344,7 +375,7 @@ export default async function QuartalPage(
           >
             Zum langen Bericht →
           </Link>
-        </div>
+        </div>}
 
         {/* Anchor nav */}
         <div style={{ display: 'flex', gap: '24px', borderTop: '1px solid var(--color-border)', paddingTop: '20px', marginBottom: '0' }}>
@@ -395,12 +426,17 @@ export default async function QuartalPage(
             border: '1px solid var(--color-border)',
             marginBottom: '56px',
           }}>
-            {[
+            {(hasRating ? [
+              { value: totalCount.toString(), label: 'Analysen' },
+              { value: inDossier.toString(), label: 'in Dossiers' },
+              { value: ratingCount(3).toString(), label: 'Verfassung 3/4' },
+              { value: ratingCount(1).toString(), label: 'Verfassung 1/4' },
+            ] : [
               { value: totalCount.toString(), label: 'Analysen' },
               { value: distinctMedien.toString(), label: 'Medien erfasst' },
               { value: `Ø ${avgSchwere}`, label: 'Schwere (∅)' },
               { value: `${pctSchwere3}%`, label: 'kritische Fälle' },
-            ].map(({ value, label }) => (
+            ]).map(({ value, label }) => (
               <div key={label} style={{
                 background: 'var(--color-bg-paper)',
                 padding: '20px 16px',
@@ -554,6 +590,37 @@ export default async function QuartalPage(
               )
             })}
           </ul>
+
+          {/* Muster */}
+          {musterRanking.length > 0 && (
+            <>
+              <SectionHeading>Wiederkehrende Muster</SectionHeading>
+              <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 8px' }}>
+                {musterRanking.map(([id, count]) => (
+                  <li key={id} style={{ marginBottom: '10px' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
+                      <Link href={`/muster/${musterById[id].slug}`} style={{
+                        fontFamily: 'var(--font-body)',
+                        fontSize: '14px',
+                        color: 'var(--color-tannengruen)',
+                        textDecoration: 'none',
+                      }}>
+                        {id} · {musterById[id].title}
+                      </Link>
+                      <span style={{
+                        fontFamily: 'var(--font-body)',
+                        fontSize: '12px',
+                        color: 'var(--color-textgrau-hell)',
+                      }}>
+                        {count}×
+                      </span>
+                    </div>
+                    <Bar value={count} max={musterRanking[0][1]} />
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
 
           {/* Quellen im Fokus */}
           <SectionHeading>Quellen im Fokus</SectionHeading>
@@ -728,6 +795,47 @@ export default async function QuartalPage(
             institutionelle Interessenkonflikte. Diese Übersicht zeigt, was tatsächlich
             auf dem Spiel stand.
           </p>
+
+          {/* Dossiers */}
+          {dossierRanking.length > 0 && (
+            <>
+              <SectionHeading>Dossiers</SectionHeading>
+              <p style={{
+                fontFamily: 'var(--font-body)',
+                fontSize: '14px',
+                color: 'var(--color-textgrau)',
+                margin: '0 0 20px',
+                lineHeight: 1.6,
+              }}>
+                {inDossier} der {totalCount} Analysen gehören zu einem Dossier: einem Thema, das 9min
+                über Monate verfolgt, mit Zeitachse und allen Beiträgen dazu.
+              </p>
+              <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 48px' }}>
+                {dossierRanking.map(([slug, count]) => (
+                  <li key={slug} style={{ marginBottom: '10px' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
+                      <Link href={`/dossiers/${slug}`} style={{
+                        fontFamily: 'var(--font-body)',
+                        fontSize: '14px',
+                        color: 'var(--color-tannengruen)',
+                        textDecoration: 'none',
+                      }}>
+                        {dossierTitles[slug]?.title ?? slug}
+                      </Link>
+                      <span style={{
+                        fontFamily: 'var(--font-body)',
+                        fontSize: '12px',
+                        color: 'var(--color-textgrau-hell)',
+                      }}>
+                        {count}×
+                      </span>
+                    </div>
+                    <Bar value={count} max={dossierRanking[0][1]} />
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
 
           {/* Themenlandschaft */}
           <SectionHeading>Themenlandschaft</SectionHeading>
@@ -930,9 +1038,12 @@ export default async function QuartalPage(
               title: 'Feste Fehlertaxonomie',
               body: `Die ${Object.keys(KRITIK_TYP_DEFINITIONS).length} Kritik-Typen sind nicht frei erfunden, sondern entstammen der Forschung zu journalistischen Verzerrungen. Sie werden im Quartal nicht verändert. Das erlaubt Vergleiche über Zeit.`,
             },
-            {
+            hasRating ? {
+              title: 'Gemessen am Verfassungsauftrag',
+              body: `Seit diesem Quartal wird jede Analyse an Art. 4 RTVG gemessen: sachgerechte Darstellung, Vielfalt der Ansichten, freie Meinungsbildung, je auf einer Skala von 0 (erfüllt) bis 4 (schwer). Im ${quarter.name.slice(0, 2)} liegen ${ratingCount(1)} Analysen bei Stufe 1, ${ratingCount(2)} bei Stufe 2 und ${ratingCount(3)} bei Stufe 3; Stufe 4 wurde nie vergeben. Die Häufung bei Stufe 2 ist auch eine Schwäche der Bewertung; sie wurde Mitte Dezember nachgeschärft, was sich erst im nächsten Quartal zeigen wird.`,
+            } : {
               title: 'Schwerestufen nach Massstab',
-              body: `Schwere 1 ist ein handwerklicher Fehler. Schwere 2 verzerrt das Bild. Schwere 3 schadet dem demokratischen Diskurs messbar. ${pctSchwere3}% der Analysen im ${isQ2 ? 'Q2' : 'Q3'} erreichen Stufe 3 — nicht weil 9min dramatisiert, sondern weil die Fälle es sind.`,
+              body: `Schwere 1 ist ein handwerklicher Fehler. Schwere 2 verzerrt das Bild. Schwere 3 schadet dem demokratischen Diskurs messbar. ${pctSchwere3}% der Analysen im ${quarter.name.slice(0, 2)} erreichen Stufe 3 — nicht weil 9min dramatisiert, sondern weil die Fälle es sind.`,
             },
             {
               title: 'Keine Meinungsjournalismus-Falle',

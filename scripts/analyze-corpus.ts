@@ -4,10 +4,11 @@
  *
  * Usage:
  *   npx tsx scripts/analyze-corpus.ts
- *   npx tsx scripts/analyze-corpus.ts --quarter 2026-Q2
+ *   npx tsx scripts/analyze-corpus.ts --quarter 2026-Q4
+ *   (also --quarter=2026-Q4; prints the quarter, then a comparison with the one before)
  */
 
-import { readFileSync } from 'fs';
+import { readFileSync, readdirSync } from 'fs';
 import { join } from 'path';
 
 interface Article {
@@ -30,6 +31,9 @@ interface Article {
   quelle_sendung?: string;
   quelle_redaktion?: string;
   quelle_datum?: string;
+  muster_id?: string;
+  dossier?: string;
+  gesamt?: number | null;
 }
 
 function count<T extends string>(items: T[]): Record<string, number> {
@@ -67,12 +71,39 @@ const all: Article[] = JSON.parse(readFileSync(metadataPath, 'utf-8'));
 
 const medienkritik = all.filter(a => a.type === 'medienkritik');
 
-// Quarter filter
-const quarterArg = process.argv.find(a => a.startsWith('--quarter='))?.split('=')[1];
-const [qYear, qQ] = quarterArg?.split('-') ?? [];
-const qNum = qQ ? parseInt(qQ.replace('Q', '')) : null;
-const qStart = qNum ? `${qYear}-${String((qNum - 1) * 3 + 1).padStart(2, '0')}-01` : null;
-const qEnd = qNum ? `${qYear}-${String(qNum * 3).padStart(2, '0')}-30` : null;
+// Quarter filter: --quarter 2026-Q4 or --quarter=2026-Q4
+const argv = process.argv.slice(2);
+const qi = argv.findIndex(a => a === '--quarter' || a.startsWith('--quarter='));
+const quarterArg = qi < 0 ? undefined : argv[qi].includes('=') ? argv[qi].split('=')[1] : argv[qi + 1];
+
+function quarterRange(key: string): [string, string] {
+  const m = /^(\d{4})-Q([1-4])$/.exec(key);
+  if (!m) throw new Error(`--quarter expects e.g. 2026-Q4, got "${key}"`);
+  const year = Number(m[1]), q = Number(m[2]);
+  const lastMonth = q * 3;
+  const lastDay = new Date(Date.UTC(year, lastMonth, 0)).getUTCDate();
+  const mm = (n: number) => String(n).padStart(2, '0');
+  return [`${year}-${mm(lastMonth - 2)}-01`, `${year}-${mm(lastMonth)}-${mm(lastDay)}`];
+}
+
+function previousQuarter(key: string): string {
+  const [y, q] = key.split('-Q').map(Number);
+  return q === 1 ? `${y - 1}-Q4` : `${y}-Q${q - 1}`;
+}
+
+function inQuarter(key: string): Article[] {
+  const [from, to] = quarterRange(key);
+  return medienkritik.filter(a => a.date >= from && a.date <= to);
+}
+
+// Pattern titles from content/muster/M0xx-*.md
+const musterTitles: Record<string, string> = {};
+for (const f of readdirSync(join(process.cwd(), 'content/muster')).filter(f => f.endsWith('.md'))) {
+  const text = readFileSync(join(process.cwd(), 'content/muster', f), 'utf-8');
+  const id = /^id:\s*"?([^"\n]+)"?/m.exec(text)?.[1];
+  const title = /^title:\s*"?([^"\n]+)"?/m.exec(text)?.[1];
+  if (id && title) musterTitles[id] = title;
+}
 
 function analyzeSet(articles: Article[], label: string) {
   banner(label);
@@ -132,12 +163,42 @@ function analyzeSet(articles: Article[], label: string) {
   const gesetze = count(articles.flatMap(a => a.gesetze_vorlagen ?? []));
   printTop(gesetze, 15);
 
-  // Schwere-3 articles
-  const schwere3 = articles.filter(a => a.kritik_schwere === 3);
-  section(`Schwere-3 articles (${schwere3.length})`);
-  schwere3.sort((a, b) => a.date.localeCompare(b.date)).forEach(a => {
+  // Fields that exist since Q4 2026
+  const rated = articles.filter(a => typeof a.gesamt === 'number');
+  if (rated.length) {
+    section(`Verfassungs-Rating (gesamt), ${rated.length} of ${articles.length} rated`);
+    sorted(count(rated.map(a => String(a.gesamt)))).sort((a, b) => a[0].localeCompare(b[0]))
+      .forEach(([k, v]) => console.log(`  Gesamt ${k}: ${v} (${Math.round(v / rated.length * 100)}%)`));
+
+    section('Verfassungs-Rating by month');
+    const months = [...new Set(rated.map(a => a.date.slice(0, 7)))].sort();
+    for (const m of months) {
+      const c = count(rated.filter(a => a.date.startsWith(m)).map(a => String(a.gesamt)));
+      console.log(`  ${m}  1: ${c['1'] ?? 0}  2: ${c['2'] ?? 0}  3: ${c['3'] ?? 0}`);
+    }
+  }
+
+  const withDossier = articles.filter(a => a.dossier && a.dossier !== 'keins');
+  if (withDossier.length) {
+    section(`Dossiers (${withDossier.length} of ${articles.length} assigned)`);
+    printTop(count(withDossier.map(a => a.dossier!)), 20);
+  }
+
+  const withMuster = articles.filter(a => a.muster_id);
+  if (withMuster.length) {
+    section(`Muster (${withMuster.length} of ${articles.length} assigned)`);
+    printTop(count(withMuster.map(a => `${a.muster_id} ${musterTitles[a.muster_id!] ?? '?'}`)), 20);
+  }
+
+  // Strongest cases: Verfassungs-Rating 3 where rated, else Schwere 3
+  const top = rated.length
+    ? articles.filter(a => a.gesamt === 3)
+    : articles.filter(a => a.kritik_schwere === 3);
+  section(`${rated.length ? 'Gesamt-3' : 'Schwere-3'} articles (${top.length})`);
+  top.sort((a, b) => a.date.localeCompare(b.date)).forEach(a => {
     console.log(`\n  [${a.date}] ${a.title}`);
-    if (a.kritisiertes_medium) console.log(`  Medium: ${a.kritisiertes_medium}`);
+    console.log(`  /${a.slug}`);
+    console.log(`  Medium: ${a.kritisiertes_medium ?? ''} · Dossier: ${a.dossier ?? '-'} · Muster: ${a.muster_id ?? '-'}`);
     if (a.kritik_typ?.length) console.log(`  Typ: ${a.kritik_typ.join(', ')}`);
     if (a.these) console.log(`  These: ${a.these}`);
   });
@@ -148,19 +209,37 @@ function analyzeSet(articles: Article[], label: string) {
   printTop(themen, 25);
 }
 
-// Full corpus analysis
-analyzeSet(medienkritik, `FULL CORPUS — ${medienkritik.length} medienkritik articles`);
+function compare(prevKey: string, curKey: string) {
+  const prev = inQuarter(prevKey), cur = inQuarter(curKey);
+  banner(`${prevKey} vs ${curKey} (fields both quarters have)`);
+  if (!prev.length || !cur.length) { console.log('\n  one of the quarters is empty'); return; }
+  const pct = (n: number, d: number) => `${Math.round(n / d * 100)}%`;
+  const row = (label: string, p: string, c: string) =>
+    console.log(`  ${label.padEnd(28)} ${p.padStart(12)} ${c.padStart(12)}`);
+  console.log('');
+  row('', prevKey, curKey);
+  row('Articles', String(prev.length), String(cur.length));
+  const s3 = (xs: Article[]) => xs.filter(a => a.kritik_schwere === 3).length;
+  row('Schwere 3', pct(s3(prev), prev.length), pct(s3(cur), cur.length));
 
-// Q2 2026
-const q2 = medienkritik.filter(a => a.date >= '2026-04-01' && a.date <= '2026-06-30');
-analyzeSet(q2, `Q2 2026 — April–June 2026`);
+  for (const [title, pick] of [
+    ['Kritik types (share of articles)', (a: Article) => a.kritik_typ ?? []],
+    ['Categories (share of articles)', (a: Article) => a.categories ?? []],
+    ['Medium (share of articles)', (a: Article) => [a.kritisiertes_medium ?? '']],
+  ] as [string, (a: Article) => string[]][]) {
+    section(title);
+    const p = count(prev.flatMap(pick)), c = count(cur.flatMap(pick));
+    const keys = sorted(c).slice(0, 12).map(([k]) => k).filter(Boolean);
+    for (const k of keys) {
+      row(k.slice(0, 28), `${p[k] ?? 0} (${pct(p[k] ?? 0, prev.length)})`, `${c[k]} (${pct(c[k], cur.length)})`);
+    }
+  }
+}
 
-// Q1 2026 (for comparison)
-const q1 = medienkritik.filter(a => a.date >= '2026-01-01' && a.date <= '2026-03-31');
-if (q1.length > 0) analyzeSet(q1, `Q1 2026 — January–March 2026`);
-
-// Custom quarter if requested
-if (qStart && qEnd) {
-  const custom = medienkritik.filter(a => a.date >= qStart && a.date <= qEnd);
-  analyzeSet(custom, `${quarterArg} — ${custom.length} articles`);
+if (quarterArg) {
+  const set = inQuarter(quarterArg);
+  analyzeSet(set, `${quarterArg} — ${set.length} articles`);
+  compare(previousQuarter(quarterArg), quarterArg);
+} else {
+  analyzeSet(medienkritik, `FULL CORPUS — ${medienkritik.length} medienkritik articles`);
 }

@@ -14,6 +14,7 @@ import { formatDate, calculateReadingTime } from '@/lib/utils'
 import { getAllArticles } from '@/lib/content'
 import { getAllMuster } from '@/lib/muster'
 import { dossierIndex } from '@/lib/dossiers'
+import { latestAusgabe, ausgabeDatum } from '@/lib/tag'
 import type { Article } from '@/lib/content'
 import Link from 'next/link'
 
@@ -24,21 +25,58 @@ export async function MediakritikLayout({ article }: { article: Article }) {
   const { frontmatter, content, slug } = article
   const readingTime = frontmatter.readingTime ?? calculateReadingTime(content)
 
-  const related = (frontmatter.categories ?? []).length
-    ? getAllArticles()
-        .filter(a =>
-          a.slug !== slug &&
-          a.type === 'medienkritik' &&
-          a.frontmatter.categories?.some(c => frontmatter.categories!.includes(c))
-        )
-        .slice(0, 3)
-    : []
-
   const musterEntry = frontmatter.muster_id
     ? getAllMuster().find(m => m.id === frontmatter.muster_id)
     : undefined
 
   const dossier = frontmatter.dossier ? dossierIndex()[frontmatter.dossier] : undefined
+
+  // Weiterlesen: same dossier first, then same subject (shared topics, people, bills),
+  // then same pattern, then a shared category. Per tier: the strongest-rated piece once,
+  // after that whatever is closest in time, so the picks differ from page to page.
+  const others = getAllArticles().filter(a =>
+    a.slug !== slug &&
+    a.type === 'medienkritik' &&
+    !(frontmatter.verwandte_artikel ?? []).includes(a.slug)
+  )
+  const here = new Date(frontmatter.date).getTime()
+  const distance = (a: Article) => Math.abs(new Date(a.frontmatter.date).getTime() - here)
+  const rating = (a: Article) => a.frontmatter.verfassung?.gesamt ?? 0
+  const ranked = (xs: Article[]) => {
+    const near = [...xs].sort((a, b) => distance(a) - distance(b))
+    const best = [...near].sort((a, b) => rating(b) - rating(a))[0]
+    return best ? [best, ...near.filter(a => a !== best)] : []
+  }
+  const subject = (f: Article['frontmatter']) =>
+    [...(f.themen ?? []), ...(f.personen ?? []), ...(f.gesetze_vorlagen ?? [])]
+  const mine = new Set(subject(frontmatter))
+  const overlap = (a: Article) => subject(a.frontmatter).filter(x => mine.has(x)).length
+  const sameSubject = others.filter(a => overlap(a) >= 2)
+    .sort((a, b) => overlap(b) - overlap(a) || distance(a) - distance(b))
+  const topics = (frontmatter.categories ?? []).filter(c => c !== 'SRF/SRG')
+  const tiers: { grund: string; pool: Article[] }[] = [
+    {
+      grund: dossier ? `Aus dem Dossier «${dossier.title}»` : '',
+      pool: dossier ? ranked(others.filter(a => a.frontmatter.dossier === frontmatter.dossier)) : [],
+    },
+    { grund: 'Zum selben Thema', pool: sameSubject },
+    {
+      grund: musterEntry ? `Gleiches Muster: ${musterEntry.title}` : '',
+      pool: musterEntry ? ranked(others.filter(a => a.frontmatter.muster_id === frontmatter.muster_id)) : [],
+    },
+    ...topics.map(c => ({
+      grund: `Mehr zu ${c}`,
+      pool: ranked(others.filter(a => a.frontmatter.categories?.includes(c))),
+    })),
+  ]
+  const related: { article: Article; grund: string }[] = []
+  for (const { grund, pool } of tiers) {
+    for (const a of pool) {
+      if (related.length >= 3) break
+      if (!related.some(r => r.article.slug === a.slug)) related.push({ article: a, grund })
+    }
+  }
+  const tag = latestAusgabe()
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -272,6 +310,46 @@ export async function MediakritikLayout({ article }: { article: Article }) {
           style={{ width: '40%', height: '1px', background: '#D4A847', margin: '48px auto' }}
         />
 
+        {/* Weiterlesen: the next pieces, right where the article ends */}
+        {related.length > 0 && (
+          <section style={{ marginBottom: '48px' }}>
+            <h2
+              style={{
+                fontFamily: "'GT Sectra', Georgia, serif",
+                fontSize: '12px',
+                letterSpacing: '0.2em',
+                textTransform: 'uppercase',
+                color: '#8A9C8A',
+                marginBottom: '24px',
+                fontWeight: 400,
+              }}
+            >
+              Weiterlesen
+            </h2>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '28px' }}>
+              {related.map(({ article: a, grund }) => (
+                <li key={a.slug}>
+                  <span style={{ display: 'block', fontSize: '12px', color: '#8A9C8A', marginBottom: '6px' }}>
+                    {grund}
+                  </span>
+                  <ArticleCard article={a} event="weiterlesen" />
+                </li>
+              ))}
+            </ul>
+            {tag && (
+              <p style={{ margin: '32px 0 0', paddingTop: '20px', borderTop: '1px solid var(--color-border)', fontSize: '14px' }}>
+                <Link
+                  href="/tag"
+                  data-umami-event="weiter-tag"
+                  style={{ color: 'var(--color-tannengruen)', textUnderlineOffset: '3px' }}
+                >
+                  Der Tag in der Schweiz: {tag.anzahl} Meldungen vom {ausgabeDatum(tag.datum)} →
+                </Link>
+              </p>
+            )}
+          </section>
+        )}
+
         {/* Original tweet link */}
         {frontmatter.tweetId && (
           <p style={{ textAlign: 'center', marginBottom: '48px' }}>
@@ -321,32 +399,6 @@ export async function MediakritikLayout({ article }: { article: Article }) {
             </section>
           )
         })()}
-
-        {/* Related articles */}
-        {related.length > 0 && (
-          <section style={{ marginBottom: '48px' }}>
-            <h2
-              style={{
-                fontFamily: "'GT Sectra', Georgia, serif",
-                fontSize: '12px',
-                letterSpacing: '0.2em',
-                textTransform: 'uppercase',
-                color: '#8A9C8A',
-                marginBottom: '24px',
-                fontWeight: 400,
-              }}
-            >
-              Ähnliche Beiträge
-            </h2>
-            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '24px' }}>
-              {related.map(a => (
-                <li key={a.slug}>
-                  <ArticleCard article={a} />
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
 
         <NewsletterCTA />
 
