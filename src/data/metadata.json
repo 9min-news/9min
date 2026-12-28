@@ -1,5 +1,181 @@
 [
   {
+    "slug": "die-glosse-die-srfs-eigene-nachrichten-widerlegen",
+    "title": "Die Glosse, die SRFs eigene Nachrichten widerlegen",
+    "date": "2026-12-27",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-glosse-die-srfs-eigene-nachrichten-widerlegen.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [],
+    "themen": [],
+    "tags": [],
+    "kritisiertes_medium": "SRF 1, Zytlupe",
+    "kritisierter_beitrag": "2026: Die Welt brennt, die Schweiz findets gmögig",
+    "kritisierter_autor": "",
+    "kritik_typ": [],
+    "personen": [],
+    "institutionen": [],
+    "gesetze_vorlagen": [],
+    "these": "",
+    "zusammenfassung": "",
+    "quelle_datum": "2026-12-26",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF 1, Zytlupe",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 2,
+    "muster_id": "M004",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "die-hungerkrise-fuer-die-bei-srf-nur-washington-haftet",
+    "title": "Die Hungerkrise, für die bei SRF nur Washington haftet",
+    "date": "2026-12-27",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-hungerkrise-fuer-die-bei-srf-nur-washington-haftet.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "EU/Aussenpolitik",
+      "Wirtschaft"
+    ],
+    "themen": [
+      "Kuba-Krise und Sanktionsdebatte",
+      "Kausalattribution in der Krisenberichterstattung",
+      "Embargo vs. Planwirtschaft als Ursache",
+      "Begriffliche Einordnung von Embargo und Blockade"
+    ],
+    "tags": [
+      "Kuba",
+      "Embargo",
+      "Planwirtschaft",
+      "Kausalität",
+      "SRF",
+      "Trump",
+      "Hungerkrise",
+      "Blockade"
+    ],
+    "kritisiertes_medium": "SRF 4 News",
+    "kritisierter_beitrag": "Trump erhöht Druck auf Kuba und lässt Militärschlag offen",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Donald Trump",
+      "Miguel Díaz-Canel",
+      "Ricardo Torres Pérez",
+      "Carmelo Mesa-Lago",
+      "Bruno Rodríguez",
+      "Mike Waltz",
+      "Hiram Marquetti Nodarse",
+      "Juan Carlos Albizu-Campos",
+      "Nicolás Maduro"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRF 4 News",
+      "Uno-Generalversammlung",
+      "ONEI",
+      "ILO",
+      "Southcom",
+      "CiberCuba",
+      "Zentralkomitee der KP Kubas",
+      "dpa",
+      "AFP",
+      "Flightradar24"
+    ],
+    "gesetze_vorlagen": [
+      "TSRA (Trade Sanctions Reform and Export Enhancement Act, 2000)"
+    ],
+    "these": "SRF reduziert die kubanische Hungerkrise auf eine einzige Ursache – das US-Embargo – und blendet die staatliche Planwirtschaft als ebenso entscheidenden Faktor aus, obwohl selbst kubanische Ökonomen und Präsident Díaz-Canel innere strukturelle Ursachen einräumen.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-4-News-Beitrag über Trumps Druck auf Kuba und kritisiert, dass SRF die Krise mit einem einzigen Satz der US-Blockade zuschreibt, während die staatliche Planwirtschaft als zweite Ursache fehlt. Zudem werden eine unbelegte Arbeitslosigkeitsaussage, der unbegründete Wechsel vom Begriff Embargo zu Blockade und das Fehlen von Auswanderungszahlen beanstandet. Die Kritik zeigt ein Muster der halben Kausalität, bei dem nur der äussere Akteur Subjekt und Verb erhält.",
+    "quelle_datum": "2026-12-25",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M006",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "fehlt-maedchen-der-mut-zur-technik-oder-die-lust",
+    "title": "Fehlt Mädchen der Mut zur Technik, oder die Lust?",
+    "date": "2026-12-27",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/fehlt-maedchen-der-mut-zur-technik-oder-die-lust.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "Geschlechterungleichheit in MINT-Berufen",
+      "Einseitige Medienberichterstattung zu Gender-Themen",
+      "Berufswahlfreiheit vs. Förderprogramme",
+      "Wirksamkeit von Vorbildern"
+    ],
+    "tags": [
+      "MINT",
+      "Gender",
+      "Berufswahl",
+      "Echo der Zeit",
+      "Framing",
+      "Selektion",
+      "Asymmetrie",
+      "Vorbilder"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Robotik boomt: Wie bringen wir das unseren Kindern bei?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Selektion",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Andrea Maria Schmid",
+      "Lea Hasler",
+      "Dominique Widmer"
+    ],
+    "institutionen": [
+      "SRF",
+      "PH Luzern",
+      "IngCH",
+      "Schindler",
+      "SBFI",
+      "BFS",
+      "UNESCO",
+      "SATW",
+      "Akademien der Wissenschaften Schweiz",
+      "Bund"
+    ],
+    "gesetze_vorlagen": [
+      "BFI-Periode 2025–2028",
+      "Pflichtmodul Medien und Informatik"
+    ],
+    "these": "SRF präsentiert eine umstrittene Stereotypen-Erklärung für den tiefen Frauenanteil in MINT-Berufen als einzige Wahrheit, indem es alternative Erklärungen auslässt, einseitig Intervention-befürwortende Stimmen auswählt und Geschlechterungleichgewichte asymmetrisch nur in eine Richtung als Problem behandelt.",
+    "zusammenfassung": "Der Artikel kritisiert den SRF-Beitrag «Echo der Zeit» zur Robotikbildung, weil er die Eltern-These mit dem Mint-Nachwuchsbarometer als «nachgewiesen» beglaubigt, obwohl dieser laut Bericht keine geringere Zutrauens der Eltern belegt, sondern eher geschlechterunabhängige Präferenzen für Töchter zeigt. Der Beitrag lässt alternative Erklärungen wie gut belegte Interessenunterschiede unerwähnt, zitiert ausschliesslich Akteure mit Förderinteresse und behandelt die Untervertretung von Frauen in der Technik als Problem, während diejenige von Männern im Primarlehrerberuf im selben Text nicht als solche gilt.",
+    "quelle_datum": "2026-12-21",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "die-bodenkarte-die-alles-zeigt-ausser-ihrem-preis",
     "title": "Die Bodenkarte, die alles zeigt ausser ihrem Preis",
     "date": "2026-12-24",
