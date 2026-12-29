@@ -6,14 +6,25 @@ type: medienkritik
 coverImage: >-
   /images/medienkritik/europakritisch-wie-die-schweiz-srfs-etikett-fuer-die-afd.webp
 tweetId: ''
-categories: []
-tags: []
+categories:
+  - SRF/SRG
+  - EU/Aussenpolitik
+  - Demokratie
+tags:
+  - AfD
+  - Europakritik
+  - Etikettierungskette
+  - Feueralarm
+  - Kommentar als Nachricht
+  - Interessenkonflikt
+  - Verfassungsschutz
+  - Halbierungsinitiative
 seo:
   description: >-
     SRF 4 News nennt die AfD «rechtsextrem, kremlnah, europakritisch». Das
     dritte Etikett trifft Positionen, die in der Schweiz zweimal Mehrheiten
     fanden.
-kritisiertes_medium: SRF 4 News
+kritisiertes_medium: SRF News
 kritisierter_beitrag: 'Die AfD, der Feueralarm und die Machtlosigkeit des Kanzlers'
 quelle_url: >-
   https://www.srf.ch/news/international/afd-ministerpraesident-siegmund-die-afd-der-feueralarm-und-die-machtlosigkeit-des-kanzlers
@@ -62,6 +73,62 @@ verfassung:
   at: '2026-12-08'
 muster_id: M017
 dossier: keins
+themen:
+  - SRF-Berichterstattung über AfD-Wahl in Sachsen-Anhalt
+  - Etikettierung von Europakritik als Extremismus
+  - Trennung von Kommentar und Nachricht
+  - Interessenkonflikt bei öffentlich-rechtlicher Berichterstattung
+kritisierter_autor: Reinhart
+kritik_typ:
+  - Framing
+  - Auslassung
+  - Interessenkonflikt
+personen:
+  - Reinhart
+  - Margot Friedländer
+  - Siegmund
+  - Laurens Nothdurft
+  - Lena Kotré
+  - Tamara Zieschang
+  - Thorsten Frei
+  - Franziska Hoppermann
+  - Manuela Schwesig
+  - Angela Merkel
+  - Thomas Kemmerich
+institutionen:
+  - SRF
+  - SRG
+  - Verfassungsschutz Sachsen-Anhalt
+  - Bundesverfassungsgericht
+  - AfD
+  - CDU
+  - SPD
+  - BSW
+  - Grüne
+  - Linke
+  - Landtag Sachsen-Anhalt
+  - Innenministerium Sachsen-Anhalt
+gesetze_vorlagen:
+  - Medienstaatsvertrag
+  - Halbierungsinitiative
+  - EWR-Beitritt
+  - Initiative Ja zu Europa
+  - Landesverfassung Sachsen-Anhalt
+these: >-
+  SRF präsentiert einen Kommentar als Nachricht und verkettet belegte mit
+  unbelegten Etiketten, wodurch Europakritik in die Nähe von Extremismus gerückt
+  wird, ohne den Interessenkonflikt eines SRG-Mitarbeiters offenzulegen.
+zusammenfassung: >-
+  Der Artikel kritisiert einen SRF-Beitrag zur AfD-Wahl in Sachsen-Anhalt, der
+  einen Fehlalarm als Vorzeichen rahmt und eine Etikettenkette von
+  «rechtsextrem» über «kremlnah» bis «europakritisch» konstruiert, wobei die
+  Schweizer Europakritik-Mehrheiten in dieselbe Reihe gerückt werden. Der
+  Beitrag erscheint als Nachricht, ist aber ein Kommentar, und der
+  SRG-Angestellte setzt die Entfinanzierung öffentlich-rechtlicher Sender an die
+  Spitze einer Bedrohungsliste, ohne seine eigene Betroffenheit zu nennen. Zudem
+  verschwindet der Hinweis auf 44 Prozent Wählerstimmen zwischen Morgen- und
+  Nachmittagsversion.
+kritik_schwere: 3
 ---
 
 *Im Magdeburger Landtag ging während der Vereidigung des neuen Ministerpräsidenten ein Feueralarm los. Laut Landtagspräsident war es ein Fehlalarm, sein Auslöser ist unbekannt, und SRF macht daraus «Lärm, Krawall, Unruhe» und «vielleicht ein Ausblick auf alles, was kommt». Belegt ist an diesem Tag eine andere Störung: Abgeordnete von Linken und Grünen spielten aus mitgebrachten Koffern Aufnahmen einer Rede Margot Friedländers ab und erhielten Ordnungsrufe, wie 9min am Wahltag festgehalten hat. Nach demselben Verfahren wandert im Beitrag ein Etikett zum nächsten, bis in der Reihe «rechtsextreme, kremlnahe, europakritische Partei» eine Haltung steht, die in der Schweiz zweimal Mehrheiten fand, während die AfD-Wähler, die der Autor am Morgen noch nannte, verschwunden sind. Für den Stimmbürger, der im März über die Halbierung der Haushaltsabgabe abgestimmt hat, geht es darum, ob ihm ein Kommentar, der das Ende öffentlich-rechtlicher Sender an die Spitze einer Bedrohungsliste setzt, ohne Gattungsangabe als Nachricht vorgelegt wird.*

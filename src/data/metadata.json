@@ -1,5 +1,277 @@
 [
   {
+    "slug": "der-wahlsieg-der-nur-bei-studenten-demokratisch-ist",
+    "title": "Der Wahlsieg, der nur bei Studenten demokratisch ist",
+    "date": "2026-12-29",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/der-wahlsieg-der-nur-bei-studenten-demokratisch-ist.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Billag/Gebühren"
+    ],
+    "themen": [
+      "Asymmetrische Bewertung von Wahlergebnissen",
+      "Interessenkonflikt bei SRG-Eigenberichterstattung",
+      "V-Dem-Index als alleiniger Massstab",
+      "Direkte Demokratie vs. Expertenurteil"
+    ],
+    "tags": [
+      "Doppelstandard",
+      "Brandmauer",
+      "SRG-Initiative",
+      "V-Dem",
+      "Interessenkonflikt",
+      "Wertung",
+      "Urne"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Welche Herausforderungen erwarten Demokratien 2027?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Asymmetrie",
+      "Auslassung",
+      "Framing"
+    ],
+    "personen": [
+      "Marine Le Pen",
+      "Andrew Little",
+      "Anne Meng",
+      "Radomir Saicic"
+    ],
+    "institutionen": [
+      "SRF",
+      "V-Dem-Institut",
+      "SVP",
+      "FDP",
+      "Gewerbeverband",
+      "Pro Schweiz",
+      "EU-Kommission",
+      "Weltbank",
+      "SNS"
+    ],
+    "gesetze_vorlagen": [
+      "SRG-Initiative «200 Franken sind genug»",
+      "Neutralitätsinitiative",
+      "Initiative «Keine 10-Millionen-Schweiz»"
+    ],
+    "these": "SRF legt den Massstab für demokratische Legitimität erst nach der Auszählung fest und behandelt gleiche Wahlergebnisse ungleich, je nachdem, welche Seite gewinnt, ohne den eigenen Interessenkonflikt bei der SRG-Initiative offenzulegen.",
+    "zusammenfassung": "Der Artikel kritisiert, dass SRF in einer Echo-der-Zeit-Sendung den Wahlsieg einer serbischen Studentenliste als «demokratischen Moment» feiert, den möglichen Sieg von Le Pen aber als «Aushöhlung von Brandmauern» rahmt, ohne das Kriterium für diese Unterscheidung zu nennen. Zudem verschweigt der Beitrag, dass eine der drei als SVP-Niederlagen verbuchten Abstimmungen die SRG-Initiative war, die die Finanzierung von SRF selbst betraf, und zitiert den V-Dem-Index als alleinigen Massstab, ohne dessen Methodik, die Debatte darüber oder seine Finanzierung durch EU-Kommission und Weltbank zu erwähnen.",
+    "quelle_datum": "2026-12-23",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004",
+    "dossier": "srg-haushaltsabgabe",
+    "gesamt": 1,
+    "register": null
+  },
+  {
+    "slug": "die-nationalbank-die-den-franken-nicht-steuern-will",
+    "title": "Die Nationalbank, die den Franken nicht steuern will",
+    "date": "2026-12-29",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/die-nationalbank-die-den-franken-nicht-steuern-will.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SNB/Geldpolitik",
+      "Wirtschaft",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "SNB-Devisenbilanz und Nullzinspolitik",
+      "Handelsbilanz Schweiz-USA mit und ohne Gold",
+      "Verteilungsfolgen des Negativzinses für Sparer und Pensionskassen",
+      "Trump-Kritik an Schweizer Zinspolitik"
+    ],
+    "tags": [
+      "Leitzins",
+      "Nullzins",
+      "SNB",
+      "Devisenbilanz",
+      "Handelsbilanz",
+      "Gold",
+      "Trump",
+      "Selbstauskunft"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Trump stichelt gegen die Schweiz – diesmal wegen des Leitzinses",
+    "kritisierter_autor": "Lucia Theiler",
+    "kritik_typ": [
+      "Auslassung",
+      "Behördenpropaganda",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Donald Trump",
+      "Lucia Theiler"
+    ],
+    "institutionen": [
+      "SRF",
+      "Schweizerische Nationalbank",
+      "Fed",
+      "US-Finanzministerium",
+      "Moody's",
+      "Fitch",
+      "BAZG",
+      "Bund",
+      "Kantone"
+    ],
+    "gesetze_vorlagen": [
+      "Vereinbarung vom 1. Oktober 2026 über SNB-Gewinnverteilung",
+      "BVG-Mindestzins"
+    ],
+    "these": "SRF präsentiert die Selbstauskunft der SNB als Faktencheck-Widerlegung von Trumps Kritik, verschweigt dabei Devisenbilanz, Verteilungsfolgen des Nullzinses und prüft die Handelsbilanz nur unvollständig.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert einen SRF-Beitrag, der Trumps Kritik am Schweizer Leitzins mit einem simplen «Nein» abweist und dabei die SNB-Selbstbeschreibung als Beweis übernimmt. Verschwiegen werden die Devisenbilanz von rund 798 Milliarden Franken, der frühere Mindestkurs, die Verteilungsfolgen des Negativzinses für Sparer und Pensionskassen sowie die SNB-Gewinnverteilung an Bund und Kantone. Die Handelsbilanz wird zudem nur unvollständig geprüft, da Goldlieferungen das Bild verzerren.",
+    "quelle_datum": "2026-12-28",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "geld-snb",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "sitzt-im-gefaengnis-wer-nicht-zahlen-kann-oder-will",
+    "title": "Sitzt im Gefängnis, wer nicht zahlen kann oder will?",
+    "date": "2026-12-29",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/sitzt-im-gefaengnis-wer-nicht-zahlen-kann-oder-will.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "Ersatzfreiheitsstrafe bei unbezahlten Bussen",
+      "Strafvollzug und Gefängniskapazitäten",
+      "Soziale Gerechtigkeit im Bussgeldsystem",
+      "Kosten-Nutzen-Abwägung im Strafvollzug"
+    ],
+    "tags": [
+      "Ersatzfreiheitsstrafe",
+      "Bussen",
+      "Strafvollzug",
+      "Gefängniskapazität",
+      "Tagessatzsystem",
+      "SRF-Kritik",
+      "Rechtsgleichheit",
+      "Schwarzfahren"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Zellen werden knapp – Ins Gefängnis wegen unbezahlter Bussen – ist das noch sinnvoll?",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Fehr Düsel",
+      "Brägger",
+      "Jaccoud"
+    ],
+    "institutionen": [
+      "SRF",
+      "Bundesamt für Statistik",
+      "Zürcher Justizdirektion",
+      "Bundesrat",
+      "Nationalrat"
+    ],
+    "gesetze_vorlagen": [
+      "Artikel 79a Strafgesetzbuch",
+      "Personenbeförderungsgesetz",
+      "Motion Jaccoud"
+    ],
+    "these": "Der SRF-Beitrag rahmt Ersatzfreiheitsstrafen als Strafe für Armut, verschweigt dabei wesentliche gesetzliche Bestimmungen wie die einkommensabhängige Bemessung, die Voraussetzung der schuldhaften Nichtbezahlung und den Ausschluss gemeinnütziger Arbeit für den Vollzug der Ersatzstrafe.",
+    "zusammenfassung": "Der 9min-Artikel analysiert einen SRF-Radiobeitrag über Ersatzfreiheitsstrafen bei unbezahlten Bussen und kritisiert, dass wesentliche gesetzliche Fakten verschwiegen werden: Bussen werden nach den Verhältnissen des Täters bemessen, Ersatzhaft setzt schuldhafte Nichtbezahlung voraus, und gemeinnützige Arbeit ist für den Vollzug der Ersatzstrafe gesetzlich ausgeschlossen. Der Beitrag rahme die Praxis als Strafe für Armut, obwohl das geltende Recht die Leistungsfähigkeit bereits berücksichtigt, und stelle nur Haftkosten als Fakt dar, nicht aber die Kosten einer folgenlos bleibenden Nichtbezahlung.",
+    "quelle_datum": "2026-12-23",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Radio SRF 1",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M010",
+    "dossier": "keins",
+    "gesamt": 1,
+    "register": null
+  },
+  {
+    "slug": "srf-zeigt-den-marsch-den-sein-eigener-zeuge-widerlegt",
+    "title": "SRF zeigt den Marsch, den sein eigener Zeuge widerlegt",
+    "date": "2026-12-29",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/srf-zeigt-den-marsch-den-sein-eigener-zeuge-widerlegt.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "EU/Aussenpolitik",
+      "Sicherheitspolitik"
+    ],
+    "themen": [
+      "US-Militärschlag auf Kuba",
+      "Medienframing bei internationalen Konflikten",
+      "Quellentransparenz und Pseudonyme",
+      "Völkerrechtliche Einordnung von Militärschlägen"
+    ],
+    "tags": [
+      "Kuba",
+      "US-Angriff",
+      "SRF",
+      "Medienkritik",
+      "Quellentransparenz",
+      "Framing",
+      "Völkerrecht",
+      "Schutzmachtmandat"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Journalist: ‹Die Menschen warten ab, was da kommt›",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Miguel Díaz-Canel",
+      "Oscar Alba",
+      "Trump"
+    ],
+    "institutionen": [
+      "SRF",
+      "UNO-Sicherheitsrat",
+      "USA",
+      "Kuba",
+      "China",
+      "Russland",
+      "Schweiz"
+    ],
+    "gesetze_vorlagen": [
+      "UNO-Charta Artikel 2",
+      "UNO-Charta Artikel 51",
+      "Helms-Burton-Gesetz"
+    ],
+    "these": "SRF rahmt einen eigenen Zeugen mit einem Framing, das dessen Aussagen widerspricht, und lässt wesentliche Fakten zum US-Angriff auf Kuba sowie die Pseudonym-Markierung des Zeugen weg.",
+    "zusammenfassung": "Der Artikel kritisiert, dass SRF nach einem US-Militärschlag auf Kuba einen regimekritischen Zeugen aus Havanna bringt, die Sendung aber mit einem unbelegten «internationalen Aufschrei» und einem Bild eines Regierungsmarsches rahmt, was der Zeugenaussage widerspricht. Wesentliche Fakten wie Opfer, US-Begründung, diplomatischer Abbruch Kubas und die völkerrechtliche Beurteilung fehlen. Zudem verschweigt SRF, dass der Zeuge unter Pseudonym spricht, obwohl der Sender dies 2022 selbst dokumentiert hatte.",
+    "quelle_datum": "2026-12-29",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "SRF Morgeninterview",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "neutralitaet",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "mehr-staatsgeld-als-spenden-helvetas-beklagt-berns-eigennutz",
     "title": "Mehr Staatsgeld als Spenden: Helvetas beklagt Berns Eigennutz",
     "date": "2026-12-28",
@@ -160,23 +432,65 @@
     "coverImage": "/images/medienkritik/die-glosse-die-srfs-eigene-nachrichten-widerlegen.webp",
     "tweetId": "",
     "readingTime": 6,
-    "categories": [],
-    "themen": [],
-    "tags": [],
-    "kritisiertes_medium": "SRF 1, Zytlupe",
+    "categories": [
+      "SRF/SRG",
+      "Medienrecht",
+      "Demokratie"
+    ],
+    "themen": [
+      "Satireprivileg versus Sachgerechtigkeit unter «News»",
+      "Widersprüche zwischen SRF-Nachrichten und SRF-Satire",
+      "Einseitige Parteienfokussierung in der SRG",
+      "Unschuldsvermutung und Straflosigkeitsbehauptungen"
+    ],
+    "tags": [
+      "Satireprivileg",
+      "Zytlupe",
+      "Renato Kaiser",
+      "Crans-Montana",
+      "Unschuldsvermutung",
+      "SVP-Fokussierung",
+      "Haushaltsabgabe",
+      "Doppelte Buchführung"
+    ],
+    "kritisiertes_medium": "SRF",
     "kritisierter_beitrag": "2026: Die Welt brennt, die Schweiz findets gmögig",
-    "kritisierter_autor": "",
-    "kritik_typ": [],
-    "personen": [],
-    "institutionen": [],
-    "gesetze_vorlagen": [],
-    "these": "",
-    "zusammenfassung": "",
+    "kritisierter_autor": "Renato Kaiser",
+    "kritik_typ": [
+      "Fehlinformation",
+      "Framing",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Renato Kaiser",
+      "Joseph Blatter",
+      "Michel Platini",
+      "Gianni Infantino",
+      "Marco Chiesa",
+      "Jean-Luc Addor",
+      "Donald Trump"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRF 1",
+      "Zytlupe",
+      "UBI",
+      "Bundesanwaltschaft",
+      "MeteoSchweiz",
+      "SVP",
+      "Némésis",
+      "FIFA"
+    ],
+    "gesetze_vorlagen": [
+      "Halbierungsinitiative zur Haushaltsabgabe"
+    ],
+    "these": "SRF nutzt das Satireprivileg, um unter der Rubrik «News» Tatsachenbehauptungen zu verbreiten, die den eigenen Nachrichtenberichten widersprechen, wobei freigesprochene oder nie angeklagte Personen als Korruptionsfiguren dargestellt werden und im Inland ausschliesslich die SVP als Zielscheibe dient.",
+    "zusammenfassung": "Der 9min-Artikel analysiert eine SRF-Glosse von Renato Kaiser (Zytlupe, 26.12.2026), die unter der Rubrik «News» veröffentlicht wurde. Er zeigt auf, dass die Satire Tatsachenbehauptungen enthält, die SRFs eigener Berichterstattung widersprechen: Blatter wurde freigesprochen, Infantinos Verfahren eingestellt, für einen Beschuldigten gilt die Unschuldsvermutung – die Glosse präsentiert sie jedoch als Belege für Straflosigkeit und Korruption. Zudem zielt die Satire im Inland ausschliesslich auf die SVP, während alle anderen Parteien fehlen. Strittig sei nicht das Recht auf die Pointe, sondern ihr Platz unter «News».",
     "quelle_datum": "2026-12-26",
-    "quelle_format": "Online-Artikel",
-    "quelle_sendung": "SRF 1, Zytlupe",
-    "quelle_redaktion": "SRF News",
-    "kritik_schwere": 2,
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Zytlupe / Die etwas anderen News",
+    "quelle_redaktion": "SRF",
+    "kritik_schwere": 3,
     "muster_id": "M004",
     "dossier": "keins",
     "gesamt": 2,
@@ -1915,23 +2229,70 @@
     "coverImage": "/images/medienkritik/die-trump-fusion-die-srf-bewertet-statt-belegt.webp",
     "tweetId": "",
     "readingTime": 7,
-    "categories": [],
-    "themen": [],
-    "tags": [],
-    "kritisiertes_medium": "SRF 4 News",
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Demokratie"
+    ],
+    "themen": [
+      "SRF-Berichterstattung über Trump-Fusion",
+      "Interessenkonflikt bei Atomfusion-Bewilligungen",
+      "Medienkritik: Belege vs. Stimmung",
+      "Asymmetrische Quellenbehandlung"
+    ],
+    "tags": [
+      "SRF",
+      "Trump",
+      "Atomfusion",
+      "Interessenkonflikt",
+      "Medienkritik",
+      "Framing",
+      "Auslassung",
+      "Truth Social"
+    ],
+    "kritisiertes_medium": "SRF News",
     "kritisierter_beitrag": "Die umstrittenen Trump-Geschäfte mit der Atomfusion",
     "kritisierter_autor": "",
-    "kritik_typ": [],
-    "personen": [],
-    "institutionen": [],
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Asymmetrie"
+    ],
+    "personen": [
+      "Donald Trump",
+      "Jamie Raskin",
+      "Boris Epshteyn",
+      "Meredith O'Rourke",
+      "Robert Weissman",
+      "Molly White",
+      "Donald Trump Junior",
+      "Karoline Leavitt",
+      "Glenn Seaborg",
+      "Michl Binderbauer"
+    ],
+    "institutionen": [
+      "SRF",
+      "Trump Media",
+      "TAE",
+      "Public Citizen",
+      "Bloomberg",
+      "CNBC",
+      "Reuters",
+      "Google",
+      "Chevron",
+      "Goldman Sachs",
+      "Weisses Haus",
+      "Justizausschuss",
+      "Repräsentantenhaus"
+    ],
     "gesetze_vorlagen": [],
-    "these": "",
-    "zusammenfassung": "",
+    "these": "SRF personalisiert einen strukturellen Interessenkonflikt als Charakterfrage an Trump und ersetzt Belege durch Stimmung, während es die Gegenrede, die zuständigen Behörden und den sachlichen Kontext auslässt.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert SRF für die Berichterstattung über Trumps Fusion-Deal: Der Beitrag urteile im Indikativ über Truth Social, ohne Belege oder Quellen zu nennen, lasse die Gegenrede von Trump Media und TAE weg und behandle Trump misstrauisch, TAE hingegen übernehmend. Strukturell wesentliche Fragen — welche Behörde bewilligt, wer ernennt, welche Bundesgelder fliessen — blieben unbeantwortet, während der Interessenkonflikt personalisiert statt institutionell beleuchtet werde.",
     "quelle_datum": "2026-12-14",
-    "quelle_format": "Online-Artikel",
+    "quelle_format": "Broadcast",
     "quelle_sendung": "SRF 4 News",
     "quelle_redaktion": "SRF News",
-    "kritik_schwere": 2,
+    "kritik_schwere": 3,
     "muster_id": "M004",
     "dossier": "keins",
     "gesamt": 2,
@@ -1945,23 +2306,72 @@
     "coverImage": "/images/medienkritik/ein-schweizer-ohne-urteil-gesperrt-srf-berichtete-nicht-mehr.webp",
     "tweetId": "",
     "readingTime": 7,
-    "categories": [],
-    "themen": [],
-    "tags": [],
-    "kritisiertes_medium": "Rendez-vous",
-    "kritisierter_beitrag": "«Sprachrohr» Russlands – warum die EU einen Schweizer blockiert",
+    "categories": [
+      "SRF/SRG",
+      "Zensur/Meinungsfreiheit",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "Meinungsfreiheit bei EU-Sanktionen",
+      "SRF-Berichterstattungslücke nach Erstbericht",
+      "Sanktionierung ohne Gerichtsverfahren",
+      "Rahmung eines Grundrechtsfalls als Personalie"
+    ],
+    "tags": [
+      "Jacques Baud",
+      "EU-Sanktionen",
+      "Meinungsfreiheit",
+      "SRF",
+      "Rendez-vous",
+      "Berichterstattungsabbruch",
+      "Grundrechte",
+      "Sanktionsregime"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "‹Sprachrohr› Russlands – warum die EU einen Schweizer blockiert",
     "kritisierter_autor": "",
-    "kritik_typ": [],
-    "personen": [],
-    "institutionen": [],
-    "gesetze_vorlagen": [],
-    "these": "",
-    "zusammenfassung": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Jacques Baud",
+      "Schefer",
+      "Sormanni",
+      "Grüter",
+      "Nathalie Yamb",
+      "Šefčovič"
+    ],
+    "institutionen": [
+      "SRF",
+      "EU-Rat",
+      "Bundesrat",
+      "WBF",
+      "EDA",
+      "Gericht der EU",
+      "Keystone-SDA",
+      "RTS",
+      "swissinfo",
+      "SRG",
+      "Parlament",
+      "Justizdepartement",
+      "Schweizer Botschaft bei der EU"
+    ],
+    "gesetze_vorlagen": [
+      "EMRK",
+      "Grundrechtecharta Art. 11",
+      "Sanktionsregime destabilisierende Aktivitäten Russlands",
+      "Nichtigkeitsklage T-169/26",
+      "Interpellation Grüter"
+    ],
+    "these": "SRF hat den Fall Baud als Personalie statt als rechtsstaatliches Problem gerahmt und die wesentlichen Folgeereignisse nach Dezember 2025 nicht mehr berichtet, obwohl der Bundesrat einen Eingriff in die Meinungsäusserungsfreiheit feststellte.",
+    "zusammenfassung": "Der Artikel kritisiert, dass SRF im Dezember 2025 solide, aber ohne die zentrale Frage nach der Meinungsfreiheit über die EU-Sanktion gegen Jacques Baud berichtete und danach im gesamten Jahr 2026 schwieg, obwohl der Bundesrat einen Grundrechtseingriff feststellte, Baud klagte und die Sanktion verlängert wurde. Die Bildlegende habe SRFs eigene Kausalkette als Fakt dargestellt, die Dachzeile «Desinformation» den Vorwurf als Sachbezeichnung übernommen und die rechtsstaatlichen Bausteine nicht zusammengeführt. Andere SRG-Sender und Keystone-SDA berichteten weiter.",
     "quelle_datum": "2025-12-19",
     "quelle_format": "Online-Artikel",
     "quelle_sendung": "Rendez-vous",
     "quelle_redaktion": "SRF News",
-    "kritik_schwere": 2,
+    "kritik_schwere": 3,
     "muster_id": "M005",
     "dossier": "e-id-ueberwachung",
     "gesamt": 1,
@@ -3437,23 +3847,76 @@
     "coverImage": "/images/medienkritik/europakritisch-wie-die-schweiz-srfs-etikett-fuer-die-afd.webp",
     "tweetId": "",
     "readingTime": 6,
-    "categories": [],
-    "themen": [],
-    "tags": [],
-    "kritisiertes_medium": "SRF 4 News",
+    "categories": [
+      "SRF/SRG",
+      "EU/Aussenpolitik",
+      "Demokratie"
+    ],
+    "themen": [
+      "SRF-Berichterstattung über AfD-Wahl in Sachsen-Anhalt",
+      "Etikettierung von Europakritik als Extremismus",
+      "Trennung von Kommentar und Nachricht",
+      "Interessenkonflikt bei öffentlich-rechtlicher Berichterstattung"
+    ],
+    "tags": [
+      "AfD",
+      "Europakritik",
+      "Etikettierungskette",
+      "Feueralarm",
+      "Kommentar als Nachricht",
+      "Interessenkonflikt",
+      "Verfassungsschutz",
+      "Halbierungsinitiative"
+    ],
+    "kritisiertes_medium": "SRF News",
     "kritisierter_beitrag": "Die AfD, der Feueralarm und die Machtlosigkeit des Kanzlers",
-    "kritisierter_autor": "",
-    "kritik_typ": [],
-    "personen": [],
-    "institutionen": [],
-    "gesetze_vorlagen": [],
-    "these": "",
-    "zusammenfassung": "",
+    "kritisierter_autor": "Reinhart",
+    "kritik_typ": [
+      "Framing",
+      "Auslassung",
+      "Interessenkonflikt"
+    ],
+    "personen": [
+      "Reinhart",
+      "Margot Friedländer",
+      "Siegmund",
+      "Laurens Nothdurft",
+      "Lena Kotré",
+      "Tamara Zieschang",
+      "Thorsten Frei",
+      "Franziska Hoppermann",
+      "Manuela Schwesig",
+      "Angela Merkel",
+      "Thomas Kemmerich"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRG",
+      "Verfassungsschutz Sachsen-Anhalt",
+      "Bundesverfassungsgericht",
+      "AfD",
+      "CDU",
+      "SPD",
+      "BSW",
+      "Grüne",
+      "Linke",
+      "Landtag Sachsen-Anhalt",
+      "Innenministerium Sachsen-Anhalt"
+    ],
+    "gesetze_vorlagen": [
+      "Medienstaatsvertrag",
+      "Halbierungsinitiative",
+      "EWR-Beitritt",
+      "Initiative Ja zu Europa",
+      "Landesverfassung Sachsen-Anhalt"
+    ],
+    "these": "SRF präsentiert einen Kommentar als Nachricht und verkettet belegte mit unbelegten Etiketten, wodurch Europakritik in die Nähe von Extremismus gerückt wird, ohne den Interessenkonflikt eines SRG-Mitarbeiters offenzulegen.",
+    "zusammenfassung": "Der Artikel kritisiert einen SRF-Beitrag zur AfD-Wahl in Sachsen-Anhalt, der einen Fehlalarm als Vorzeichen rahmt und eine Etikettenkette von «rechtsextrem» über «kremlnah» bis «europakritisch» konstruiert, wobei die Schweizer Europakritik-Mehrheiten in dieselbe Reihe gerückt werden. Der Beitrag erscheint als Nachricht, ist aber ein Kommentar, und der SRG-Angestellte setzt die Entfinanzierung öffentlich-rechtlicher Sender an die Spitze einer Bedrohungsliste, ohne seine eigene Betroffenheit zu nennen. Zudem verschwindet der Hinweis auf 44 Prozent Wählerstimmen zwischen Morgen- und Nachmittagsversion.",
     "quelle_datum": "2026-12-08",
     "quelle_format": "Online-Artikel",
     "quelle_sendung": "SRF 4 News",
     "quelle_redaktion": "SRF News",
-    "kritik_schwere": 2,
+    "kritik_schwere": 3,
     "muster_id": "M017",
     "dossier": "keins",
     "gesamt": 2,

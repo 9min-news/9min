@@ -6,15 +6,26 @@ type: medienkritik
 coverImage: >-
   /images/medienkritik/ein-schweizer-ohne-urteil-gesperrt-srf-berichtete-nicht-mehr.webp
 tweetId: ''
-categories: []
-tags: []
+categories:
+  - SRF/SRG
+  - Zensur/Meinungsfreiheit
+  - EU/Aussenpolitik
+tags:
+  - Jacques Baud
+  - EU-Sanktionen
+  - Meinungsfreiheit
+  - SRF
+  - Rendez-vous
+  - Berichterstattungsabbruch
+  - Grundrechte
+  - Sanktionsregime
 seo:
   description: >-
     SRF meldete 2025 die EU-Sanktion gegen Jacques Baud, fragte aber nie nach
     der Meinungsfreiheit. Seither fehlt jede Berichterstattung über den weiteren
     Verlauf.
-kritisiertes_medium: Rendez-vous
-kritisierter_beitrag: «Sprachrohr» Russlands – warum die EU einen Schweizer blockiert
+kritisiertes_medium: SRF News
+kritisierter_beitrag: ‹Sprachrohr› Russlands – warum die EU einen Schweizer blockiert
 quelle_url: >-
   https://www.srf.ch/news/schweiz/eu-und-desinformation-sprachrohr-russlands-warum-die-eu-einen-schweizer-blockiert
 quelle_datum: '2025-12-19'
@@ -58,6 +69,58 @@ verfassung:
   at: '2026-12-09'
 muster_id: M005
 dossier: e-id-ueberwachung
+themen:
+  - Meinungsfreiheit bei EU-Sanktionen
+  - SRF-Berichterstattungslücke nach Erstbericht
+  - Sanktionierung ohne Gerichtsverfahren
+  - Rahmung eines Grundrechtsfalls als Personalie
+kritisierter_autor: ''
+kritik_typ:
+  - Auslassung
+  - Framing
+  - Kontextmangel
+personen:
+  - Jacques Baud
+  - Schefer
+  - Sormanni
+  - Grüter
+  - Nathalie Yamb
+  - Šefčovič
+institutionen:
+  - SRF
+  - EU-Rat
+  - Bundesrat
+  - WBF
+  - EDA
+  - Gericht der EU
+  - Keystone-SDA
+  - RTS
+  - swissinfo
+  - SRG
+  - Parlament
+  - Justizdepartement
+  - Schweizer Botschaft bei der EU
+gesetze_vorlagen:
+  - EMRK
+  - Grundrechtecharta Art. 11
+  - Sanktionsregime destabilisierende Aktivitäten Russlands
+  - Nichtigkeitsklage T-169/26
+  - Interpellation Grüter
+these: >-
+  SRF hat den Fall Baud als Personalie statt als rechtsstaatliches Problem
+  gerahmt und die wesentlichen Folgeereignisse nach Dezember 2025 nicht mehr
+  berichtet, obwohl der Bundesrat einen Eingriff in die
+  Meinungsäusserungsfreiheit feststellte.
+zusammenfassung: >-
+  Der Artikel kritisiert, dass SRF im Dezember 2025 solide, aber ohne die
+  zentrale Frage nach der Meinungsfreiheit über die EU-Sanktion gegen Jacques
+  Baud berichtete und danach im gesamten Jahr 2026 schwieg, obwohl der Bundesrat
+  einen Grundrechtseingriff feststellte, Baud klagte und die Sanktion verlängert
+  wurde. Die Bildlegende habe SRFs eigene Kausalkette als Fakt dargestellt, die
+  Dachzeile «Desinformation» den Vorwurf als Sachbezeichnung übernommen und die
+  rechtsstaatlichen Bausteine nicht zusammengeführt. Andere SRG-Sender und
+  Keystone-SDA berichteten weiter.
+kritik_schwere: 3
 ---
 
 *Seit einem Jahr ist das Vermögen eines Schweizer Bürgers in der EU gesperrt, ohne Gerichtsverfahren und ohne vorgängige Anhörung, und die Sachvorwürfe des EU-Rats betreffen ausschliesslich Äusserungen. In die Bildlegende seines Rendez-vous-Beitrags vom Dezember 2025 schrieb SRF, Jacques Baud habe mit seinen Büchern «die Aufmerksamkeit der EU auf sich gezogen und wurde nun sanktioniert». Das Wort Meinungsfreiheit steht in diesem Beitrag kein einziges Mal. Seither hat der Bundesrat die Listung einen Eingriff in die Meinungsäusserungsfreiheit genannt, Baud hat beim Gericht der EU geklagt, und der Rat hat die Sanktion mit neu gefasster Begründung verlängert. Davon ist in keinem auffindbaren SRF-Beitrag des Jahres 2026 die Rede. Für jeden Schweizer, der publiziert, geht es um die Frage, ob eine Regierungsorganisation Eigentum und Bewegungsfreiheit für Meinungsäusserungen entziehen darf. Es geht auch darum, ob der abgabefinanzierte Sender diese Frage über den ersten Tag hinaus verfolgt.*

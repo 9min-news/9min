@@ -5,20 +5,31 @@ status: published
 type: medienkritik
 coverImage: /images/medienkritik/die-glosse-die-srfs-eigene-nachrichten-widerlegen.webp
 tweetId: ''
-categories: []
-tags: []
+categories:
+  - SRF/SRG
+  - Medienrecht
+  - Demokratie
+tags:
+  - Satireprivileg
+  - Zytlupe
+  - Renato Kaiser
+  - Crans-Montana
+  - Unschuldsvermutung
+  - SVP-Fokussierung
+  - Haushaltsabgabe
+  - Doppelte Buchführung
 seo:
   description: >-
     SRF meldet 17 Beschuldigte in Crans-Montana, die Zytlupe-Glosse behauptet
     vier Tage später, niemand werde zur Rechenschaft gezogen. Ein Faktencheck.
-kritisiertes_medium: 'SRF 1, Zytlupe'
+kritisiertes_medium: SRF
 kritisierter_beitrag: '2026: Die Welt brennt, die Schweiz findets gmögig'
 quelle_url: >-
   https://www.srf.ch/news/schweiz/satire-und-comedy/die-etwas-anderen-news-2026-die-welt-brennt-die-schweiz-findets-gmoegig
 quelle_datum: '2026-12-26'
-quelle_format: Online-Artikel
-quelle_sendung: 'SRF 1, Zytlupe'
-quelle_redaktion: SRF News
+quelle_format: Broadcast
+quelle_sendung: Zytlupe / Die etwas anderen News
+quelle_redaktion: SRF
 verfassung:
   gesamt: 2
   sachgerecht:
@@ -59,6 +70,53 @@ verfassung:
   at: '2026-12-27'
 muster_id: M004
 dossier: keins
+themen:
+  - Satireprivileg versus Sachgerechtigkeit unter «News»
+  - Widersprüche zwischen SRF-Nachrichten und SRF-Satire
+  - Einseitige Parteienfokussierung in der SRG
+  - Unschuldsvermutung und Straflosigkeitsbehauptungen
+kritisierter_autor: Renato Kaiser
+kritik_typ:
+  - Fehlinformation
+  - Framing
+  - Asymmetrie
+personen:
+  - Renato Kaiser
+  - Joseph Blatter
+  - Michel Platini
+  - Gianni Infantino
+  - Marco Chiesa
+  - Jean-Luc Addor
+  - Donald Trump
+institutionen:
+  - SRF
+  - SRF 1
+  - Zytlupe
+  - UBI
+  - Bundesanwaltschaft
+  - MeteoSchweiz
+  - SVP
+  - Némésis
+  - FIFA
+gesetze_vorlagen:
+  - Halbierungsinitiative zur Haushaltsabgabe
+these: >-
+  SRF nutzt das Satireprivileg, um unter der Rubrik «News» Tatsachenbehauptungen
+  zu verbreiten, die den eigenen Nachrichtenberichten widersprechen, wobei
+  freigesprochene oder nie angeklagte Personen als Korruptionsfiguren
+  dargestellt werden und im Inland ausschliesslich die SVP als Zielscheibe
+  dient.
+zusammenfassung: >-
+  Der 9min-Artikel analysiert eine SRF-Glosse von Renato Kaiser (Zytlupe,
+  26.12.2026), die unter der Rubrik «News» veröffentlicht wurde. Er zeigt auf,
+  dass die Satire Tatsachenbehauptungen enthält, die SRFs eigener
+  Berichterstattung widersprechen: Blatter wurde freigesprochen, Infantinos
+  Verfahren eingestellt, für einen Beschuldigten gilt die Unschuldsvermutung –
+  die Glosse präsentiert sie jedoch als Belege für Straflosigkeit und
+  Korruption. Zudem zielt die Satire im Inland ausschliesslich auf die SVP,
+  während alle anderen Parteien fehlen. Strittig sei nicht das Recht auf die
+  Pointe, sondern ihr Platz unter «News».
+kritik_schwere: 3
 ---
 
 *Am 22. Dezember meldete SRF im Fall Crans-Montana 17 Beschuldigte, darunter acht aktive oder ehemalige Politiker und sieben teils ehemalige Gemeindeangestellte. Vier Tage später hiess es auf derselben Website, trotz 41 Toten sei «niemand zur Rechenschaft gezogen» worden, und der Grund folgte gleich mit: «Denn Vetternwirtschaft ist in der Schweiz Volkssport.» Die Seite steht unter «News» und «Schweiz», ihr Lead klingt nach Agentur: «Für die Verantwortlichen haben die Taten kaum Konsequenzen.» Dass das Verfahren läuft, dass zwei namentlich genannte «Korruptions»-Figuren freigesprochen beziehungsweise nie angeklagt wurden und dass für einen angeklagten Ex-Politiker die Unschuldsvermutung gilt, steht in SRFs Nachrichten, nicht in seiner Glosse. Wer die Haushaltsabgabe bezahlt, finanziert beide Fassungen, aber nur für eine gelten die Sachgerechtigkeitsregeln voll.*

@@ -5,19 +5,30 @@ status: published
 type: medienkritik
 coverImage: /images/medienkritik/die-trump-fusion-die-srf-bewertet-statt-belegt.webp
 tweetId: ''
-categories: []
-tags: []
+categories:
+  - SRF/SRG
+  - Wirtschaft
+  - Demokratie
+tags:
+  - SRF
+  - Trump
+  - Atomfusion
+  - Interessenkonflikt
+  - Medienkritik
+  - Framing
+  - Auslassung
+  - Truth Social
 seo:
   description: >-
     SRF 4 News zur Trump-Fusion mit TAE: Das Urteil «niemand mehr» steht im
     Indikativ, die Bewilligungsfrage bleibt offen, Gegenseite und Behörde ohne
     Namen.
-kritisiertes_medium: SRF 4 News
+kritisiertes_medium: SRF News
 kritisierter_beitrag: Die umstrittenen Trump-Geschäfte mit der Atomfusion
 quelle_url: >-
   https://www.srf.ch/news/wirtschaft/fusion-trump-media-mit-tae-die-umstrittenen-trump-geschaefte-mit-der-atomfusion
 quelle_datum: '2026-12-14'
-quelle_format: Online-Artikel
+quelle_format: Broadcast
 quelle_sendung: SRF 4 News
 quelle_redaktion: SRF News
 verfassung:
@@ -59,6 +70,55 @@ verfassung:
   at: '2026-12-15'
 muster_id: M004
 dossier: keins
+themen:
+  - SRF-Berichterstattung über Trump-Fusion
+  - Interessenkonflikt bei Atomfusion-Bewilligungen
+  - 'Medienkritik: Belege vs. Stimmung'
+  - Asymmetrische Quellenbehandlung
+kritisierter_autor: ''
+kritik_typ:
+  - Auslassung
+  - Framing
+  - Asymmetrie
+personen:
+  - Donald Trump
+  - Jamie Raskin
+  - Boris Epshteyn
+  - Meredith O'Rourke
+  - Robert Weissman
+  - Molly White
+  - Donald Trump Junior
+  - Karoline Leavitt
+  - Glenn Seaborg
+  - Michl Binderbauer
+institutionen:
+  - SRF
+  - Trump Media
+  - TAE
+  - Public Citizen
+  - Bloomberg
+  - CNBC
+  - Reuters
+  - Google
+  - Chevron
+  - Goldman Sachs
+  - Weisses Haus
+  - Justizausschuss
+  - Repräsentantenhaus
+gesetze_vorlagen: []
+these: >-
+  SRF personalisiert einen strukturellen Interessenkonflikt als Charakterfrage
+  an Trump und ersetzt Belege durch Stimmung, während es die Gegenrede, die
+  zuständigen Behörden und den sachlichen Kontext auslässt.
+zusammenfassung: >-
+  Der 9min-Artikel kritisiert SRF für die Berichterstattung über Trumps
+  Fusion-Deal: Der Beitrag urteile im Indikativ über Truth Social, ohne Belege
+  oder Quellen zu nennen, lasse die Gegenrede von Trump Media und TAE weg und
+  behandle Trump misstrauisch, TAE hingegen übernehmend. Strukturell wesentliche
+  Fragen — welche Behörde bewilligt, wer ernennt, welche Bundesgelder fliessen —
+  blieben unbeantwortet, während der Interessenkonflikt personalisiert statt
+  institutionell beleuchtet werde.
+kritik_schwere: 3
 ---
 
 *Über die Physik urteilt SRF vorsichtig: Es sei «weltweit noch kein Fusionskraftwerk in Betrieb». Über den Publikumsgeschmack der Zukunft urteilt der Sender ohne Zögern: Nach Trumps Amtszeit werde sich «niemand mehr» für die Kurznachrichten auf Truth Social interessieren. Schon der Titel setzt das Urteil vor den Inhalt. Gemeldet wird ein Aktionärsentscheid, angekündigt werden «die umstrittenen Trump-Geschäfte». Weggelassen werden dafür die Antwort der Gegenseite und die Frage, wer über das geplante Kraftwerk entscheidet. Dabei steht eine berechtigte Frage der Rechtsgleichheit auf dem Spiel: ob ein amtierender Präsident rund ein Fünftel an einer Firma halten darf, die auf Bewilligungen und womöglich Gelder seiner eigenen Regierung angewiesen ist. Und ob diese Frage mit Belegen verhandelt wird oder mit Stimmung.*
