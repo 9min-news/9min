@@ -1,5 +1,142 @@
 [
   {
+    "slug": "73-svp-sitze-und-kein-einziger-waehler-wird-gefragt",
+    "title": "73 SVP-Sitze, und kein einziger Wähler wird gefragt",
+    "date": "2026-12-30",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/73-svp-sitze-und-kein-einziger-waehler-wird-gefragt.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Demokratie",
+      "Abstimmungen"
+    ],
+    "themen": [
+      "Kantonale Wahlen 2026",
+      "Wähleranteile vs Mandate",
+      "Wahlanalyse und Wahlsystemmechanik",
+      "Bürgerliches Lager und SVP-Verortung"
+    ],
+    "tags": [
+      "Wähleranteile",
+      "Proporz",
+      "Mobilisierung",
+      "Wahlsystem",
+      "Bilateralen III",
+      "Keystone-SDA",
+      "Echo der Zeit",
+      "Sotomo"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Die SVP ist die grosse Gewinnerin bei den kantonalen Wahlen",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Marcel Dettling",
+      "Oscar Mazzoleni",
+      "Sarah Bütikofer"
+    ],
+    "institutionen": [
+      "SRF",
+      "Keystone-SDA",
+      "Sotomo",
+      "SVP",
+      "FDP",
+      "Mitte",
+      "Grüne",
+      "SP",
+      "GLP"
+    ],
+    "gesetze_vorlagen": [
+      "Bilateralen III"
+    ],
+    "these": "Die SRF-Wahlbilanz reduziert Wahlergebnisse auf Wahlsystemmechanik und Mobilisierung, ohne Wähleranteile, Sachthemen oder Gründe der Stimmbürger zu nennen, und nimmt so die demokratische Entscheidung nicht als Entscheidung ernst.",
+    "zusammenfassung": "Der Artikel kritisiert einen SRF-Beitrag zu den kantonalen Wahlen 2026, der 73 SVP-Sitze bilanziert, aber weder Wähleranteile noch inhaltliche Motive der Wähler nennt. Der Vorbehalt, wonach im Proporz wenige Stimmen für einen Sitz genügen, wird einseitig nur bei der SVP angebracht, nicht bei Gewinnen von Grünen oder SP. Sachthemen wie Migration, Asyl oder die Bilateralen III fehlen vollständig, obwohl eine Sotomo-Analyse über denselben Agenturdraht eine thematische Erklärung geliefert hatte. Zudem wird die SVP sprachlich aus dem bürgerlichen Block herausgerechnet, sodass ein tatsächlicher Nettozuwachs des Lagers als Rückgang erscheint.",
+    "quelle_datum": "2026-12-23",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Echo der Zeit",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M004",
+    "dossier": "zuwanderung",
+    "gesamt": 1,
+    "register": null
+  },
+  {
+    "slug": "ein-fondshaus-benotet-die-schweiz-und-verkauft-die-loesung",
+    "title": "Ein Fondshaus benotet die Schweiz und verkauft die Lösung",
+    "date": "2026-12-30",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/ein-fondshaus-benotet-die-schweiz-und-verkauft-die-loesung.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "Klima/Energie"
+    ],
+    "themen": [
+      "ESG-Rating als kommerzielles Produkt",
+      "Interessenkonflikt bei Staatsratings",
+      "Auswirkungen auf Pensionskassen und Alterskapital",
+      "Demokratische Legitimation vs. Kapitalmarktbenotung"
+    ],
+    "tags": [
+      "Swisscanto",
+      "ESG-Rating",
+      "ZKB",
+      "Pensionskassen",
+      "Interessenkonflikt",
+      "Nachhaltigkeitsrating",
+      "Staatsanleihen",
+      "BVG"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Nachhaltigkeits-Rating: Warum die Schweiz hinter Dänemark landet",
+    "kritisierter_autor": "Ruben Feldman",
+    "kritik_typ": [
+      "Auslassung",
+      "Interessenkonflikt",
+      "Framing"
+    ],
+    "personen": [
+      "Ruben Feldman",
+      "Albert Rösti"
+    ],
+    "institutionen": [
+      "SRF",
+      "Swisscanto",
+      "Zürcher Kantonalbank",
+      "WHO",
+      "Weltbank",
+      "OECD",
+      "UNO",
+      "IQAir",
+      "Bund"
+    ],
+    "gesetze_vorlagen": [
+      "CO₂-Gesetz",
+      "Klima- und Innovationsgesetz",
+      "BVG"
+    ],
+    "these": "SRF präsentiert die kommerzielle Hausnote eines staatlich garantierten Fondshauses als unabhängige Risikoanalyse, ohne Geschäftsmodell, Interessenkonflikt und Auswirkungen auf das Alterskapital offenzulegen.",
+    "zusammenfassung": "Der 9min-Artikel kritisiert den SRF-Beitrag, der ein Swisscanto-ESG-Rating als unabhängige Analyse darstellt, obwohl Swisscanto zur staatlich garantierten ZKB gehört, das Rating in eigenen Fonds verwendet und die Methode nicht offenlegt. Wesentliche Informationen werden verschwiegen: der Interessenkonflikt, die Auswirkungen auf Pensionskassenrenditen, die methodischen Änderungen gegenüber dem Vorjahr und der Marktbezug, der die Schweiz ohnehin höher bewertet als den Rating-Sieger Dänemark. Die Warum-Frage des Titels bleibt unbeantwortet, und die Hausnote erscheint als Politikberatung im Gewand einer Note.",
+    "quelle_datum": "2026-12-28",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
     "slug": "der-wahlsieg-der-nur-bei-studenten-demokratisch-ist",
     "title": "Der Wahlsieg, der nur bei Studenten demokratisch ist",
     "date": "2026-12-29",
