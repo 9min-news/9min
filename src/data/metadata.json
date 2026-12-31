@@ -1,5 +1,221 @@
 [
   {
+    "slug": "kasts-umweltkrise-oder-eine-mine-aus-bachelets-zeit",
+    "title": "Kasts Umweltkrise, oder eine Mine aus Bachelets Zeit?",
+    "date": "2026-12-31",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/kasts-umweltkrise-oder-eine-mine-aus-bachelets-zeit.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "Umweltkrise Chile Kupferabbau",
+      "Kausalitätszuschreibung in der Berichterstattung",
+      "Staatliche Mitverantwortung bei Bergbauprojekten",
+      "Verantwortung und Rechtsgleichheit"
+    ],
+    "tags": [
+      "Chile",
+      "Umweltkrise",
+      "Kupferabbau",
+      "Kausalitätszuschreibung",
+      "Codelco",
+      "Anglo American",
+      "SRF",
+      "Verantwortung"
+    ],
+    "kritisiertes_medium": "SRF News",
+    "kritisierter_beitrag": "Gift im Fluss: Umweltkrise setzt Präsident Kast unter Druck",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "José Antonio Kast",
+      "Michelle Bachelet",
+      "Gabriel Boric",
+      "Jorge Quiroz",
+      "Claudio Orrego"
+    ],
+    "institutionen": [
+      "SRF",
+      "10 vor 10",
+      "Anglo American",
+      "Codelco",
+      "CONAMA",
+      "SMA",
+      "El País",
+      "Fast Check",
+      "El Periodista",
+      "Aguas Andinas",
+      "Aguas Cordillera",
+      "CDE",
+      "Becrux",
+      "Mitsui",
+      "Mitsubishi"
+    ],
+    "gesetze_vorlagen": [
+      "Umweltbewilligung Desarrollo Los Bronces 2007",
+      "Erweiterung Los Bronces Integrado 2023",
+      "Vorlage zur Stärkung der SMA 2024",
+      "Reform der Umweltverträglichkeitsprüfung",
+      "43 Umweltdekrete"
+    ],
+    "these": "SRF verschiebt die Verantwortung für ein Umweltunglück auf die amtierende Regierung Kast, ohne die historische Bewilligung von 2007, die staatliche Mitverantwortung über Codelco oder konkrete belegbare Massnahmen zu nennen.",
+    "zusammenfassung": "Der Artikel kritisiert den SRF-Beitrag zur Umweltkrise in Chile, weil er wesentliche Fakten auslässt: die Bewilligung der Mine durch die Bachelet-Regierung 2007, die staatliche Beteiligung über Codelco und konkrete Massnahmen Kasts. Stattdessen wird die Ursache mit dem Etikett 'wirtschaftsliberal' einer Gesinnung zugeschrieben, ohne Kausalität nachzuweisen. Die Analyse zeigt, dass SRF weder die belastenden noch die entlastenden Tatsachen nennt und so die Verantwortungszuschreibung verzerrt.",
+    "quelle_datum": "2026-12-30",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "10 vor 10",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M014",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "leere-staatsregale-volle-privatregale-srf-nennt-es-ausverkauf",
+    "title": "Leere Staatsregale, volle Privatregale: SRF nennt es Ausverkauf",
+    "date": "2026-12-31",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/leere-staatsregale-volle-privatregale-srf-nennt-es-ausverkauf.webp",
+    "tweetId": "",
+    "readingTime": 7,
+    "categories": [
+      "SRF/SRG",
+      "Wirtschaft",
+      "EU/Aussenpolitik"
+    ],
+    "themen": [
+      "Kuba-Berichterstattung",
+      "Sanktionspolitik und Embargo",
+      "Planwirtschaft und Staatsversagen",
+      "Medien-Kausalität"
+    ],
+    "tags": [
+      "Kuba",
+      "SRF",
+      "Rendez-vous",
+      "Sanktionen",
+      "Planwirtschaft",
+      "Privatisierung",
+      "Kausalität",
+      "Embargo"
+    ],
+    "kritisiertes_medium": "SRF",
+    "kritisierter_beitrag": "Privatisierung durch US-Druck: Ausverkauf in Kuba",
+    "kritisierter_autor": "",
+    "kritik_typ": [
+      "Auslassung",
+      "Framing",
+      "Kontextmangel"
+    ],
+    "personen": [
+      "Relova",
+      "Fidel Castro",
+      "Raúl Castro"
+    ],
+    "institutionen": [
+      "SRF",
+      "IEEE Spectrum",
+      "Martí Noticias",
+      "CubaNet",
+      "GAESA",
+      "US-Regierung",
+      "Echo der Zeit"
+    ],
+    "gesetze_vorlagen": [
+      "Resolution 162/2026",
+      "Resolution 139/2021"
+    ],
+    "these": "Der SRF-Beitrag präsentiert eine halbierte Kausalität, die das kubanische Staatsversagen als Folge US-amerikanischen Drucks rahmt, während jahrzehntelange strukturelle Ursachen der Planwirtschaft ausgeblendet werden.",
+    "zusammenfassung": "9min.ch analysiert einen SRF-Rendez-vous-Beitrag über Kuba und kritisiert, dass dieser den Zusammenbruch der Versorgung einseitig den USA zuschreibt, während Investitionsentscheidungen, Schlachtverbote und ein schon 2024 kollabiertes Stromnetz ausgeblendet werden. Der Beitrag rahmt Nutzungsrechte als 'Ausverkauf' und 'Privatisierung', obwohl keine Eigentumsübertragungen stattfinden und möglicherweise staatsnahe Akteure profitieren. Die eigenen Bilder des Beitrags widersprächen der These, da private Regale voll sind, staatliche leer.",
+    "quelle_datum": "2026-12-29",
+    "quelle_format": "Broadcast",
+    "quelle_sendung": "Rendez-vous",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M006",
+    "dossier": "keins",
+    "gesamt": 2,
+    "register": null
+  },
+  {
+    "slug": "vierschanzentournee-srf-befragt-sich-selbst-und-irrt-dreimal",
+    "title": "Vierschanzentournee: SRF befragt sich selbst und irrt dreimal",
+    "date": "2026-12-31",
+    "type": "medienkritik",
+    "coverImage": "/images/medienkritik/vierschanzentournee-srf-befragt-sich-selbst-und-irrt-dreimal.webp",
+    "tweetId": "",
+    "readingTime": 6,
+    "categories": [
+      "SRF/SRG",
+      "Gesellschaft",
+      "Wirtschaft"
+    ],
+    "themen": [
+      "Skispringen Frauen",
+      "Vierschanzentournee",
+      "Preisgeldgleichstellung",
+      "Medienkritik SRF"
+    ],
+    "tags": [
+      "Vierschanzentournee",
+      "Skispringen",
+      "Frauen",
+      "Preisgeld",
+      "SRF",
+      "Beat Sprecher",
+      "FIS",
+      "Gleichberechtigung"
+    ],
+    "kritisiertes_medium": "SRF 4 News",
+    "kritisierter_beitrag": "Wieso Frauen erst jetzt an der Vierschanzentournee teilnehmen",
+    "kritisierter_autor": "Beat Sprecher",
+    "kritik_typ": [
+      "Fehlinformation",
+      "Auslassung",
+      "Framing"
+    ],
+    "personen": [
+      "Beat Sprecher",
+      "Eva Pinkelnig",
+      "Stenseth"
+    ],
+    "institutionen": [
+      "SRF",
+      "SRF 4 News",
+      "FIS",
+      "ZDF",
+      "taz",
+      "Innsbruck",
+      "Bischofshofen",
+      "Oberstdorf",
+      "Materialkommission"
+    ],
+    "gesetze_vorlagen": [
+      "FIS-Stufenplan Preisgeld",
+      "Materialkommissionsbeschluss September 2025"
+    ],
+    "these": "SRF rahmt eine sportliche Premiere als Gleichstellungsdefizit, belegt sie mit drei sachlichen Fehlern des eigenen Reporters und blendet die Frage aus, wer eine Angleichung der Preisgelder bezahlen müsste.",
+    "zusammenfassung": "9min.ch analysiert einen SRF-Beitrag zur Premiere der Frauen bei der Vierschanzentournee und weist drei sachliche Fehler nach: Das Preisgeldverhältnis im Weltcup ist 1:2,85, nicht 1:4; die Hälfte ist erst für 2030 geplant, nicht für nächstes Jahr; die geforderte Anzugregelung gilt seit September 2025. Als einziger Experte dient der eigene SRF-Sportredaktor, dessen Fehler alle in dieselbe Richtung weisen. Die Frage, wer die Preisgeldangleichung finanzieren soll und ob Veranstalter dazu gezwungen werden dürfen, wird nicht gestellt.",
+    "quelle_datum": "2026-12-30",
+    "quelle_format": "Online-Artikel",
+    "quelle_sendung": "SRF 4 News",
+    "quelle_redaktion": "SRF News",
+    "kritik_schwere": 3,
+    "muster_id": "M009",
+    "dossier": "keins",
+    "gesamt": 3,
+    "register": null
+  },
+  {
     "slug": "73-svp-sitze-und-kein-einziger-waehler-wird-gefragt",
     "title": "73 SVP-Sitze, und kein einziger Wähler wird gefragt",
     "date": "2026-12-30",
